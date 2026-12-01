@@ -1266,15 +1266,17 @@
       "title": "Feedback on Reflow",
       "state": "open",
       "labels": [
+        "Management: Future Agenda",
         "Path: User control and prevent harm",
         "P - Layout reflow supported",
-        "P - Text reflow supported"
+        "P - Text reflow supported",
+        "Management: Response only"
       ],
       "user": "PAFaieta",
       "created": "2024-12-17T16:12:58Z",
-      "updated": "2026-04-02T23:27:48Z",
+      "updated": "2026-11-24T16:43:10Z",
       "closed": null,
-      "commentCount": 7,
+      "commentCount": 8,
       "body": "The standard hasn't included pixel-dense viewports when considering things such as target size and responsive view vs native mobile.\r\n\r\nIt may be worth extending that to a baseline native viewport resolution (and DPI) or just specifying a baseline minimum magnification (say 200%) as a satisfactory technique in either case.",
       "url": "https://github.com/w3c/wcag3/issues/156",
       "comments": [
@@ -1312,6 +1314,11 @@
           "user": "alastc",
           "created": "2024-12-17T23:07:30Z",
           "body": "> I'm hoping to at least extend on that language to reduce the level of interpretation externally or liberties people take with that.\r\n\r\nIn WCAG 3 we are trying to avoid technology specific language at the top level (e.g. in [reflow](https://www.w3.org/TR/wcag3/#reflow)). We'll need some kind of metric, but hopefully lower down in tech-specific methods.\r\n\r\n>  I've felt that the standards language has historically had a huge problem with that from a compliance standpoint... I am trying to insire some discussion from what I've seen at the ground level. It would be worth examining at least the baseline zoom for research purposes. \r\n\r\nIn what way, and for which platforms? The WCAG2ICT update has been looking at this and could still reference the CSS pixel in things like [reflow](https://w3c.github.io/wcag2ict/#reflow).\r\n\r\nDiscussion here is welcome, please don't be put off by the lack of (or unfamiliar) expressiveness in text communications.\r\n\r\nWhat would be useful is some scenarios or examples of what you mean by \"liberties\" or what you've seen at the ground level."
+        },
+        {
+          "user": "alastc",
+          "created": "2026-11-24T16:42:16Z",
+          "body": "Draft response for working-group review:\n<hr>\n\nThank you for raising this and sharing your thoughts on how pixel density and magnification interact with target size and responsive design.\n\nWe do not plan to update the standard to use native viewport resolutions, DPI, or a baseline minimum magnification rule because CSS pixels remain the most consistent measurement across devices.\n\nIf people are assuming CSS pixels are hardware pixels (where you said \"reduce the level of interpretation externally or liberties people take with that\"), we can include information in the informative content. However, trying to incorporate unknown pixel densities is not an approach that would word for the guidelines."
         }
       ]
     },
@@ -5982,12 +5989,38 @@
       ],
       "user": "md84419",
       "created": "2025-12-07T17:56:04Z",
-      "updated": "2026-04-01T23:44:02Z",
+      "updated": "2026-11-30T14:44:01Z",
       "closed": null,
       "commentCount": 5,
       "body": "WCAG2.2 clause 4.1.3 says:\n(Level AA)\n_In content implemented using markup languages, [status messages](https://www.w3.org/TR/WCAG22/#dfn-status-messages) can be [programmatically determined](https://www.w3.org/TR/WCAG22/#dfn-programmatically-determinable) through [role](https://www.w3.org/TR/WCAG22/#dfn-role) or properties such that they can be presented to the user by [assistive technologies](https://www.w3.org/TR/WCAG22/#dfn-assistive-technologies) without receiving focus._\n\nThere are two guidance notes to accompany section 4.1.3:\n\n- https://www.w3.org/WAI/WCAG22/Understanding/status-messages.html\n- https://www.w3.org/WAI/WCAG22/quickref/#status-messages\n\nRecently, GitHub have updated their guidance to note that the use of toasts and snackbars are considered an anti-pattern. They aren't the first - many other technology companies already have similar guidelines about the use of _transient floating notifications_ or _floating ephemeral messages_.\n\nI'd therefore like to propose a tightening of the equivalent WCAG3 section:\n\n>   ## **Requirement:**\n>   Ensure status messages are perceivable.\n>   1. Users must be able to perceive and review status messages for long enough to understand them and take action.\n>   2. Such messages must be [programmatically determined](https://w3c.github.io/wcag3/guidelines/#dfn-programmatically-determinable) by and presented to [assistive technologies](https://w3c.github.io/wcag3/guidelines/#dfn-assistive-technology), without receiving focus.\n>   3. Such messages must be perceivable and actionable by users (including Sign Language users (issue #325)), through assistive technologies.\n>   \n>   ## **Applies when:**\n>   Presenting status messages.\n>   \n>   ## **Except when:**\n>   * the change is already fully visible and self-evident within the interface without additional messaging; and\n>   * the information is accessible by another, persistent, mechanism.\n>   \n>   ## Notes\n>   Note1: Examples of anti-patterns: Use of:\n>   * toasts\n>   * snackbars\n>   * other transient floating notifications or floating ephemeral messages\n>   \n>   Note2: Inline, ideally persistent, status messages are preferred.\n>   Note3: Examples of _programmatically determined_ include through [role](https://www.w3.org/TR/WCAG3/#dfn-role) or properties. See notes 5 & 6 for further information.\n>   Note4: This requirement is consistent with, for instance, Gov.UK Design System, US Digital Service guidelines, and guidelines from multiple technology vendors.\n>   Note5: https://www.w3.org/WAI/WCAG22/Understanding/status-messages.html\n>   Note6: https://www.w3.org/WAI/WCAG22/quickref/#status-messages\n",
       "url": "https://github.com/w3c/wcag3/issues/421",
-      "comments": []
+      "comments": [
+        {
+          "user": "DaleenRabe",
+          "created": "2026-01-07T04:26:52Z",
+          "body": "Hello Michael,\n\nThank you for bringing this proposal forward. The move away from transient UI, which often fails users with cognitive disabilities, low vision, or those using screen magnifiers is generally a positive direction for the industry.\n\nHowever, I would like to offer a few points for consideration regarding the 'Except when' clauses and the practical implementation of this in common UX flows:\n\n### 1. The 'Fire-and-Forget' Success State\nWhile toasts are often misused for errors (where they are indeed a high-risk anti-pattern), they are frequently used for low-criticality success confirmations (e.g., 'Draft saved').\n\n- The UX Risk of Persistence: If we mandate that every status message must be inline and persistent, we risk 'UI clutter' and 'layout shift.' In data-heavy applications where a user might trigger 50 'save' actions in an hour, 50 persistent success banners (or one banner that constantly shifts the page layout) can be disorienting and fatiguing.\n- Self-Evidence: I support your exception where a change is 'fully visible and self-evident.' However, for many users, the confirmation is the self-evidence. If the UI doesn't change significantly, the status message is the only indicator.\n\n\n### 2. Functional Outcome vs. Prescriptive Component Banning\nIn WCAG 3, we aim for Functional Outcomes. Rather than banning a specific component name (like 'Toast' or 'Snackbar') in the Notes, I suggest we define the Outcome based on the user's ability to control and review.\n\nRefinement Suggestion: Instead of Note 1 simply listing toasts as anti-patterns, we could specify that 'Messages must not automatically disappear unless the user has a mechanism to review a history of notifications.' This allows for the 'Toast' visual style while mandating a 'Notification Center' or 'Log' pattern (consistent with role=\"log\" in WCAG 2.2), which provides the required persistence without cluttering the immediate workspace.\n\n### 3. The 'Actionable' Conflict\nI fully agree with your point on actionability. Any toast containing a 'Retry' or 'Undo' button is an accessibility failure because it violates WCAG 2.1.1 (Keyboard) and 2.2.1 (Timing Adjustable). I suggest we make it explicit that:\n\n'Status messages containing interactive elements must remain visible until dismissed by the user or until the interaction is no longer relevant.'\n\n### My Recommendation for the Proposal\nI recommend we keep the core of your proposal but phrase the 'Anti-pattern' note as a functional failure. For example:\n\n**Failure**: A status message disappears after a timeout without a way for the user to retrieve the information.\n**Failure**: A status message containing an interactive element (e.g., 'Undo') disappears before the user can navigate to it.\n\nThis ensures we solve the problem (lost information and lack of control) without inadvertently forcing designers into using intrusive persistent banners for every minor background success.\""
+        },
+        {
+          "user": "mraccess77",
+          "created": "2026-01-07T19:27:20Z",
+          "body": "As a person with low vision and limited screen real estate - messages that stay open can be an issue. Also, having a visible notification of change - when it's in the visual field is very helpful as subtle changes are missed by some low vision folks.  So, I'd second what DaleenRabe says on these - rather than being prescriptive saying something can't disappear we need to have the flexibility to have options for solutions and options for the user such as a way to access a history of notifications."
+        },
+        {
+          "user": "adampage",
+          "created": "2026-03-29T23:10:05Z",
+          "body": "Duplicates #430."
+        },
+        {
+          "user": "md84419",
+          "created": "2026-03-31T13:46:02Z",
+          "body": "421 is related to 430, but is not entirely duplicated by 430 and section 2.2.1 Timing Adjustable.\n\n430 is specific to toasts that are dismissed on scroll or focus change. Even with 2.2.1 Timing Adjustable and #430 implemented, many of the accssibility issues raised here by DaleenRabe and mraccess77 with respect to toasts and snackbars would persist. \n\nTherefore the issues raised here should be addressed by WCAG3 - either by ensuring that the information is perceivable or by guiding implementors away from using these patterns at all."
+        },
+        {
+          "user": "adampage",
+          "created": "2026-04-01T23:44:02Z",
+          "body": "Apologies, @md84419 — thank you for catching this and explaining. I’ve removed the duplicate label."
+        }
+      ]
     },
     "422": {
       "number": 422,
@@ -6101,12 +6134,38 @@
       ],
       "user": "goodwitch",
       "created": "2025-12-17T23:26:15Z",
-      "updated": "2026-03-29T23:01:41Z",
+      "updated": "2026-11-30T14:56:57Z",
       "closed": null,
-      "commentCount": 4,
+      "commentCount": 5,
       "body": "WCAG 2.x does not adequately address accessibility failures caused by toast notifications that dismiss when users scroll or move focus. This pattern creates a significant barrier for users with low vision, screen reader users, and keyboard users, yet is not clearly covered by existing Success Criteria. As a result, this harmful pattern persists in production systems despite causing real usability and accessibility failures.\n\nThis issue documents the gap and proposes consideration for WCAG 3 outcomes that better reflect user experience realities.\n\n**Description of the Accessibility Problem**\n\nSome toast notifications provide important and unique system feedback. In many implementations, these toasts dismiss automatically when the user scrolls the page or when keyboard focus changes.  (I'm not talking about toasts that disappear after a specific time, like 5 seconds, because that will be reviewed under 2.2.1 Timing Adjustable)\n\nThis behavior creates an accessibility barrier because users must often scroll or move focus in order to read or understand the toast.\n\n**Affected users include:**\n\n- Low-vision users, who scroll to magnify different portions of the screen\n- Screen reader users, who move focus to navigate content or review context\n- Keyboard-only users, who naturally change focus during interaction\n\nWhen an important toast disappears during these essential actions, the user may never receive the feedback the toast was meant to convey.\n\n**Why WCAG 2.x Does Not Adequately Cover This**\nRelevant Success Criterion: WCAG 2.2.1 – Timing Adjustable (Level A)\n\nWhile this criterion addresses content that disappears after a time limit, it does not clearly apply when dismissal is triggered by:\n\n- scrolling\n- focus movement\n- tab navigation\n\nIn these cases:\n\n- There may be no explicit time limit\n- The dismissal is tied to required navigation actions\n- The user has no reasonable way to pause, extend, or recover the content\n\nAs a result, these implementations often pass WCAG conformance reviews while still producing inaccessible user experiences.\n\n**Why This Is a Meaningful Accessibility Gap**\n\nThis pattern:\n\n- Removes critical feedback before users can perceive or understand it\n- Penalizes users for necessary accessibility behaviors (scrolling, focus movement)\n- Is especially harmful for magnification and screen reader workflows\n- Undermines user confidence and task completion\n\nWhile not a WCAG 2.x failure, it violates the intent of accessible design and results in real-world exclusion.\n\n**Recommendation for WCAG 3 Consideration**\n\nWCAG 3 offers an opportunity to address this gap by:\n\n- Explicitly considering focus- and scroll-triggered dismissal as equivalent to timing-based loss\n- Evaluating user ability to perceive, understand, and recover system feedback\n- Treating valuable system feedback as essential content, not purely transient UI\n\nA potential WCAG 3 outcome could focus on ensuring that critical user feedback remains available until the user has a reasonable opportunity to perceive and understand it, regardless of navigation method.",
       "url": "https://github.com/w3c/wcag3/issues/430",
-      "comments": []
+      "comments": [
+        {
+          "user": "detlevhfischer",
+          "created": "2025-12-18T07:32:13Z",
+          "body": "Seems to me the keyboard focus part of this could be filed under 3.2.1 On Focus. But when this happens on scrolling, it doesn't seem to fit anywhere in WCAG 2.X."
+        },
+        {
+          "user": "scurker",
+          "created": "2026-01-13T21:49:03Z",
+          "body": "I want to add a related example that reinforces that this is not a toast specific issue, but a broader problem with interstitial and transient UI patterns.\n\nI have encountered the same accessibility concern with tooltips that are automatically dismissed when the user scrolls. This behavior is sometimes implemented for technical or performance reasons, such as expensive repositioning logic during scroll. However, regardless of the implementation motivation, the user impact is the same.\n\nThe same concerns with low vision users needing to magnify or scrolling to view adjacent content patterns could trigger a similar scenario where the tooltip content is hidden upon scroll even if the user has active focus on a trigger that is currently focused.\n\nThis highlights that the core problem may not just be limited to toasts, but could apply to a broader class of interstitial interfaces such as tooltips, popovers, banners, and other transient overlays. In all of these cases, it would be valuable to have clearer guidance that critical feedback and contextual information should remain available until the user has had a reasonable opportunity to perceive and understand it even if other navigation methods have occurred."
+        },
+        {
+          "user": "jducrot",
+          "created": "2026-03-05T18:01:35Z",
+          "body": "I think scrolling in general is widely ignored in WCAG so this is much needed."
+        },
+        {
+          "user": "adampage",
+          "created": "2026-03-29T23:00:33Z",
+          "body": "[Guideline 2.12.5 Content changes](https://w3c.github.io/wcag3/guidelines/#content-changes) — “_Users know when [content](https://w3c.github.io/wcag3/guidelines/#dfn-content) changes._” — feels like a good place to begin considering WCAG 3’s coverage for this."
+        },
+        {
+          "user": "alastc",
+          "created": "2026-11-30T14:49:11Z",
+          "body": "We (user-control sub-group) have been reviewing issues for \"change of content notified\", and think this issue should be addressed in the [adequate time guideline](https://www.w3.org/TR/wcag3/#adequate-time) area.\n\nThere are a couple of other places it could sort-of fit, but didn't seem to:\n- Inputs, as it is an input triggered thing. However, scrolling isn't really included in the inputs area, it would create a new guideline area.\n- Change of content, except that you could notify users of a change of content (e.g. aria-live), but that doesn't help with the visual aspect. It is also a visual-timing thing, rather than whether the content appears.\n\nWith apologies to @hidde, I think it's one for the \"Errors, Task Completion & Help\" sub-group, a new requirement with the timing ones, something like:\n\n> Applies when: A notification is displayed by the _content_.\n> Requirement: Notifications are not dismissed by focusing or scrolling.\n\nCombing with #421 (and riffing on @DaleenRabe's suggestion), perhaps also: \n> Applies when: A notification is displayed by the _content_ which includes an _interactive_element_.\n> Requirement: Notifications emain visible until dismissed by the user or until the interaction is no longer relevant."
+        }
+      ]
     },
     "431": {
       "number": 431,
@@ -9393,13 +9452,11 @@
         "Path: Text and wording",
         "Path: User control and prevent harm",
         "P - Text style readable (minimum)",
-        "P - Layout reflow supported",
-        "P - Text reflow supported",
         "Management: Response only"
       ],
       "user": "graphic-designer",
       "created": "2026-04-08T12:45:07Z",
-      "updated": "2026-06-19T09:35:52Z",
+      "updated": "2026-11-24T16:29:52Z",
       "closed": null,
       "commentCount": 53,
       "body": "As suggested by @patrickhlauke in w3c/wcag#5051, I am submitting this proposal here.\n\nHello W3C Silver Task Force,\nAs a Design Technologist and Graphic Designer with 25+ years of experience implementing W3C standards (since 1999), I have observed the shift from fixed layouts to fluid, user-centric architectures. I would like to submit the following proposal regarding the current WCAG 3.0 drafts.\n\n### Context\nIn the current drafts of WCAG 3.0, there is a recurring reference to **16px** as a standardized baseline for legibility and contrast (APCA). While 16px is a sound visual target, defining it as an absolute unit (px) in the specification is a **technical regression** that undermines User Agent (UA) accessibility.\n\n### Technical Arguments\n* **User Autonomy:** Using \\px` overrides the user's browser settings. Many users with low vision configure a larger default root font size (e.g., 24px). A specification based on `rem` respects this hierarchy. * Scaling Inconsistency: In a modern multi-device landscape (Baseline 2026), the CSS pixel is a logical abstraction. Relying on fixed pixels complicates fluid typography. * Consistency with UAAG: Reverting to `px` in the new WCAG 3.0 Outcomes creates an internal inconsistency within W3C’s own philosophy.\n\n### Proposed Solution\nReplace references to **16px** with **1rem** (or its equivalent relative value) to ensure that accessibility is not just a visual target, but a technical commitment to user-controlled scaling.\n---\nBest regards,\n**Ignacio Llorente Fdez de la Reguera**\nDesign Technologist & Graphic Designer\n@graphic-designer\n",
@@ -11464,12 +11521,18 @@
       ],
       "user": "mcking65",
       "created": "2026-10-05T01:00:59Z",
-      "updated": "2026-10-05T01:00:59Z",
+      "updated": "2026-11-30T14:45:36Z",
       "closed": null,
-      "commentCount": 0,
+      "commentCount": 1,
       "body": "The provision [Change of focus notified](https://w3c.github.io/wcag3/informative/user-control/content-changes/change-of-focus-notified/) includes the following language , which references the glossary term \"programmatically\".\n\n>When the focus changes on-focus or automatically, the user is notified visually and programmatically.\n\n\nAs described in issue #885, \"programmatically\" is not a valid synonym of \"programmatically determinable\". PR #886 proposes removing \"programmatically\" as a synonym of \"programmatically determinable\".\n\nIf PR #886 is merged, the word \"programmatically\" will no longer reference the glossary. However, it is difficult to recommend a revision that would maintain the glossary link because the intent of this provision is not clear.\n\nEnsuring that changes of focus are programmatically detectable is not the responsibility of content authors. Platforms that have an accessibility API, both web and non-web, ensure that focus change events are triggered in the API in response to any content events that change focus. In other words, when content authors change focus, assistive technologies will be aware.\n\nSo, what is the intent of the requirement that \"When the focus changes on-focus or automatically, the user is notified programmatically?\"",
       "url": "https://github.com/w3c/wcag3/issues/897",
-      "comments": []
+      "comments": [
+        {
+          "user": "HelenBurge",
+          "created": "2026-11-30T14:45:35Z",
+          "body": "I have added a note as agree"
+        }
+      ]
     },
     "900": {
       "number": 900,
@@ -12106,12 +12169,23 @@
       "labels": [],
       "user": "kinti",
       "created": "2026-10-25T03:09:56Z",
-      "updated": "2026-10-25T03:09:56Z",
+      "updated": "2026-11-28T14:23:54Z",
       "closed": null,
-      "commentCount": 0,
+      "commentCount": 2,
       "body": "Hello,\n\nI maintain an open-source WCAG 2.2 auditing engine (a11y-toolkit, MIT, 32 MCP tools) that also powers a small production accessibility service.\nAfter the September 2026 Working Draft, we shipped a preview tool that takes a regular WCAG 2.2 audit report from a real site and re-groups its findings under the draft's 46 outcomes, with the draft's exact outcome names. It deliberately produces no score, tier or conformance claim - and that constraint itself taught us things relevant to your open review questions.\n\nOn \"does the single conformance level plus tags/tiers improve on earlier drafts\": re-grouping real findings under outcomes turned out to be the most legible artifact we have ever handed to non-specialist stakeholders - teams can finally see where their 2.2 findings would land. But the value hinges on a WCAG 2 → 3 mapping that does not exist yet. We had to curate our own (49 signal-reachable 2.2 criteria onto the 46 outcomes, n:m). Our concern: without even a non-normative mapping annex, every third party will invent a different bridge, and the ecosystem will fragment before the standard lands. An informative mapping annex, even marked \"expected to\nchange\", would anchor tools and trainers alike.\n\nOn \"tags-based approach vs the alternative scoring approach\": we chose not to emit numbers precisely because scoring is still an open question here - publishing a score would pre-adopt a position the Group has not decided. \nPractice says the pull toward numbers is enormous: every stakeholder asks for \"the WCAG 3 score\" anyway. If the Group wants to avoid a score-comparison culture forming around tiers, the final reporting model will need tiers that carry meaning without numeric totals.\n\nOne operational note: at the current ~6-month draft cadence, tooling re-baselines twice a year (we pin outcomes by number + exact name).\nStable outcome identifiers across drafts would reduce that cost for everyone implementing early.\n\nWe are happy to share the curated mapping and anonymized outcome distributions from real sites if useful. The preview tool is open source:\nhttps://github.com/kinti/a11y-toolkit (a11y_wcag3_preview).\n\nDisclosure: I drafted this message with AI assistance for structure and\nEnglish phrasing.\n\nJesús Quintana\nAccessibility practitioner since 2003\nhttps://jquin.net",
       "url": "https://github.com/w3c/wcag3/issues/941",
-      "comments": []
+      "comments": [
+        {
+          "user": "thibaudcolas",
+          "created": "2026-11-28T09:44:44Z",
+          "body": "Pre-existing issue about mapping: #284"
+        },
+        {
+          "user": "kinti",
+          "created": "2026-11-28T14:23:54Z",
+          "body": "Thanks for the link, Thibaud, I'd missed that one. Good to know it's planned; I'll follow #284 for that part.\n\nOne thing from our side that might help once that work starts: we mapped 51 WCAG 2.2 criteria to the draft's outcomes and re-checked every row against the published text. Three criteria have nothing to map to: 2.4.5 Multiple Ways, 2.5.8 Target Size (already in #808) and 3.2.2 On Input. A few others only reach supplemental requirements, 2.2.1 Timing Adjustable among them, which is level A. The table is at outcome level, not provision level yet. If it's useful as a starting point, happy to share it."
+        }
+      ]
     },
     "942": {
       "number": 942,
@@ -12655,9 +12729,9 @@
       "labels": [],
       "user": "kinti",
       "created": "2026-11-23T22:25:19Z",
-      "updated": "2026-11-23T23:45:46Z",
+      "updated": "2026-11-27T22:36:13Z",
       "closed": null,
-      "commentCount": 1,
+      "commentCount": 2,
       "body": "Hi. While reading [Keyboard focus appearance](https://www.w3.org/TR/wcag-3.0/#x2-3-1-keyboard-focus-appearance) in the 10 September 2026 Working Draft, we got stuck on three of its provisions.\n\n- [Default focus indicator used](https://www.w3.org/TR/wcag-3.0/#x2-3-1-1-default-focus-indicator-used) is supplemental: \"The focusable item uses the user agent default focus indicator.\"\n- [Focus indicator contrast sufficient](https://www.w3.org/TR/wcag-3.0/#x2-3-1-2-focus-indicator-contrast-sufficient) is core: \"If a custom focus indicator is used, it has sufficient adjacent contrast and change of contrast.\" It applies when \"the user agent's default focus indicator is replaced by a custom focus indicator\".\n- [Focus indicator size sufficient](https://www.w3.org/TR/wcag-3.0/#x2-3-1-3-focus-indicator-size-sufficient) is supplemental and has the same condition.\n\nRead together, a page that removes the browser's focus indicator and adds nothing meets every core requirement in the guideline. The first provision is not required, and the other two only come into play when there is a custom indicator. The guideline is about users being able to see which element has keyboard focus, and WCAG 2.2 asks for that in [2.4.7 Focus Visible](https://www.w3.org/TR/WCAG22/#focus-visible) at level AA (the [user need is documented](https://www.w3.org/WAI/WCAG22/Understanding/focus-visible.html) there).\n\nIt's easy to see. A page with two buttons:\n\n```html\n<style>\n  button { display: block; margin: 40px 0; width: 260px; }\n  #b2:focus { outline: none; }\n</style>\n<button>Default indicator</button>\n<button id=\"b2\">Outline removed, nothing added</button>\n```\n\nWith Tab, the first button changes as it gets focus and the second one doesn't change at all. We checked this in Chromium 147 with screenshots before and after focus. As a control, giving the second button its outline back makes its image change again.\n\nIs the gap intentional? If not, two ways out come to mind:\n\n1. Have the condition of \"Focus indicator contrast sufficient\" cover the browser's indicator being removed, not only replaced.\n2. A new core requirement: when an interactive element receives keyboard focus, there is a visible focus indicator.\n\nThe first is a one-line change. Linking [#269](https://github.com/w3c/wcag3/issues/269), the existing thread for this guideline.\n\nScope: this is a reading of the published text. We only checked that something visible changes, not its contrast or size, which the other two provisions already cover.",
       "url": "https://github.com/w3c/wcag3/issues/984",
       "comments": [
@@ -12665,6 +12739,11 @@
           "user": "mraccess77",
           "created": "2026-11-23T23:45:46Z",
           "body": "I guess it depends on whether you consider hiding the default focus indicator a \"custom indicator\" - but I agree that may not be apparent or how people interpret it."
+        },
+        {
+          "user": "kinti",
+          "created": "2026-11-27T22:36:13Z",
+          "body": "Thanks, Matt. That's exactly the question. \"Focus indicator contrast sufficient\" applies when \"the user agent's default focus indicator is replaced by a custom focus indicator\". If removing it counts as adding a custom one, that isn't written anywhere, and the requirement ends up asking for contrast on something that doesn't exist.\n\nTwo one-line changes would close it, depending on what the group prefers:\n\n1. Have the condition read that it applies when the content author replaces, removes or otherwise changes the user agent's default focus indicator.\n2. Make \"Default focus indicator used\" core instead of supplemental.\n\nThe first keeps the structure as it is. If that works, we're happy to open a PR with that wording, and if you'd rather make the change yourselves, that's fine too."
         }
       ]
     },
@@ -12675,10 +12754,10 @@
       "labels": [],
       "user": "ryan-moukhaiber",
       "created": "2026-11-23T22:25:47Z",
-      "updated": "2026-11-23T23:33:38Z",
+      "updated": "2026-11-30T15:51:32Z",
       "closed": null,
-      "commentCount": 2,
-      "body": "Hi all! First time posting here. I'm a UX/UI Designer and Accessibility SME at my organization.\n\nWe've had some interesting internal discussions around making read-only content keyboard focusable, which led me to review the proposed \"Focus relevant\" requirement in WCAG 3.\n\nI noticed what appears to be a departure from the guidance in the Understanding document for WCAG 2.2 SC 2.4.3 (Focus Order), which acknowledges that static/non-interactive elements can receive focus, provided they don't impede operation or result in a confusing or illogical focus order.\n\nHowever, WCAG 3 proposes: \n\n> The focus order does not include hidden, static, or groups of repeated interactive elements.\n\nI'm curious about the underlying rationale for this change.\n\nFor context, our current implementation presents read-only values visually as static text, but programmatically exposes them as read-only textboxes using ARIA and includes them in the sequential Tab order.\n\nThe design intent was to facilitate direct access to potentially important information (e.g., application numbers) for keyboard-only users and screen reader users navigating in focus mode. Another potential benefit of making these values focusable is facilitating keyboard-based text selection and copying.\n\nHowever, this introduces a potential usability trade-off. On summary pages, where previously entered form values are presented as read-only text, every value becomes an additional Tab stop. While this pattern may facilitate direct access to individual values, it may also increase the navigation effort required to reach actionable elements. To my knowledge, we haven't received any specific feedback indicating that our current pattern introduces accessibility or usability barriers, though this doesn't necessarily mean those barriers don't exist.\n\nI'm interested in understanding a few things:\n\n- What informed this apparent departure from the more permissive approach in WCAG 2.2? \n- Does the proposed requirement distinguish between static content and read-only controls (e.g., read-only textboxes)? If so, is that distinction based on the programmatically determined role or the actual functionality available to the user?\n- Is the intent to exclude static content from the sequential Tab order entirely, or were exceptions considered where introducing focus may provide a meaningful accessibility/usability benefit (e.g., for screen reader users navigating in focus mode)?\n- My goal is to better understand the rationale behind this proposed requirement and evaluate our existing design pattern against these potentially competing user needs, rather than simply designing for conformance.\n\nI appreciate that WCAG 3 is still in development and that some of these details may not have been fully explored yet. I wanted to bring this particular use case forward for consideration as the requirement continues to evolve.\n\nI'd welcome any insight into the discussions.\n\nThanks!",
+      "commentCount": 3,
+      "body": "Hi all! First time posting here. I'm a UX/UI Designer and Accessibility SME at my organization.\n\nWe've had some interesting internal discussions around making read-only content keyboard focusable, which led me to review the proposed \"Focus relevant\" requirement in WCAG 3.\n\nI noticed what appears to be a departure from the guidance in the Understanding document for WCAG 2.2 SC 2.4.3 (Focus Order), which acknowledges that static/non-interactive elements can receive focus, provided they don't impede operation or result in a confusing or illogical focus order.\n\nHowever, WCAG 3 proposes: \n\n> The focus order does not include hidden, static, or groups of repeated interactive elements.\n\nI'm curious about the underlying rationale for this change.\n\nFor context, our current implementation presents read-only values visually as static text, but programmatically exposes them as read-only textboxes using ARIA and includes them in the sequential Tab order.\n\nThe design intent was to facilitate direct access to potentially important information (e.g., application numbers) for keyboard-only users and screen reader users navigating in focus mode. Another potential benefit of making these values focusable is facilitating keyboard-based text selection and copying.\n\nHowever, this introduces a potential usability trade-off. On summary pages, where previously entered form values are presented as read-only text, every value becomes an additional Tab stop. While this pattern may facilitate direct access to individual values, it may also increase the navigation effort required to reach actionable elements. To my knowledge, we haven't received any specific feedback indicating that our current pattern introduces accessibility or usability barriers, though this doesn't necessarily mean those barriers don't exist.\n\nI'm interested in understanding a few things:\n\n- What informed this apparent departure from the more permissive approach in WCAG 2.2? \n- Does the proposed requirement distinguish between static content and read-only controls (e.g., read-only textboxes)? If so, is that distinction based on the programmatically determined role or the actual functionality available to the user?\n- Is the intent to exclude static content from the sequential Tab order entirely, or were exceptions considered where introducing focus may provide a meaningful accessibility/usability benefit (e.g., for screen reader users navigating in focus mode)?\n\nMy goal is to better understand the rationale behind this proposed requirement and evaluate our existing design pattern against these potentially competing user needs, rather than simply designing for conformance.\n\nI appreciate that WCAG 3 is still in development and that some of these details may not have been fully explored yet. I wanted to bring this particular use case forward for consideration as the requirement continues to evolve.\n\nI'd welcome any insight into the discussions.\n\nThanks!",
       "url": "https://github.com/w3c/wcag3/issues/985",
       "comments": [
         {
@@ -12690,9 +12769,97 @@
           "user": "mraccess77",
           "created": "2026-11-23T23:33:38Z",
           "body": "WCAG 3 is still early draft and no final decision has been made. Including read-only content so that it can be copied etc. would seem to be allowed and necessary.  Personally, I'd say the actual functionality available to the user is what should be considered but this may be informed by the element and it's properties."
+        },
+        {
+          "user": "ryan-moukhaiber",
+          "created": "2026-11-30T15:51:32Z",
+          "body": "Thanks both for the insights and cross-references!\n\nThe distinction between the actual functionality available to the user and the programmatically determined role is particularly helpful in informing our internal design discussions.\n\nI appreciate that WCAG 3 is still in development, and I'm glad I could bring this particular use case forward for consideration as the requirement continues to evolve."
         }
       ]
+    },
+    "987": {
+      "number": 987,
+      "title": "default readable text style characteristics",
+      "state": "open",
+      "labels": [
+        "i18n",
+        "Path: Text and wording"
+      ],
+      "user": "lbeaze",
+      "created": "2026-11-25T17:54:50Z",
+      "updated": "2026-11-28T02:33:58Z",
+      "closed": null,
+      "commentCount": 4,
+      "body": "As we develop the new WCAG 3 provision for readable text, we need to understand how characteristics such as **text size, typeface characteristics**, **weight**, and **color/contrast** contribute to readability across the world's languages and writing systems.\n\nWe particularly welcome contributions from people with expertise in typography, readability, low vision, vision science, internationalization, writing systems, and languages using scripts such as Arabic, Devanagari, Chinese, Japanese, Korean, Thai, Hebrew, and others.\n\nFor this discussion, we propose holding the viewing environment constant by using the CSS reference pixel as the baseline.\n\nThe CSS reference pixel is based on the visual angle of one pixel on a device with a pixel density of 96 dpi viewed at a nominal distance of 28 inches. One reference pixel therefore subtends approximately **0.0213 degrees of visual angle**.\n\nUsing this baseline allows us to avoid attempting to separately account for combinations of:\n\n- physical screen resolution,\n- screen size,\n- display scaling,\n- browser or operating-system scaling,\n- zoom, and\n- viewing distance.\n\nThe purpose of this assumption is **not to suggest that people actually use devices under identical conditions**. Rather, it gives us a consistent reference condition from which the characteristics of the rendered text itself can be discussed.\n\nUser adaptations such as zoom or text enlargement are important accessibility mechanisms, but our goal is to determine what constitutes an appropriate **default rendered text style before user adaptation occurs**.\n\n## Questions for contributors\n\nWe would particularly value evidence and expertise addressing the following questions:\n\n### 1. Text size\n\nWhat constitutes an appropriate default text size for continuous reading in your language or writing system?\n\nIf CSS `font-size` is not an adequate way of expressing that requirement, what measurement would better represent the size of the text that readers actually perceive?\n\nFor example, should we be considering characteristics such as x-height, cap height, character body, apparent glyph height, or another script-specific measurement?\n\n### 2. Typeface and glyph characteristics\n\nWhich characteristics of a typeface significantly affect readability in your writing system?\n\nExamples might include:\n\n- stroke width or weight,\n- character complexity,\n- counters and other internal spaces,\n- x-height or equivalent script-specific dimensions,\n- glyph differentiation,\n- diacritics and marks,\n- joining or shaping behavior,\n- character spacing,\n- word spacing, or\n- line spacing.\n\nAre there characteristics that are particularly important for readers with low vision or other reading-related disabilities?\n\n### 3. Weight\n\nWhat constitutes an appropriate default stroke or font weight?\n\nCan useful thresholds be expressed consistently across fonts and writing systems, or does weight need to be evaluated relative to other characteristics of the typeface?\n\n### 4. Color and contrast\n\nHow do text size, stroke weight, and typeface characteristics interact with the contrast needed for readable text?\n\nAre there writing systems for which the relationship between apparent character size, stroke width, and contrast differs significantly from Latin text?\n\n### 5. Script-specific considerations\n\nWhat characteristics essential to readability in your writing system would be missed if this provision were developed primarily from research on Latin-script text?\n\nThis is particularly important. We do not want to create a nominally international requirement whose underlying model of typography is actually Latin-specific.\n\n## Evidence we are looking for\n\nContributions do not need to propose complete WCAG language.\n\nUseful contributions include:\n\n- peer-reviewed readability or legibility research,\n- vision-science research,\n- typography research,\n- research involving people with low vision or other disabilities,\n- existing national or international standards,\n- established typographic guidance,\n- research comparing typefaces or writing systems,\n- relevant W3C Internationalization work,\n- examples demonstrating why the same nominal CSS font size produces different readability outcomes, and\n- expert observations that identify questions requiring additional research.\n\nWhen possible, please identify the **language, writing system, population, viewing conditions, and measurement method** covered by the evidence.\n\n## Intended outcome\n\nThe goal is not necessarily to discover one universal font size.\n\nThe goal is to determine whether we can describe a **common, testable model for the default characteristics of readable text**, while allowing the values or measurements used by that model to reflect meaningful differences among languages and writing systems.\n\nThe findings collected here can then inform the normative language, methods, and supporting guidance for the WCAG 3 readable-text provision.\n\nIn other words, we are trying to answer:\n\n**Given a common visual reference condition, what properties of rendered text make it readable, and how should those properties be measured across the world's writing systems?**\n",
+      "url": "https://github.com/w3c/wcag3/issues/987",
+      "comments": [
+        {
+          "user": "lbeaze",
+          "created": "2026-11-25T17:55:08Z",
+          "body": "As you can imagine, this is not a new conversation and we have several GitHub issues and W3C resources that can inform this discussion. You do not\n\n## Related W3C Resources \nWCAG 3 Editor's Draft, 2.2 Text and Wording > [2.2.1 Text Appearance](https://w3c.github.io/wcag3/guidelines/#text-appearance) (what we're improving) \n\n[Language matrix: International typography on the Web](https://www.w3.org/International/typography/gap-analysis/language-matrix.html) (W3C i18n) \n\n## Related GitHub issues\n[Requirements: Text appearance](https://github.com/w3c/wcag3/issues/266), #266 - very complete physiology to tech feature mapping \n[[Blocks of text readable (minimum)] make text characteristics optional?](https://github.com/w3c/wcag3/issues/548\n), #548 \n[Ambiguity of the term \"character\" and its impact on internationalization and testability](https://github.com/w3c/wcag3/issues/546\n), #546\n[Text Appearance - Text style readable (minimum)](https://github.com/w3c/wcag3/issues/536\n), #536 \n[Customization questions about Readable blocks of text (enhanced)](https://github.com/w3c/wcag3/issues/485\n), #485\n[Customization questions about Readable text style (enhanced)](https://github.com/w3c/wcag3/issues/484), #484\n[What counts as \"most text\" in Readable Text Style (minimum)?](https://github.com/w3c/wcag3/issues/475\n), #475\n[Alternative link style method for high link-density content (addition to Guideline 1.4 – Adjustable text style)](https://github.com/w3c/wcag3/issues/413), #413\n[2.2.1 Text Appearance: reformulate minimum size requirements?](https://github.com/w3c/wcag3/issues/407), #407\n[1.4 Distinguishable - Missing Change of font family](https://github.com/w3c/wcag3/issues/340), #340\n[Bidirectional text support](https://github.com/w3c/wcag3/issues/105), #105\n[Research reference for Adequate Time and Text and Wording](https://github.com/w3c/wcag3/issues/97\n), #97\n[1.4.8 Visual Presentation += Fonts](https://github.com/w3c/wcag3/issues/161), #161\n[Consider adding guideline for Accessible Type Faces](https://github.com/w3c/wcag3/issues/245), #245"
+        },
+        {
+          "user": "murata2makoto",
+          "created": "2026-11-26T12:52:45Z",
+          "body": "There are a lot of research papers, but here is a systematic review, although it is restricted to Latin alphabet-based languages.\n\nHo Sang, B., & Petraca, D. (2025). [Beyond (type)face value:  A systematic literature review examining design factors \ninfluencing the legibility and readability of typography](https://www.visible-language.org/Issue-59-3/VL-59-3-Ho-Sang-Petraca-8855.pdf).  Visible Language, 59(3), 262–294. \n\nIt covers 42 peer-reviewed empirical studies (2000–2025). Two of its key findings are directly relevant here: (2) no single type size or typeface optimizes readability for everyone in every situation, and (3) familiarity may be a significant legibility and readability factor.\n\nI agree that it would be good to have a precise, testable model if the evidence supported one. But even for Latin-based languages, what is actually known is very limited, and for other writing systems far less is known. If familiarity matters, the optimal values depend on the reader's own reading experience, not only on the writing system.\n\nSo any default values can only be a reasonable starting point. What we can firmly require is that users be able to adapt the presentation to their own needs.\n"
+        },
+        {
+          "user": "taroyamamoto-451",
+          "created": "2026-11-27T01:58:27Z",
+          "body": "The comments below are based on my experience with traditional typography for printed books and may not necessarily be directly applicable to the issues being discussed in the context of improving the accessibility of electronic documents. Nevertheless, I hope they may offer some useful perspectives as a starting point for your discussions.\n\n**Type size**\nIn Japanese typography, type size has traditionally been specified in terms of the dimensions of the em body. Although some contemporary Japanese fonts have non-square type bodies, their type size still tends to be specified with reference to the height of the body. Even when more progressive approaches involving variable body dimensions are adopted, these dimensions tend to be defined in fixed proportions relative to the traditional em body.\n\nAs with Latin typefaces, even in traditional Japanese typefaces with uniform square bodies, the actual dimensions of the glyphs do not necessarily correspond to those of the type body when type size is specified in the traditional manner. Glyphs are generally designed to be smaller than the em body, and their actual dimensions depend on the typeface design. Consequently, specifying the same type size results in type bodies of identical dimensions, but not necessarily in glyphs of identical size.\n\nTraditionally, for text printed on paper and intended to be read at a viewing distance of 30–40 cm, type sizes ranging from 8 to 10.5 pt are commonly used.\n\n**Stroke width or weight**\nAs with Latin roman typefaces, in Mincho-style* Japanese typefaces, which are often used for body text at small sizes, it is important to ensure that the horizontal strokes are not too thin. When a Gothic-style (sans-serif) Japanese typeface is used for body text at small sizes, its strokes should not be excessively heavy, in order to prevent the spaces between strokes from closing up.\n\nTherefore, when designing a Mincho-style typeface for body text, the horizontal strokes are generally made relatively heavy, whereas those in typefaces intended for display use can be considerably thinner.\n\nFurthermore, to achieve an effect somewhat analogous to optical scaling, the heavier weights of a typeface family, with their thicker vertical strokes (and thinner horizontal strokes in the Mincho style), tend to be intended for display use, while the lighter weights, with their thinner vertical strokes, (and thicker horizontal strokes in the Mincho style) tend to be intended for body text. This is based on the assumption that display typefaces are generally used at larger sizes, whereas body text typefaces are used at smaller sizes.\n\n* ⸺\nThe Mincho style in Japanese typeface design is characterized by horizontal strokes that are considerably thinner than the vertical strokes, as in Modern or Neoclassical Roman typefaces such as Bodoni, Didot and Walbaum.\n\n**Character complexity**\nMany _kanji_ (Chinese ideographic characters) consist of a large number of strokes. In traditional Japanese fonts with uniform square bodies, the body dimensions remain constant throughout the font. It is therefore necessary to make subtle adjustments to the weight of individual strokes in complex _kanji_ glyphs, taking into account how each stroke contributes to the overall distribution of physical and visual density within the glyph, as well as its relative importance in character recognition.\n\nNevertheless, glyphs with a large number of strokes may inevitably be less legible, since glyphs with widely varying stroke counts must all be accommodated within the same fixed body dimensions.\n\n**Counters and other internal spaces**\nLegibility cannot be improved simply by enlarging the counters within a particular subset of character components. Rather, it is more important to maximize the average total area of the internal spaces within glyphs while ensuring that these spaces are distributed as evenly as possible.\n\n**Character spacing**\nIn traditional fixed-width Japanese typefaces intended for body text, if the glyphs are too large in relation to the square em body, the surrounding margins become smaller. This reduces the space between adjacent glyphs and consequently impairs readability.\n\nTypically, a Japanese typeface intended for body text is designed so that the dimensions of a _kanji_ glyph are approximately 90–93% of those of the em body. This ratio is referred to here as the letter-face ratio. Display typefaces tend to have larger letter-faces.\n\n**Line spacing**\nUnlike Latin glyphs, _kanji_ glyphs typically occupy more than 90% of the height of the em body. Japanese text therefore requires relatively generous interlinear spacing, because it lacks the additional vertical white space naturally created in Latin text by letters without ascenders or descenders.\n\nTraditionally, an interlinear space of between 0.5 and 1 em is used, with an average of approximately 0.75 em. However, since each typeface has its own characteristic letter-face ratio, the interlinear spacing should be reduced for typefaces with smaller letter-faces and increased for those with larger letter-faces.\n\n**Stroke weight**\nEach typeface has its own characteristic stroke weights. Even among Latin typefaces, the range of stroke weights generally considered appropriate for body text varies according to the style of the typeface, such as roman or sans-serif.\n\nAs a general tendency, however, Mincho-style typefaces intended for body text often have vertical strokes thinner than 80/1000 em and horizontal strokes thicker than 26/1000 em, while Gothic-style (sans-serif) typefaces often have vertical strokes thinner than 80/1000 em.\n\nThe observations presented above are based on my own experience with traditional Japanese typography and assume that the text is printed on paper using a high-resolution printer (more than 1,200 dpi). Typography on LCDs and other low-resolution displays requires separate consideration and discussion.\n\n"
+        },
+        {
+          "user": "taroyamamoto-451",
+          "created": "2026-11-28T02:33:03Z",
+          "body": "I corrected an error in the comments that I wrote above.\n\nI originally wrote:\n> . . . Mincho-style typefaces intended for body text often have vertical strokes thinner than 80/1000 em and horizontal strokes thicker than 22/1000 em, . . . \n\nBut I updated it as follows:\n\n> . . . Mincho-style typefaces intended for body text often have vertical strokes thinner than 80/1000 em and horizontal strokes thicker than 26/1000 em, . . .\n\nI examined several popular Mincho-style typefaces and found that their minimum horizontal stroke width was 28/1000 em. However, I think 26/1000 em is a more appropriate minimum horizontal stroke width for Mincho-style typefaces, because at a viewing distance of 300 mm, the angular resolution of the human eye, generally considered to be one arcminute, corresponds to approximately 26/1000 em for 9.5 pt type.\n\nThis does not mean that Mincho-style typefaces with horizontal strokes thinner than 26/1000 em are illegible, as horizontal stroke width is only one of the factors contributing to legibility. However, I think thicker horizontal strokes generally improve the legibility of body text.\n\n"
+        }
+      ]
+    },
+    "989": {
+      "number": 989,
+      "title": "[Captions equivalent (prerecorded)] Example: a caption changes a task-critical instruction",
+      "state": "open",
+      "labels": [],
+      "user": "liuzhao48252",
+      "created": "2026-11-28T17:07:32Z",
+      "updated": "2026-11-28T17:07:32Z",
+      "closed": null,
+      "commentCount": 0,
+      "body": "**Provision:** [WCAG 3.0 §2.1.5, Captions equivalent (prerecorded)](https://www.w3.org/TR/2026/WD-wcag-3.0-20260910/#captions-equivalent-prerecorded). This is a concrete assessment example for the caption accuracy question in #23, not a proposal for a new requirement.\n\nIn a synthetic prerecorded training video, the audio at 02:14 says “wait 50 minutes before continuing,” but the released caption says “wait 15 minutes.” That segment does not convey equivalent information: a viewer relying on captions would act at a different time. A high overall word-accuracy score should not override that finding.\n\nCould the guidance include a short example like this? For a reproducible check, compare the final caption track with the published audio and record the timestamp, the spoken and captioned values, and whether the difference changes the instruction. Durations, quantities, units, and conditions that govern the next action are useful checkpoints; they do not replace assessment of the full caption track.",
+      "url": "https://github.com/w3c/wcag3/issues/989",
+      "comments": []
+    },
+    "990": {
+      "number": 990,
+      "title": "Changing time limits conveyed from supplemental to assertion",
+      "state": "open",
+      "labels": [
+        "Path: Errors⹁ task completion and help",
+        "P - Time limits conveyed"
+      ],
+      "user": "joshuaboele",
+      "created": "2026-11-30T14:51:53Z",
+      "updated": "2026-11-30T14:53:50Z",
+      "closed": null,
+      "commentCount": 0,
+      "body": "Hi all,\n\nBeen working on the assertions and supplemental requirements under 2.9.2 and the more I'm working on the issues such as 'no unnecessary time limits' the more I feel like changing 'time limits conveyed' to assertion would be a good step.\n\nThe other assertions / supplemental requirements require the technologies to have no (unnecessary) time limits and to be adjustable. Wouldn't it make sense to require processes that have time limits that they convey the information to the user at the start of a process?\n\nThis would also make the other requirements much easier to test.",
+      "url": "https://github.com/w3c/wcag3/issues/990",
+      "comments": []
+    },
+    "992": {
+      "number": 992,
+      "title": "Requesting standardize accessible QR code patterns in WCAG: Require programmatic/non-camera alternatives (e.g., send link via email/SMS, direct URL) for desktop QR flows",
+      "state": "open",
+      "labels": [],
+      "user": "AmruthRaj-David",
+      "created": "2026-11-30T18:44:59Z",
+      "updated": "2026-11-30T18:44:59Z",
+      "closed": null,
+      "commentCount": 0,
+      "body": "**Summary**\nI understand that WCAG is technology-agnostic and has no formal spec dictating how QR codes themselves must work or be designed.\n\nHowever, because desktop-to-mobile QR scan flows are not explicitly specified as a standard pattern in WCAG, websites routinely omit accessible alternatives such as a \"Send me the link to my mobile/email\" option, a clickable link, or a copyable URL. Because organizations treat WCAG as their Bible, anything left implicit in WCAG is treated by engineering teams as optional.\n\n**The core problem:**\nWhen a desktop webpage renders only a graphical QR code to complete an action (such as authentication, app handoff, or payment), it creates a hard wall for anyone who cannot physically hold and aim a secondary camera at their monitor:\n\n- **Users with shaky hands or tremors:** Holding a phone steady enough to frame and focus on a desktop screen is difficult or impossible.\n- **Users with no hands or mounted devices:** Users relying on eye-tracking, voice control, switch access, or wheelchair-mounted devices cannot pick up a phone and aim it at a screen.\n- **Single-device users (disability or situational):** A user navigating solely on one device cannot scan an image displayed on that very screen. For example, someone using a desktop computer in a public library or restricted workspace where mobile phones are not allowed, or someone who simply isn't using a phone at that moment, is completely locked out whereas sending a link to their email or mobile number lets them complete the step on their own terms.\n\n**Requesting to define a standard accessible QR code pattern in WCAG (or Adding an explicit note to website Developers)**\nI humbly request that WCAG explicitly establish a standard or at minimum add an explicit note for website developers on how QR codes should be implemented on web pages, either through Understanding document updates, a new Sufficient/Advisory Technique, or WCAG 3.0 outcome guidance if there isn't any.\n\nNever QR-Only (Mandatory Non-Camera Equivalent): Any QR code rendered on a screen that initiates a user flow or navigation must be accompanied by an accessible, keyboard-operable alternative on the same screen such as:\n\n- A \"Send link to my email / mobile (SMS)\" trigger\n- A direct clickable link or copyable short URL/device code\n\n**Question for the Working Group**\nShould a standardized UI/interaction pattern for QR codes also be proposed to the WAI-ARIA Authoring Practices Guide (APG) (https://w3.org)? Even if APG documents widget patterns, codifying this directly inside WCAG (and WCAG 3.0) is essential organizations rely on WCAG as their compliance bible, and explicit guidance there is what actually changes how developers design QR flows at scale.",
+      "url": "https://github.com/w3c/wcag3/issues/992",
+      "comments": []
     }
   },
-  "fetchedAt": "2026-11-24T00:33:43.734Z"
+  "fetchedAt": "2026-12-01T03:30:21.086Z"
 }
