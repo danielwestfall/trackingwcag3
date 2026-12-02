@@ -17,6 +17,7 @@
     "cspell": "cspell .",
     "test:factuality": "node scripts/red-team-factuality.mjs && node scripts/check-quotes.mjs && node scripts/check-quick-check.mjs",
     "fetch:discussions": "node scripts/fetch-provision-discussions.mjs",
+    "fetch:minutes": "node scripts/fetch-agwg-minutes.mjs",
     "merge:summaries": "node scripts/merge-discussion-summaries.mjs",
     "preview": "astro preview",
     "publish-w3c": "WCAG_PUBLISH=1 astro build --force",

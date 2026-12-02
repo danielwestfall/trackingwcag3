@@ -54,6 +54,20 @@ const link = (p: string) => `${base}${p.startsWith("/") ? p : "/" + p}`;
     </div>
   </section>
 
+  <!-- Pending Editor's Draft Removal -->
+  <section class="intro-alert pending-removal-alert" aria-label="Pending provision removal in the WCAG 3 editor's draft">
+    <div class="alert-icon" aria-hidden="true">⚠️</div>
+    <div class="alert-body">
+      <h2>Queued for Removal in the WCAG 3 Editor's Draft</h2>
+      <p>
+        <a href={link("/plain-english/provision/virtual-cursor-supported/")}><strong>Virtual cursor supported</strong></a>
+        {" "}(currently a developing core requirement under <em>User control &rarr; Assistive technology control</em>) is still in the draft, but
+        {" "}<a href="https://github.com/w3c/wcag3/pull/969" target="_blank" rel="noopener noreferrer">PR #969</a>
+        {" "}was tagged <code>Management: Approved for Merge</code> on 30 November 2026 after the September 2026 AGWG provision survey drew no comments in favor of keeping it (individual WBS survey responses are W3C member-only).
+      </p>
+    </div>
+  </section>
+
   <!-- Removals List -->
   <section class="removals-section">
     <div class="removals-grid">
@@ -807,6 +821,25 @@ const link = (p: string) => `${base}${p.startsWith("/") ? p : "/" + p}`;
   :global(html[data-theme="light"]) .debates-header  h3 {
     color: #6b21a8;
   }
+  .pending-removal-alert {
+    background: rgba(245, 158, 11, 0.1);
+    border-color: rgba(245, 158, 11, 0.4);
+  }
+  .pending-removal-alert a {
+    color: var(--text-accent);
+    text-decoration: underline;
+  }
+  :global(html[data-theme="light"]) .pending-removal-alert {
+    background: #fffbeb;
+    border-color: #fcd34d;
+  }
+  :global(html[data-theme="light"]) .pending-removal-alert h2 {
+    color: #92400e;
+  }
+  :global(html[data-theme="light"]) .pending-removal-alert a {
+    color: #0369a1;
+  }
+
   :global(html[data-theme="light"]) .outcome-box {
     background: #ecfdf5;
     border-color: #a7f3d0;

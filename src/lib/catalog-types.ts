@@ -45,6 +45,13 @@ export interface Wcag3Annotation {
   slug?: string;
   generated?: boolean;
   translatedFrom?: string;
+  pendingChange?: {
+    label: string;
+    summary: string;
+    prNumber: number;
+    prUrl: string;
+    updated?: string;
+  };
   plainEnglish?: {
     summary?: string;
     whyItMatters?: string;

@@ -5,6 +5,13 @@
     "whyItMatters"
   ],
   "translatedFrom": "guidelines/groups/user-control/assistive-technology-control/virtual-cursor-supported.md",
+  "pendingChange": {
+    "label": "Queued for Removal in Editor's Draft",
+    "summary": "Still present in the current editor's draft and the 10 September 2026 Working Draft, but PR #969 (Removing provision - Virtual cursor supported) received the Management: Approved for Merge label on 30 November 2026 after the September 2026 AGWG provision survey drew no comments in favor of keeping it. Individual WBS survey responses are W3C member-only.",
+    "prNumber": 969,
+    "prUrl": "https://github.com/w3c/wcag3/pull/969",
+    "updated": "2026-11-30"
+  },
   "plainEnglish": {
     "summary": "Assistive technologies can reach content and interactions when they use a separate point of regard or focus - the virtual cursor a screen reader moves through the page independently of keyboard focus.",
     "whyItMatters": "Screen reader users read with the virtual cursor. Content that only responds to real keyboard focus is reachable but unreadable."

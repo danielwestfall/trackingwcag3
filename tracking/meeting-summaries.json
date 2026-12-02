@@ -1,0 +1,84 @@
+{
+  "_about": "Hand-written plain-English summaries of public W3C AGWG meeting minutes (merged by scripts/fetch-agwg-minutes.mjs into public/data/wcag3-meetings.json). Every bullet is grounded directly in the linked W3C minutes URL. Avoid quotation marks around 4+ word phrases so check-quotes.mjs stays clean.",
+  "meetings": {
+    "2026-12-01": {
+      "headline": "Criteria for core requirements (PR #980) and first discussion of an onramp for technically difficult provisions.",
+      "highlights": [
+        "Reviewed survey feedback on PR #980 (Criteria for requirements), splitting risk and physical harm definitions with examples; chairs confirmed PR #980 will return to the group before merging after Matt King asked about removing friction from core requirements.",
+        "Held an initial discussion on creating an onramp for technically difficult barriers (such as prerecorded sign language and long-form text summaries), weighing WCAG 1's interim-solution precedent, scope limits for small sites, and current limits of machine voices and AI.",
+        "Announced the November provision survey closes 15 December, a final year-end survey opens 16 December, and AGWG breaks from 21 December through 1 January."
+      ]
+    },
+    "2026-11-17": {
+      "headline": "Monthly WCAG 3 progress check-in, simplified core severity categories, and alternative-version examples.",
+      "highlights": [
+        "Monthly progress check-in reported 291 maturity steps remaining (roughly 31% left to go after the WCAG 2.2 gap analysis added items), with a fuller velocity check planned for January–February.",
+        "Proposed simplifying core severity categories by combining risk with physical harm and combining barrier with obstacle into blocker, while keeping friction and enhanced in supplemental and documenting Criteria for Requirements in the Explainer.",
+        "Walked through concrete examples of full conforming alternative versions, content alternatives, and complementary versions (flagging overlay concerns and progress towards conformance), pointing follow-up to Discussion #623."
+      ]
+    },
+    "2026-11-10": {
+      "headline": "Two resolutions to keep authoring tools and user-generated content in conformance, plus core vs. supplemental follow-up.",
+      "highlights": [
+        "Followed up on the TPAC core-versus-supplemental categorization exercise, refining definitions for supplemental friction and enhanced requirements (higher thresholds or fewer exceptions not required for base conformance).",
+        "Reviewed PR #967 (Authoring tool reporting badge and User-generated content) and resolved to keep both an authoring tools section and a user-generated content section in conformance, reworked to focus on conformance alongside survey revisions.",
+        "Opened GitHub Discussion #970 (Incorporating ATAG) to collect alternative approaches for user-generated content and authoring tools."
+      ]
+    },
+    "2026-11-03": {
+      "headline": "Conforming alternative versions survey launched, maturity-level documentation refined, and a new Accessibility Supported subgroup announced.",
+      "highlights": [
+        "Introduced the November conforming alternative versions survey by testing edge-case scenarios across sensory, physical, and cognitive needs (browser settings, e-commerce flows, calendars, and store locators).",
+        "Reviewed the Documenting Maturity Levels survey, clarifying public review outreach, consensus criteria for moving provisions to Mature, and keeping plain-language summaries inside the WCAG 3 document itself.",
+        "Reminded subgroups that all WCAG 2-adjacent provisions need to reach Developing status and called for participants in a new Accessibility Supported subgroup."
+      ]
+    },
+    "2026-10-29": {
+      "tag": "TPAC 2026 · Joint AGWG / ARIA",
+      "headline": "Joint session with ARIA on Accessibility Compat Data (ACD) as evidence for Accessibility Supported.",
+      "highlights": [
+        "Cynthia Shelly presented Accessibility Compat Data (developed with Lola Odelola) as a potential foundation for defining Accessibility Supported and Accessibility Support Sets in WCAG 3.",
+        "Participants noted WCAG 1's maintained-list approach did not scale and emphasized that compatibility testing must eventually extend beyond screen readers (for example, font sizing and non-screen-reader AT) even where AT-Driver starts with screen readers."
+      ]
+    },
+    "2026-10-27": {
+      "tag": "TPAC 2026 · Day 2",
+      "headline": "WCAG 2.2 → 3.0 gap-analysis sprint drafted exploratory provisions for five missing areas, alongside Accessibility Supported and Policy sessions.",
+      "highlights": [
+        "Accessibility Supported session focused on preventing authors from having to re-implement AT features or shoulder unsustainable cross-AT testing matrices.",
+        "Policy Document ideation examined regulator expectations across high-impact sectors (health, government, education) and compared point-in-time ACRs with ongoing EAA-style transparency statements.",
+        "Gap analysis confirmed WCAG 3 must cover WCAG 2.2 SCs before Recommendation; five breakout groups drafted exploratory text for Bypass Blocks, Low or No Background Audio, Focus Not Obscured, Target Size, and Multiple Ways."
+      ]
+    },
+    "2026-10-26": {
+      "tag": "TPAC 2026 · Day 1",
+      "headline": "TPAC town hall, auditing all 36 assertions for conformance, and debating the core-versus-supplemental dividing line.",
+      "highlights": [
+        "Town hall and six-month retrospective reviewed WCAG 3's expanded coverage for cognitive, low-vision, and Deaf users and flagged emerging questions about how browser-agnostic requirements account for AI reliability.",
+        "Audited all 36 current assertions (split between content-specific and organizational/process buckets such as alt-text style guides) to test whether assertions could ever be required for conformance.",
+        "Debated the dividing line between core requirements (obstacles that hinder access) and supplemental requirements (improvements to user experience)."
+      ]
+    },
+    "2026-10-20": {
+      "headline": "TPAC preparation, 2027–2028 schedule check, and maturity-level documentation survey.",
+      "highlights": [
+        "Prepared pre-reading and retrospective agendas for TPAC 2026 and reviewed updates to the WCAG 3 2027–2028 publication schedule.",
+        "Reviewed the Maturity Level Informative Documentation survey and continued the requirement categorization exercise."
+      ]
+    },
+    "2026-10-13": {
+      "headline": "Reviewed WCAG 3 2027–2028 schedule, WCAG 2 backlog updates, and provision tagging.",
+      "highlights": [
+        "Reviewed proposed WCAG 2 backlog changes and walked through the WCAG 3 2027–2028 schedule.",
+        "Continued part two of the requirement categorization and provision tagging exercise."
+      ]
+    },
+    "2026-10-06": {
+      "headline": "Mechanism-available framing and audio/sound terminology.",
+      "highlights": [
+        "Reviewed the definition of mechanism available (leading to GitHub Discussion #903) and introduced terminology work on audio, sound, live, and system sound (leading to GitHub Discussion #899).",
+        "Noted the September provision survey (wcag3-provision-survey-04) closing 6 October."
+      ]
+    }
+  }
+}

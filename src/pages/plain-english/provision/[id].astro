@@ -91,6 +91,18 @@ const link = (path: string) => `${base}${path.startsWith('/') ? path : '/' + pat
       Group: <strong>{item.groupSlug}</strong> &bull; Guideline: <strong>{item.guidelineSlug}</strong>
     </p>
 
+    {ann.pendingChange && (
+      <div class="pending-change-banner" role="note" aria-label={ann.pendingChange.label}>
+        <p>
+          <strong>⚠️ {ann.pendingChange.label}:</strong>{" "}
+          {ann.pendingChange.summary}{" "}
+          <a href={ann.pendingChange.prUrl} target="_blank" rel="noopener noreferrer">
+            View PR #{ann.pendingChange.prNumber} &nearr;
+          </a>
+        </p>
+      </div>
+    )}
+
     {partial && (
       <div class="unreviewed-banner partial-banner">
         <p>
@@ -1220,6 +1232,38 @@ const link = (path: string) => `${base}${path.startsWith('/') ? path : '/' + pat
   :global(html[data-theme="light"]) .summary-card .open-box h4 {
     color: #be123c;
   }
+  .pending-change-banner {
+    margin-top: 14px;
+    padding: 14px 18px;
+    border-radius: var(--radius-md);
+    background: rgba(245, 158, 11, 0.12);
+    border: 1px solid rgba(245, 158, 11, 0.4);
+    border-left: 4px solid #f59e0b;
+    color: var(--text-primary);
+    font-size: 0.92rem;
+    line-height: 1.55;
+  }
+  .pending-change-banner p {
+    margin: 0;
+  }
+  .pending-change-banner a {
+    color: var(--text-accent);
+    text-decoration: underline;
+    font-weight: 600;
+  }
+  :global(html[data-theme="light"]) .pending-change-banner {
+    background: #fffbeb;
+    border-color: #fcd34d;
+    border-left-color: #d97706;
+    color: #1e293b;
+  }
+  :global(html[data-theme="light"]) .pending-change-banner strong {
+    color: #92400e;
+  }
+  :global(html[data-theme="light"]) .pending-change-banner a {
+    color: #0369a1;
+  }
+
   :global(html[data-theme="light"]) .note-box {
     background: #f8fafc;
     border-color: #cbd5e1;

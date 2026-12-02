@@ -44,6 +44,8 @@ const readJson = (file: string) => {
 };
 const recent = readJson("wcag3-recent-activity.json");
 const weeklyNotes = readJson("wcag3-weekly-notes.json");
+const meetingsData = readJson("wcag3-meetings.json");
+const latestMeeting = meetingsData?.meetings?.[0] ?? null;
 const conformanceData = readJson("wcag3-conformance.json");
 const publishedDraft = readJson("wcag3-published.json")?.latest ?? null;
 const catalogTitles = new Map<string, string>();
@@ -162,6 +164,18 @@ const alsoMoved = recent ? [...recent.closedIssues.map((i: any) => ({ ...i, why:
               </li>
             ))}
           </ul>
+        </div>
+      )}
+
+      {latestMeeting && (
+        <div class="weekly-meeting-bar">
+          <span class="weekly-meeting-badge">🗓️ Latest AGWG Meeting · {fmtDate(latestMeeting.date, true)}</span>
+          <span class="weekly-meeting-text">{latestMeeting.headline || latestMeeting.title}</span>
+          <span class="weekly-meeting-links">
+            <a href={latestMeeting.url} target="_blank" rel="noopener noreferrer">Official W3C Minutes &nearr;</a>
+            {" · "}
+            <a href={link("/plain-english/discussions/#agwg-meetings")}>All recent meeting recaps</a>
+          </span>
         </div>
       )}
 
@@ -607,6 +621,33 @@ const alsoMoved = recent ? [...recent.closedIssues.map((i: any) => ({ ...i, why:
     margin-bottom: 6px;
   }
   .weekly-refs { white-space: normal; color: var(--text-muted); }
+  .weekly-meeting-bar {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 8px 14px;
+    padding: 12px 16px;
+    margin-bottom: 18px;
+    border-radius: var(--radius-md);
+    border: 1px solid var(--border-default);
+    background: var(--surface-subtle);
+    font-size: 0.9rem;
+    line-height: 1.5;
+  }
+  .weekly-meeting-badge {
+    font-weight: 700;
+    color: var(--text-pure);
+    white-space: nowrap;
+  }
+  .weekly-meeting-text {
+    color: var(--text-secondary);
+    flex: 1 1 280px;
+  }
+  .weekly-meeting-links {
+    white-space: nowrap;
+    color: var(--text-muted);
+    font-size: 0.85rem;
+  }
   .weekly-counts {
     list-style: none;
     display: flex;

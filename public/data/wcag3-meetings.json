@@ -1,0 +1,202 @@
+{
+  "generatedAt": "2026-12-02T04:14:10.948Z",
+  "source": "https://www.w3.org/WAI/GL/minutes/",
+  "totalMeetings": 12,
+  "meetings": [
+    {
+      "date": "2026-12-01",
+      "title": "AGWG Teleconference – 01 December 2026",
+      "url": "https://www.w3.org/2026/12/01-ag-minutes.html",
+      "topics": [
+        "Criteria for requirements survey https:// www.w3.org/ wbs/ 35422/ criteria-for-core-requirements/ results/",
+        "Introduce topic: Onramp for Technically Difficult Requirements https:// docs.google.com/ presentation/ d/ 14uZK_3khPZDvHWEN0sRiu9VZpa7kj7Xy5YnYkjhVnUw/ edit?usp=sharing"
+      ],
+      "resolutions": [],
+      "headline": "Criteria for core requirements (PR #980) and first discussion of an onramp for technically difficult provisions.",
+      "highlights": [
+        "Reviewed survey feedback on PR #980 (Criteria for requirements), splitting risk and physical harm definitions with examples; chairs confirmed PR #980 will return to the group before merging after Matt King asked about removing friction from core requirements.",
+        "Held an initial discussion on creating an onramp for technically difficult barriers (such as prerecorded sign language and long-form text summaries), weighing WCAG 1's interim-solution precedent, scope limits for small sites, and current limits of machine voices and AI.",
+        "Announced the November provision survey closes 15 December, a final year-end survey opens 16 December, and AGWG breaks from 21 December through 1 January."
+      ]
+    },
+    {
+      "date": "2026-11-17",
+      "title": "AGWG Teleconference – 17 November 2026",
+      "url": "https://www.w3.org/2026/11/17-ag-minutes.html",
+      "topics": [
+        "WCAG 3 progress update ( https:// docs.google.com/ spreadsheets/ d/ 1V7u1tjVsxL9NgN9ySoUtt0gmYReXSs0Y9Bc_R2RByzg/ edit?gid=494252690#gid=494252690 )",
+        "Conforming alternative version update ( https:// www.w3.org/ wbs/ 35422/ cinf_alt_ver_nov_26/ )",
+        "Updates to the reporting level assignment ( https:// docs.google.com/ document/ d/ 1-928xvVwWh-_bIt7FaRcSBllabgwLWXErdNDa4dZIUE/ edit?tab=t.0#heading=h.mzqjztefjklk )",
+        "Examples of alternative versions"
+      ],
+      "resolutions": [],
+      "headline": "Monthly WCAG 3 progress check-in, simplified core severity categories, and alternative-version examples.",
+      "highlights": [
+        "Monthly progress check-in reported 291 maturity steps remaining (roughly 31% left to go after the WCAG 2.2 gap analysis added items), with a fuller velocity check planned for January–February.",
+        "Proposed simplifying core severity categories by combining risk with physical harm and combining barrier with obstacle into blocker, while keeping friction and enhanced in supplemental and documenting Criteria for Requirements in the Explainer.",
+        "Walked through concrete examples of full conforming alternative versions, content alternatives, and complementary versions (flagging overlay concerns and progress towards conformance), pointing follow-up to Discussion #623."
+      ]
+    },
+    {
+      "date": "2026-11-10",
+      "title": "AGWG Teleconference – 10 November 2026",
+      "url": "https://www.w3.org/2026/11/10-ag-minutes.html",
+      "topics": [
+        "Follow up TPAC exercise on core/supplemental new survey https:// www.w3.org/ wbs/ 35422/ core-supplemental-exercise/",
+        "Authoring tools reporting badge, please review w3c/ wcag3#967",
+        "Authoring tools reporting badge"
+      ],
+      "resolutions": [
+        "Keep a section on authoring tools in conformance but rework to better focus on conformance along with make additional changes in survey.",
+        "Keep a section on user-generated content in conformance but rework to better focus on conformance along with make additional changes in survey."
+      ],
+      "headline": "Two resolutions to keep authoring tools and user-generated content in conformance, plus core vs. supplemental follow-up.",
+      "highlights": [
+        "Followed up on the TPAC core-versus-supplemental categorization exercise, refining definitions for supplemental friction and enhanced requirements (higher thresholds or fewer exceptions not required for base conformance).",
+        "Reviewed PR #967 (Authoring tool reporting badge and User-generated content) and resolved to keep both an authoring tools section and a user-generated content section in conformance, reworked to focus on conformance alongside survey revisions.",
+        "Opened GitHub Discussion #970 (Incorporating ATAG) to collect alternative approaches for user-generated content and authoring tools."
+      ]
+    },
+    {
+      "date": "2026-11-03",
+      "title": "AGWG Teleconference – 03 November 2026",
+      "url": "https://www.w3.org/2026/11/03-ag-minutes.html",
+      "topics": [
+        "Introduce survey on conforming alternative version https:// docs.google.com/ presentation/ d/ 1g8Xv5K2ox5ut4hWeIdze4XnK_xrogDMFJOisHD7HNj4/ edit?usp=sharing",
+        "Follow up on Documenting Maturity Levels survey https:// docs.google.com/ presentation/ d/ 13sBJ0zzmSgCoieOk7F9jgreWozFw8aqKNuC0gV-By9I/ edit?usp=sharing"
+      ],
+      "resolutions": [],
+      "headline": "Conforming alternative versions survey launched, maturity-level documentation refined, and a new Accessibility Supported subgroup announced.",
+      "highlights": [
+        "Introduced the November conforming alternative versions survey by testing edge-case scenarios across sensory, physical, and cognitive needs (browser settings, e-commerce flows, calendars, and store locators).",
+        "Reviewed the Documenting Maturity Levels survey, clarifying public review outreach, consensus criteria for moving provisions to Mature, and keeping plain-language summaries inside the WCAG 3 document itself.",
+        "Reminded subgroups that all WCAG 2-adjacent provisions need to reach Developing status and called for participants in a new Accessibility Supported subgroup."
+      ]
+    },
+    {
+      "date": "2026-10-30",
+      "title": "AGWG Teleconference – 30 October 2026",
+      "url": "https://www.w3.org/2026/10/30-ag-minutes.html",
+      "topics": [
+        "Background audio https:// docs.google.com/ document/ d/ 1WrQYSDV1koDujUzGa4bphaPpL4WYZi1AqioUYiDySyI/ edit?tab=t.0#heading=h.ydqaf1e7lous"
+      ],
+      "resolutions": []
+    },
+    {
+      "date": "2026-10-29",
+      "title": "Accessibility Guidelines / Accessible Rich Internet Applications – 29 October 2026",
+      "url": "https://www.w3.org/2026/10/29-ag-minutes.html",
+      "topics": [
+        "ACD \"accessibility supported\""
+      ],
+      "resolutions": [],
+      "headline": "Joint session with ARIA on Accessibility Compat Data (ACD) as evidence for Accessibility Supported.",
+      "highlights": [
+        "Cynthia Shelly presented Accessibility Compat Data (developed with Lola Odelola) as a potential foundation for defining Accessibility Supported and Accessibility Support Sets in WCAG 3.",
+        "Participants noted WCAG 1's maintained-list approach did not scale and emphasized that compatibility testing must eventually extend beyond screen readers (for example, font sizing and non-screen-reader AT) even where AT-Driver starts with screen readers."
+      ],
+      "tag": "TPAC 2026 · Joint AGWG / ARIA"
+    },
+    {
+      "date": "2026-10-27",
+      "title": "AGWG Teleconference – 27 October 2026",
+      "url": "https://www.w3.org/2026/10/27-ag-minutes.html",
+      "topics": [
+        "Accessibility supported",
+        "Policy Document https:// docs.google.com/ presentation/ d/ 1JKkpSOhlkWtKi-38UjIVkkolp6Sb6hBFQn7mQuS5c-A/ edit?slide=id.h188ebe859dc413ec_1_5#slide=id.h188ebe859dc413ec_1_5",
+        "WCAG 2.2 to 3.0 gap analysis",
+        "Working session on Provisions https:// docs.google.com/ presentation/ d/ 110ut28OWOenmPMvJdbweeIS1UzTfllI7LyId1CMBD5A/ edit?usp=sharing"
+      ],
+      "resolutions": [],
+      "headline": "WCAG 2.2 → 3.0 gap-analysis sprint drafted exploratory provisions for five missing areas, alongside Accessibility Supported and Policy sessions.",
+      "highlights": [
+        "Accessibility Supported session focused on preventing authors from having to re-implement AT features or shoulder unsustainable cross-AT testing matrices.",
+        "Policy Document ideation examined regulator expectations across high-impact sectors (health, government, education) and compared point-in-time ACRs with ongoing EAA-style transparency statements.",
+        "Gap analysis confirmed WCAG 3 must cover WCAG 2.2 SCs before Recommendation; five breakout groups drafted exploratory text for Bypass Blocks, Low or No Background Audio, Focus Not Obscured, Target Size, and Multiple Ways."
+      ],
+      "tag": "TPAC 2026 · Day 2"
+    },
+    {
+      "date": "2026-10-26",
+      "title": "AGWG Teleconference – 26 October 2026",
+      "url": "https://www.w3.org/2026/10/26-ag-minutes.html",
+      "topics": [
+        "Town hall",
+        "Retro",
+        "Cutoff between Core and Supplemental",
+        "Can assertions be required for conformance?",
+        "What is the cutoff between core and supplemental?"
+      ],
+      "resolutions": [],
+      "headline": "TPAC town hall, auditing all 36 assertions for conformance, and debating the core-versus-supplemental dividing line.",
+      "highlights": [
+        "Town hall and six-month retrospective reviewed WCAG 3's expanded coverage for cognitive, low-vision, and Deaf users and flagged emerging questions about how browser-agnostic requirements account for AI reliability.",
+        "Audited all 36 current assertions (split between content-specific and organizational/process buckets such as alt-text style guides) to test whether assertions could ever be required for conformance.",
+        "Debated the dividing line between core requirements (obstacles that hinder access) and supplemental requirements (improvements to user experience)."
+      ],
+      "tag": "TPAC 2026 · Day 1"
+    },
+    {
+      "date": "2026-10-20",
+      "title": "AGWG Teleconference – 20 October 2026",
+      "url": "https://www.w3.org/2026/10/20-ag-minutes.html",
+      "topics": [
+        "TPAC Prep: Pre-reading, Retrospective, etc.",
+        "Schedule updates https:// docs.google.com/ document/ d/ 1eeXk7JJtbqUoiv7amhWcdPnHPSjuwn7N9P-d2VafwFg/ edit?tab=t.0#heading=h.7low2z8846oe",
+        "Maturity Level Informative Documentation https:// www.w3.org/ wbs/ 35422/ info-docs-2026/",
+        "Categorization Exercise continued https:// docs.google.com/ presentation/ d/ 1-Tglj2i-2VXbeqcxi8pHS872JB05zYFCUPzDfYe6z6M/ edit?slide=id.h2597c101ee1c2d72_0_22#slide=id.h2597c101ee1c2d72_0_22"
+      ],
+      "resolutions": [],
+      "headline": "TPAC preparation, 2027–2028 schedule check, and maturity-level documentation survey.",
+      "highlights": [
+        "Prepared pre-reading and retrospective agendas for TPAC 2026 and reviewed updates to the WCAG 3 2027–2028 publication schedule.",
+        "Reviewed the Maturity Level Informative Documentation survey and continued the requirement categorization exercise."
+      ]
+    },
+    {
+      "date": "2026-10-13",
+      "title": "AGWG Teleconference – 13 October 2026",
+      "url": "https://www.w3.org/2026/10/13-ag-minutes.html",
+      "topics": [
+        "WCAG 2 proposed changes (review before 19 October) ( https:// lists.w3.org/ Archives/ Public/ w3c-wai-gl/ 2026OctDec/ 0003.html )",
+        "Review WCAG 3 2027 & 2028 schedule ( https:// docs.google.com/ document/ d/ 1eeXk7JJtbqUoiv7amhWcdPnHPSjuwn7N9P-d2VafwFg/ edit?tab=t.0 )",
+        "Requirement categorization exercise, part 2 ( https:// www.w3.org/ wbs/ 35422/ tagging_sept_26/ results/ )",
+        "Provision tagging exercise"
+      ],
+      "resolutions": [],
+      "headline": "Reviewed WCAG 3 2027–2028 schedule, WCAG 2 backlog updates, and provision tagging.",
+      "highlights": [
+        "Reviewed proposed WCAG 2 backlog changes and walked through the WCAG 3 2027–2028 schedule.",
+        "Continued part two of the requirement categorization and provision tagging exercise."
+      ]
+    },
+    {
+      "date": "2026-10-06",
+      "title": "AGWG Teleconference – 06 October 2026",
+      "url": "https://www.w3.org/2026/10/06-ag-minutes.html",
+      "topics": [
+        "Intros and Annoucements",
+        "Definition of mechanism https:// docs.google.com/ presentation/ d/ 1aC1wkRJZKxMbqetr1oFldePJ09L7HlrAV6mjc8BBItQ/ edit?slide=id.p#slide=id.p",
+        "Definitions of sound, audio https:// github.com/ w3c/ wcag3/ discussions/ 899"
+      ],
+      "resolutions": [],
+      "headline": "Mechanism-available framing and audio/sound terminology.",
+      "highlights": [
+        "Reviewed the definition of mechanism available (leading to GitHub Discussion #903) and introduced terminology work on audio, sound, live, and system sound (leading to GitHub Discussion #899).",
+        "Noted the September provision survey (wcag3-provision-survey-04) closing 6 October."
+      ]
+    },
+    {
+      "date": "2026-09-29",
+      "title": "AGWG Teleconference – 29 September 2026",
+      "url": "https://www.w3.org/2026/09/29-ag-minutes.html",
+      "topics": [
+        "Current status & survey review process https:// docs.google.com/ spreadsheets/ d/ 1V7u1tjVsxL9NgN9ySoUtt0gmYReXSs0Y9Bc_R2RByzg/ edit?gid=494252690#gid=494252690",
+        "WCAG 2 reminder",
+        "WCAG 2 Proposed Changes https:// lists.w3.org/ Archives/ Public/ w3c-wai-gl/ 2026JulSep/ 0187.html",
+        "Requirement categorization exercise https:// docs.google.com/ presentation/ d/ 1-Tglj2i-2VXbeqcxi8pHS872JB05zYFCUPzDfYe6z6M/ edit?usp=sharing"
+      ],
+      "resolutions": []
+    }
+  ]
+}

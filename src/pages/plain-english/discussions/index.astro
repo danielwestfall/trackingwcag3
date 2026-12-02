@@ -61,6 +61,17 @@ interface ForumDiscussion {
   latestCommentDate?: string | null;
 }
 
+interface AgwgMeeting {
+  date: string;
+  title: string;
+  url: string;
+  topics: string[];
+  resolutions: string[];
+  tag?: string;
+  headline?: string;
+  highlights?: string[];
+}
+
 const dataPath = path.join(process.cwd(), "public", "data", "wcag3-discussions.json");
 let generatedAt = "";
 let totals: Record<string, number> = {};
@@ -73,6 +84,13 @@ if (fs.existsSync(dataPath)) {
   totals = raw.totals || {};
   provisions = Object.values(raw.provisions || {});
   forumDiscussions = Array.isArray(raw.forumDiscussions) ? raw.forumDiscussions : [];
+}
+
+const meetingsPath = path.join(process.cwd(), "public", "data", "wcag3-meetings.json");
+let agwgMeetings: AgwgMeeting[] = [];
+if (fs.existsSync(meetingsPath)) {
+  const mRaw = JSON.parse(fs.readFileSync(meetingsPath, "utf8"));
+  agwgMeetings = Array.isArray(mRaw.meetings) ? mRaw.meetings : [];
 }
 
 const base = import.meta.env.BASE_URL.replace(/\/$/, "");
@@ -148,12 +166,82 @@ const formattedDate = generatedAt
     </div>
   </section>
 
+  <section class="intro-alert public-comment-box" aria-labelledby="public-comment-heading">
+    <div class="alert-icon" aria-hidden="true">📣</div>
+    <div class="alert-body">
+      <h2 id="public-comment-heading">Can the public comment — and what sway do you have?</h2>
+      <p>
+        <strong>Yes, anyone can comment for free without W3C membership</strong> via
+        <a href="https://github.com/w3c/wcag3/issues/new" target="_blank" rel="noopener noreferrer">GitHub Issues &nearr;</a>,
+        <a href="https://github.com/w3c/wcag3/discussions" target="_blank" rel="noopener noreferrer">GitHub Discussions &nearr;</a>, or email to
+        <a href="mailto:public-agwg-comments@w3.org?subject=WCAG%203.0%20public%20comment">public-agwg-comments@w3.org</a>
+        (<a href="https://lists.w3.org/Archives/Public/public-agwg-comments/" target="_blank" rel="noopener noreferrer">public archive &nearr;</a>).
+        Under W3C Process (Wide Review), the Accessibility Guidelines Working Group is formally required to review and respond to every substantive public comment before WCAG 3 can advance to Candidate Recommendation and Recommendation — and unresolved public objections can be escalated as a Formal Objection.
+        Member-only steps are internal WBS surveys, weekly teleconferences, and PR merges, though individuals can also apply as an Invited Expert or join W3C Community Groups for free.
+      </p>
+    </div>
+  </section>
+
   {staleCount > 0 && (
     <section class="intro-alert alert-warn" aria-label="Stale summaries">
       <div class="alert-icon" aria-hidden="true">⚠️</div>
       <div class="alert-body">
         <h3>{staleCount} {staleCount === 1 ? "summary is" : "summaries are"} stale</h3>
         <p>The thread has moved on since the summary below was written — new comments landed after the summary's fingerprint was taken. Flagged on the card.</p>
+      </div>
+    </section>
+  )}
+
+  <!-- Recent AGWG Meeting Minutes -->
+  {agwgMeetings.length > 0 && (
+    <section class="meetings-section" id="agwg-meetings" aria-labelledby="agwg-meetings-heading">
+      <div class="debates-header">
+        <h2 id="agwg-meetings-heading">🗓️ Recent AGWG Meeting Minutes</h2>
+        <p>
+          Public teleconference and TPAC minutes published by W3C's Accessibility Guidelines Working Group
+          (<a href="https://www.w3.org/WAI/GL/minutes/" target="_blank" rel="noopener noreferrer">full W3C archive &nearr;</a>).
+          Updated automatically every week with official topics, resolutions, and plain-English recaps.
+        </p>
+      </div>
+      <div class="meetings-grid">
+        {agwgMeetings.slice(0, 10).map((m) => (
+          <article class="meeting-card">
+            <div class="meeting-card-top">
+              <span class="meeting-date">{m.date}</span>
+              {m.tag && <span class="type-tag">{m.tag}</span>}
+              <a href={m.url} target="_blank" rel="noopener noreferrer" class="meeting-ext-link">
+                Official W3C Minutes <span class="ext-sm" aria-hidden="true">&nearr;</span>
+              </a>
+            </div>
+            <h3 class="meeting-headline">
+              {m.headline || m.title}
+            </h3>
+            {m.highlights && m.highlights.length > 0 && (
+              <ul class="meeting-highlights">
+                {m.highlights.map((h) => (
+                  <li>{h}</li>
+                ))}
+              </ul>
+            )}
+            {m.resolutions && m.resolutions.length > 0 && (
+              <div class="agreed-box meeting-resolutions">
+                <strong>✓ Official Resolutions</strong>
+                <ul>
+                  {m.resolutions.map((r) => (
+                    <li>{r}</li>
+                  ))}
+                </ul>
+              </div>
+            )}
+            {m.topics && m.topics.length > 0 && (
+              <div class="meeting-topics" aria-label="Agenda topics">
+                {m.topics.slice(0, 5).map((t) => (
+                  <span class="status-tag">{t}</span>
+                ))}
+              </div>
+            )}
+          </article>
+        ))}
       </div>
     </section>
   )}
@@ -708,6 +796,94 @@ const formattedDate = generatedAt
     font-size: 0.76rem;
   }
 
+  .public-comment-box a {
+    color: var(--text-accent);
+    text-decoration: underline;
+    font-weight: 600;
+  }
+
+  .meetings-section {
+    margin-bottom: 40px;
+  }
+
+  .meetings-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(380px, 1fr));
+    gap: 16px;
+  }
+
+  .meeting-card {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    background: var(--bg-surface);
+    border: 1px solid var(--border-default);
+    border-radius: var(--radius-md);
+    padding: 18px 20px;
+  }
+
+  .meeting-card-top {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    flex-wrap: wrap;
+    font-size: 0.78rem;
+  }
+
+  .meeting-date {
+    font-family: var(--font-mono);
+    font-weight: 700;
+    color: var(--accent-blue);
+    background: rgba(56, 189, 248, 0.14);
+    padding: 2px 9px;
+    border-radius: var(--radius-full);
+  }
+
+  .meeting-ext-link {
+    margin-left: auto;
+    font-weight: 600;
+    color: var(--text-accent);
+    text-decoration: underline;
+    font-size: 0.8rem;
+  }
+
+  .meeting-headline {
+    margin: 0;
+    font-size: 1rem;
+    font-weight: 700;
+    line-height: 1.4;
+    color: var(--text-pure);
+  }
+
+  .meeting-highlights {
+    margin: 0;
+    padding-left: 1.2em;
+    display: flex;
+    flex-direction: column;
+    gap: 6px;
+    font-size: 0.86rem;
+    line-height: 1.55;
+    color: var(--text-secondary);
+  }
+
+  .meeting-resolutions {
+    margin-top: 2px;
+  }
+
+  .meeting-topics {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 6px;
+    margin-top: auto;
+    padding-top: 4px;
+  }
+
+  @media (max-width: 640px) {
+    .meetings-grid {
+      grid-template-columns: 1fr;
+    }
+  }
+
   .forum-section {
     margin-bottom: 40px;
   }
@@ -810,9 +986,21 @@ const formattedDate = generatedAt
   }
   :global(html[data-theme="light"]) .debate-item-card,
   :global(html[data-theme="light"]) .awaiting-card,
-  :global(html[data-theme="light"]) .forum-card {
+  :global(html[data-theme="light"]) .forum-card,
+  :global(html[data-theme="light"]) .meeting-card {
     background: #f8fafc;
     border-color: #cbd5e1;
+  }
+  :global(html[data-theme="light"]) .meeting-date {
+    background: #e0f2fe;
+    color: #0369a1;
+  }
+  :global(html[data-theme="light"]) .meeting-headline {
+    color: #0f172a;
+  }
+  :global(html[data-theme="light"]) .meeting-ext-link,
+  :global(html[data-theme="light"]) .public-comment-box a {
+    color: #0369a1;
   }
   :global(html[data-theme="light"]) .forum-title {
     color: #0f172a;

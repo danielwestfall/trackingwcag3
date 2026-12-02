@@ -45,6 +45,9 @@ jobs:
       - name: Merge hand-written summaries
         run: npm run merge:summaries
 
+      - name: Fetch AGWG meeting minutes
+        run: npm run fetch:minutes
+
       - name: Commit and push if anything real moved
         run: |
           set -euo pipefail
