@@ -40,7 +40,7 @@
       "Whether APCA replaces the 4.5:1 contrast ratio. sydneycolemanfromgoogle challenged the disruption to tooling, design systems and existing UIs and asked for research showing the benefit outweighs it. Myndex replied that the WCAG 2 ratio produces false passes and fails, that tooling changes are small, and that the working group has not committed to any specific replacement.",
       "Whether accessible typeface guidance belongs in WCAG 3 at all, given there is no CSS-queryable way to assess a font and font choice is effectively unbounded (issue #245)."
     ],
-    "note": "Issue #642 became contentious enough that the chair stepped in to clarify that GitHub threads are individual discussion, not a formal working-group response channel. alastc, as a chair, later drafted a response for the AG group proposing to close #642 without change, noting WCAG 3 does not use px or rem values for text-sizing; graphic-designer objected and the draft awaits group consensus."
+    "note": "Issue #642 became contentious enough that the chair stepped in to clarify that GitHub threads are individual discussion, not a formal working-group response channel. alastc, as a chair, later drafted a response for the AG group proposing to close #642 without change, noting WCAG 3 does not use px or rem values for text-sizing; graphic-designer objected and on 2026-11-24 the issue was tagged Management: Response only and unlabelled from the two reflow provisions while awaiting group consensus."
   },
   "text-reflow-supported": {
     "headline": "Whether WCAG 3 should anchor sizing in CSS px or rem, and how far text-only resizing has to work.",
@@ -62,8 +62,8 @@
       },
       {
         "label": "Density is the user's call, not the author's",
-        "who": "patrickhlauke",
-        "detail": "On the related question of high-DPI viewports, raised in #156 by PAFaieta, who suggested a baseline native resolution and DPI or a baseline minimum magnification such as 200%, patrickhlauke replies that authors cannot predict or test the physical resolution a user runs, so a guideline cannot introduce that variability. A user running a small monitor at very high resolution has made that choice and can adapt their device."
+        "who": "patrickhlauke, alastc",
+        "detail": "On the related question of high-DPI viewports, raised in #156 by PAFaieta, who suggested a baseline native resolution and DPI or a baseline minimum magnification such as 200%, patrickhlauke replies that authors cannot predict or test the physical resolution a user runs, so a guideline cannot introduce that variability. A user running a small monitor at very high resolution has made that choice and can adapt their device. On 2026-11-24 alastc posted a draft working-group response declining to adopt native viewport resolutions, DPI, or a baseline minimum magnification rule because CSS pixels remain the most consistent measurement across devices, while offering to clarify in informative content that CSS pixels are not hardware pixels."
       }
     ],
     "agreed": [
@@ -75,8 +75,9 @@
       "Whether the spec should state a reasonable, commonly legible default text size.",
       "Whether px-based layouts breaking under user font scaling is an author obligation or a user-agent gap.",
       "Whether provisions should be written as regulation-ready requirements or as guidance grounded in common practice — GreggVan says outcomes are shalls that regulators must be able to use, while chaals says the group's only formal authority is to develop guidance.",
-      "alastc's draft response has not been through the group, so the issue is not resolved."
-    ]
+      "alastc posted draft working-group responses on both #156 (2026-11-24) and #642, neither of which has been finalised by the group; #642 was unlabelled from this provision on 2026-11-24 and now sits under text-style-readable-minimum."
+    ],
+    "note": "On 2026-11-24 #642 (px versus rem) was unlabelled from both reflow provisions, leaving #156 as the sole thread directly labelled here, with alastc's draft response awaiting working-group review."
   },
   "no-visual-motion": {
     "headline": "Whether honouring prefers-reduced-motion can satisfy the requirement, and whether motion harm belongs at the base level rather than as an optional extra.",

@@ -1,6 +1,6 @@
 {
   "_about": "Hand-maintained overviews of W3C work closely related to WCAG. Reviewed weekly (see claude/wcag3-weekly-runs.md). scripts/check-related-standards.mjs refreshes the ACT rule counts and reports when a tracked /TR/ document has a new publication date; it does not rewrite the narrative. Every fact here must cite an entry in that group's sources. Avoid quotation marks in text fields: check-quotes.mjs verifies every quotation of four words or more.",
-  "lastReviewed": "2026-10-08",
+  "lastReviewed": "2026-12-01",
   "certaintyLabels": {
     "done": "Happened",
     "planned": "Planned by the group",
@@ -27,7 +27,7 @@
         },
         {
           "value": "4",
-          "label": "Companion specs also in draft (all updated Sep to Oct 2026)"
+          "label": "Companion specs also in draft (updated Oct to Nov 2026)"
         }
       ],
       "overview": [
@@ -105,7 +105,7 @@
         {
           "title": "Core Accessibility API Mappings 1.2",
           "status": "Candidate Recommendation Draft",
-          "date": "2026-10-21",
+          "date": "2026-11-05",
           "url": "https://www.w3.org/TR/core-aam-1.2/",
           "summary": "Platform mappings for the 1.3 roles and properties.",
           "changes": []
@@ -113,7 +113,7 @@
         {
           "title": "Accessible Name and Description Computation 1.2",
           "status": "Working Draft",
-          "date": "2026-10-21",
+          "date": "2026-11-04",
           "url": "https://www.w3.org/TR/accname-1.2/",
           "summary": "The next naming algorithm. The ACT Task Force deferred reviewing its changes until wide review.",
           "changes": []
@@ -121,7 +121,7 @@
         {
           "title": "HTML Accessibility API Mappings 1.0",
           "status": "Working Draft",
-          "date": "2026-10-21",
+          "date": "2026-10-26",
           "url": "https://www.w3.org/TR/html-aam-1.0/",
           "summary": "How each HTML element is exposed to accessibility APIs.",
           "changes": []
@@ -224,17 +224,17 @@
         {
           "title": "Core-AAM 1.2",
           "url": "https://www.w3.org/TR/core-aam-1.2/",
-          "publishedDate": "2026-10-21"
+          "publishedDate": "2026-11-05"
         },
         {
           "title": "Accname 1.2",
           "url": "https://www.w3.org/TR/accname-1.2/",
-          "publishedDate": "2026-10-21"
+          "publishedDate": "2026-11-04"
         },
         {
           "title": "HTML-AAM 1.0",
           "url": "https://www.w3.org/TR/html-aam-1.0/",
-          "publishedDate": "2026-10-21"
+          "publishedDate": "2026-10-26"
         },
         {
           "title": "ARIA in HTML",

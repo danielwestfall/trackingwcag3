@@ -2,6 +2,32 @@
   "_readme": "Hand-written editorial notes for the home page's 'This week at the W3C' section. Newest first. The page shows the newest note whose date falls inside the current activity window (public/data/wcag3-recent-activity.json), so a note disappears on its own once the window moves past it. Keep each point checkable against a linked issue or pull request.",
   "notes": [
     {
+      "date": "2026-12-01",
+      "headline": "Virtual cursor removal approved for merge, reporting tiers and bypass blocks stay active, and subgroups coordinate on toasts and reflow.",
+      "points": [
+        {
+          "text": "First provision removal queued for merge: PR #969 (Removing provision - Virtual cursor supported) received the Management: Approved for Merge label, while PR #953 proposes moving Notifications available to a recommended practice.",
+          "refs": [969, 953]
+        },
+        {
+          "text": "Conformance and structural proposals active: PR #939 updates reporting tier definitions and structure, PR #980 adds criteria for requirements, and PR #949 continues advancing a bypass blocks requirement.",
+          "refs": [939, 980, 949]
+        },
+        {
+          "text": "Subgroups respond on Reflow and transient toasts: In Issue #156, alastc posted a draft working-group response declining DPI/native-resolution reflow changes in favor of CSS pixels, while alastc and hidde coordinated subgroup handoff on Issue #430 (scroll/focus-dismissed toast notifications).",
+          "refs": [156, 430]
+        },
+        {
+          "text": "New provision questions filed: Issue #990 proposes moving Time limits conveyed from supplemental to an assertion, Issue #992 requests non-camera alternatives for desktop QR flows, Issue #984 asks whether removing focus indicators without replacement passes core requirements, and Issue #985 questions excluding static content from focus order.",
+          "refs": [990, 992, 984, 985]
+        },
+        {
+          "text": "GitHub Discussions forum active: Fresh comments landed on Conforming alternate versions (#623), Defining Accessibility Support Sets (#621), Audio terminology (#899), and Incorporating ATAG (#970).",
+          "refs": [623, 621, 899, 970]
+        }
+      ]
+    },
+    {
       "date": "2026-10-12",
       "headline": "Accessibility supported overhauled, sign language expands, and pseudo-motion advances.",
       "points": [

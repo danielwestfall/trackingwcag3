@@ -1,16 +1,369 @@
 {
-  "generatedAt": "2026-12-01T03:30:21.086Z",
+  "generatedAt": "2026-12-02T03:56:31.362Z",
   "repo": "https://github.com/w3c/wcag3",
   "totals": {
     "provisions": 245,
-    "issuesTotal": 554,
+    "issuesTotal": 555,
     "issuesWithProvisionLabel": 279,
     "provisionsWithDiscussion": 172,
-    "generalIssues": 275,
-    "summarized": 36,
-    "staleSummaries": 17,
-    "awaitingSummary": 136
+    "generalIssues": 276,
+    "forumDiscussionsTotal": 58,
+    "summarized": 42,
+    "staleSummaries": 0,
+    "awaitingSummary": 130
   },
+  "forumDiscussions": [
+    {
+      "number": 623,
+      "title": "Conforming alternate versions / equivalents",
+      "url": "https://github.com/w3c/wcag3/discussions/623",
+      "category": "General",
+      "author": "rachaelbradley",
+      "created": "2026-03-23",
+      "updated": "2026-12-01",
+      "comments": 8,
+      "upvotes": 1,
+      "answered": false,
+      "latestResponder": "ShambalaAI",
+      "latestCommentDate": "2026-12-01"
+    },
+    {
+      "number": 621,
+      "title": "Defining Accessibility Support Sets",
+      "url": "https://github.com/w3c/wcag3/discussions/621",
+      "category": "General",
+      "author": "alastc",
+      "created": "2026-03-19",
+      "updated": "2026-12-01",
+      "comments": 5,
+      "upvotes": 2,
+      "answered": false,
+      "latestResponder": "ShambalaAI",
+      "latestCommentDate": "2026-12-01"
+    },
+    {
+      "number": 899,
+      "title": "Terminology: Audio, System Sound, etc.",
+      "url": "https://github.com/w3c/wcag3/discussions/899",
+      "category": "General",
+      "author": "rachaelbradley",
+      "created": "2026-10-05",
+      "updated": "2026-12-01",
+      "comments": 9,
+      "upvotes": 1,
+      "answered": false,
+      "latestResponder": "hohguy",
+      "latestCommentDate": "2026-10-26"
+    },
+    {
+      "number": 970,
+      "title": "Incorporating ATAG",
+      "url": "https://github.com/w3c/wcag3/discussions/970",
+      "category": "General",
+      "author": "rachaelbradley",
+      "created": "2026-11-10",
+      "updated": "2026-11-28",
+      "comments": 2,
+      "upvotes": 1,
+      "answered": false,
+      "latestResponder": "chaals",
+      "latestCommentDate": "2026-11-28"
+    },
+    {
+      "number": 903,
+      "title": "Mechanism is available options",
+      "url": "https://github.com/w3c/wcag3/discussions/903",
+      "category": "General",
+      "author": "alastc",
+      "created": "2026-10-06",
+      "updated": "2026-10-13",
+      "comments": 7,
+      "upvotes": 1,
+      "answered": false,
+      "latestResponder": "jtoles",
+      "latestCommentDate": "2026-10-13"
+    },
+    {
+      "number": 851,
+      "title": "Terminology \"mobile\"",
+      "url": "https://github.com/w3c/wcag3/discussions/851",
+      "category": "General",
+      "author": "rachaelbradley",
+      "created": "2026-09-08",
+      "updated": "2026-09-22",
+      "comments": 6,
+      "upvotes": 1,
+      "answered": false,
+      "latestResponder": "gundulaniemann",
+      "latestCommentDate": "2026-09-22"
+    },
+    {
+      "number": 754,
+      "title": "Paths usage",
+      "url": "https://github.com/w3c/wcag3/discussions/754",
+      "category": "General",
+      "author": "alastc",
+      "created": "2026-07-14",
+      "updated": "2026-07-20",
+      "comments": 3,
+      "upvotes": 1,
+      "answered": false,
+      "latestResponder": "hidde",
+      "latestCommentDate": "2026-07-20"
+    },
+    {
+      "number": 724,
+      "title": "Thinking about WCAG Conformance in a different way",
+      "url": "https://github.com/w3c/wcag3/discussions/724",
+      "category": "Ideas",
+      "author": "reidmore-online",
+      "created": "2026-06-23",
+      "updated": "2026-07-16",
+      "comments": 4,
+      "upvotes": 1,
+      "answered": false,
+      "latestResponder": "alastc",
+      "latestCommentDate": "2026-07-14"
+    },
+    {
+      "number": 647,
+      "title": "Platforms to prioritize for initial draft of WCAG 3",
+      "url": "https://github.com/w3c/wcag3/discussions/647",
+      "category": "General",
+      "author": "adampage",
+      "created": "2026-04-16",
+      "updated": "2026-05-05",
+      "comments": 13,
+      "upvotes": 1,
+      "answered": false,
+      "latestResponder": "alastc",
+      "latestCommentDate": "2026-05-05"
+    },
+    {
+      "number": 624,
+      "title": "Essential Exception",
+      "url": "https://github.com/w3c/wcag3/discussions/624",
+      "category": "General",
+      "author": "rachaelbradley",
+      "created": "2026-03-23",
+      "updated": "2026-03-24",
+      "comments": 1,
+      "upvotes": 1,
+      "answered": false,
+      "latestResponder": "GreggVan",
+      "latestCommentDate": "2026-03-24"
+    },
+    {
+      "number": 277,
+      "title": "Default accessibility support set",
+      "url": "https://github.com/w3c/wcag3/discussions/277",
+      "category": "Ideas",
+      "author": "alastc",
+      "created": "2025-02-05",
+      "updated": "2026-03-19",
+      "comments": 5,
+      "upvotes": 1,
+      "answered": false,
+      "latestResponder": "alastc",
+      "latestCommentDate": "2026-03-19"
+    },
+    {
+      "number": 556,
+      "title": "Can user-side adaptations be sufficient for passing some WCAG 3 requirements?",
+      "url": "https://github.com/w3c/wcag3/discussions/556",
+      "category": "General",
+      "author": "alastc",
+      "created": "2026-02-06",
+      "updated": "2026-02-08",
+      "comments": 2,
+      "upvotes": 1,
+      "answered": false,
+      "latestResponder": "WayneEDick",
+      "latestCommentDate": "2026-02-08"
+    },
+    {
+      "number": 418,
+      "title": "Dark Mode as a Compliance Method for Non-text Contrast",
+      "url": "https://github.com/w3c/wcag3/discussions/418",
+      "category": "Q&A",
+      "author": "youngheek",
+      "created": "2025-11-18",
+      "updated": "2026-02-06",
+      "comments": 4,
+      "upvotes": 1,
+      "answered": false,
+      "latestResponder": "alastc",
+      "latestCommentDate": "2026-02-06"
+    },
+    {
+      "number": 286,
+      "title": "Discussion on defining \"view\"",
+      "url": "https://github.com/w3c/wcag3/discussions/286",
+      "category": "General",
+      "author": "scottaohara",
+      "created": "2025-02-18",
+      "updated": "2026-02-06",
+      "comments": 53,
+      "upvotes": 4,
+      "answered": false,
+      "latestResponder": "alastc",
+      "latestCommentDate": "2026-02-06"
+    },
+    {
+      "number": 417,
+      "title": "Clarification needed on Target Size in mobile context.",
+      "url": "https://github.com/w3c/wcag3/discussions/417",
+      "category": "Q&A",
+      "author": "youngheek",
+      "created": "2025-11-18",
+      "updated": "2025-11-27",
+      "comments": 1,
+      "upvotes": 1,
+      "answered": false,
+      "latestResponder": "GreggVan",
+      "latestCommentDate": "2025-11-18"
+    },
+    {
+      "number": 352,
+      "title": "Considerations for UI updates in Accessibility",
+      "url": "https://github.com/w3c/wcag3/discussions/352",
+      "category": "Ideas",
+      "author": "zin3rn",
+      "created": "2025-08-16",
+      "updated": "2025-09-29",
+      "comments": 2,
+      "upvotes": 4,
+      "answered": false,
+      "latestResponder": "DaleenRabe",
+      "latestCommentDate": "2025-09-29"
+    },
+    {
+      "number": 343,
+      "title": "Scheduling Approach Tradeoff Discussion",
+      "url": "https://github.com/w3c/wcag3/discussions/343",
+      "category": "General",
+      "author": "rachaelbradley",
+      "created": "2025-07-15",
+      "updated": "2025-08-06",
+      "comments": 6,
+      "upvotes": 1,
+      "answered": false,
+      "latestResponder": "reidmore-online",
+      "latestCommentDate": "2025-08-06"
+    },
+    {
+      "number": 106,
+      "title": "Assertions Discussion",
+      "url": "https://github.com/w3c/wcag3/discussions/106",
+      "category": "General",
+      "author": "rachaelbradley",
+      "created": "2024-07-23",
+      "updated": "2025-07-29",
+      "comments": 24,
+      "upvotes": 2,
+      "answered": false,
+      "latestResponder": "mbgower",
+      "latestCommentDate": "2025-07-29"
+    },
+    {
+      "number": 345,
+      "title": "Suggestion: Use Camel Case for Multi-Word Link Text to Improve Screen Reader Pronunciation",
+      "url": "https://github.com/w3c/wcag3/discussions/345",
+      "category": "Ideas",
+      "author": "Dizno1",
+      "created": "2025-07-24",
+      "updated": "2025-07-24",
+      "comments": 0,
+      "upvotes": 1,
+      "answered": false,
+      "latestResponder": null,
+      "latestCommentDate": null
+    },
+    {
+      "number": 322,
+      "title": "Scheduling Approach Alternatives",
+      "url": "https://github.com/w3c/wcag3/discussions/322",
+      "category": "General",
+      "author": "rachaelbradley",
+      "created": "2025-06-02",
+      "updated": "2025-06-27",
+      "comments": 13,
+      "upvotes": 2,
+      "answered": false,
+      "latestResponder": "rachaelbradley",
+      "latestCommentDate": "2025-06-24"
+    },
+    {
+      "number": 329,
+      "title": "Speed controls for pre-recorded audio and video",
+      "url": "https://github.com/w3c/wcag3/discussions/329",
+      "category": "Ideas",
+      "author": "manchuck",
+      "created": "2025-06-18",
+      "updated": "2025-06-23",
+      "comments": 3,
+      "upvotes": 4,
+      "answered": false,
+      "latestResponder": "patrickhlauke",
+      "latestCommentDate": "2025-06-21"
+    },
+    {
+      "number": 326,
+      "title": "Capturing questions and  concerns about conformance approaches",
+      "url": "https://github.com/w3c/wcag3/discussions/326",
+      "category": "General",
+      "author": "rachaelbradley",
+      "created": "2025-06-13",
+      "updated": "2025-06-17",
+      "comments": 5,
+      "upvotes": 1,
+      "answered": false,
+      "latestResponder": "ChrisLoiselle",
+      "latestCommentDate": "2025-06-17"
+    },
+    {
+      "number": 55,
+      "title": "Essential Exception",
+      "url": "https://github.com/w3c/wcag3/discussions/55",
+      "category": "General",
+      "author": "rachaelbradley",
+      "created": "2024-03-07",
+      "updated": "2025-06-10",
+      "comments": 4,
+      "upvotes": 1,
+      "answered": false,
+      "latestResponder": "CityMouse",
+      "latestCommentDate": "2025-06-10"
+    },
+    {
+      "number": 306,
+      "title": "SMART Requirements/Goals",
+      "url": "https://github.com/w3c/wcag3/discussions/306",
+      "category": "General",
+      "author": "rachaelbradley",
+      "created": "2025-05-06",
+      "updated": "2025-05-23",
+      "comments": 17,
+      "upvotes": 1,
+      "answered": false,
+      "latestResponder": "bruce-usab",
+      "latestCommentDate": "2025-05-13"
+    },
+    {
+      "number": 305,
+      "title": "Conditional Requirements",
+      "url": "https://github.com/w3c/wcag3/discussions/305",
+      "category": "General",
+      "author": "rachaelbradley",
+      "created": "2025-04-25",
+      "updated": "2025-04-29",
+      "comments": 2,
+      "upvotes": 1,
+      "answered": false,
+      "latestResponder": "GreggVan",
+      "latestCommentDate": "2025-04-29"
+    }
+  ],
   "provisions": {
     "audio-shifting-adjustable": {
       "slug": "audio-shifting-adjustable",
@@ -1333,8 +1686,8 @@
           },
           {
             "label": "Contrast yes, mandated icons no",
-            "who": "patrickhlauke",
-            "detail": "Would rather see some minimum contrast applied to solve readability than have WCAG start demanding icons everywhere, which impinges on visual design decisions. Suggests a more general intent of \"indicating that something is disabled\" as the flexible form. Also notes a likely crossover with how user agents themselves indicate disabled state."
+            "who": "patrickhlauke, GreggVan",
+            "detail": "Would rather see some minimum contrast applied to solve readability than have WCAG start demanding icons everywhere, which impinges on visual design decisions. Suggests a more general intent of \"indicating that something is disabled\" as the flexible form. Also notes a likely crossover with how user agents themselves indicate disabled state. GreggVan echoed that view on 2026-10-26, calling a disabled icon a great idea that should be added as a good practice rather than a requirement."
           },
           {
             "label": "The definitions do not cover disabled elements",
@@ -1356,9 +1709,9 @@
           "Whether the definitions of interactive and non-interactive element should be revised to account for disabled and read-only states, raised by adampage.",
           "julierawe's persistence and co-location requirement, filed in August 2026 with no replies."
         ],
-        "note": "#197 predates WCAG 3 and sat untouched from 2020 until adampage revived it in May 2026. #783 has drawn no response at all."
+        "note": "#197 predates WCAG 3 and sat untouched from 2020 until adampage revived it in May 2026 and GreggVan commented in October 2026 favouring a good-practice recommendation over a mandatory icon. #783 has drawn no response at all."
       },
-      "summaryOf": "197@2026-05-02T16:19:45Z,783@2026-08-02T16:33:10Z",
+      "summaryOf": "197@2026-10-26T13:51:12Z,783@2026-08-02T16:33:10Z",
       "summarySource": "batch-2026-09-15-part2.json"
     },
     "help-usability-testing": {
@@ -2275,9 +2628,9 @@
           "Whether the live captions requirement absorbs the separate live-video caption requirements, as MakotoUeki proposes in #461.",
           "md84419 argues in #325 that the discussion is really about text alternatives and belongs in a new section under Text and Wording rather than Image and Media Alternatives, which would move it out of this provision's scope entirely."
         ],
-        "note": "Low volume and largely one-directional: #189 and #461 have no comments at all, and the only threaded exchange (#325) is a multi-provision sign language proposal that touches captions mainly as the thing sign language is being contrasted against."
+        "note": "Low volume and largely one-directional: #189 and #461 have no comments at all. On 2026-10-12 iadawn closed #325, noting that the conformance model has changed since the issue was raised and pointing to the three sign-language provisions in the working draft plus follow-up PRs (#858, #859)."
       },
-      "summaryOf": "189@2026-05-02T15:17:33Z,325@2026-04-01T23:41:33Z,461@2026-03-29T22:41:25Z",
+      "summaryOf": "189@2026-05-02T15:17:33Z,325@2026-10-12T09:46:02Z,461@2026-03-29T22:41:25Z",
       "summarySource": "batch-2026-09-15-part2.json"
     },
     "captions-available-prerecorded": {
@@ -2392,9 +2745,9 @@
           "Whether MakotoUeki's proposal in #463 to merge other prerecorded-caption requirements into this one is accepted; the issue, opened in December 2025, has drawn no comments.",
           "Whether the sign-language material belongs under this provision at all. md84419 argues in #325 that what is being discussed is text alternatives and needs a new section in 2.2 Text and Wording rather than 2.1 Image and Media Alternatives."
         ],
-        "note": "Thin and asynchronous. Nineteen comments across four issues, two of which (#463 and #525) have zero replies, and the substantive exchange in #23 ran from September to November 2023, with two follow-up comments from mitchellevan a year later. InfoGapBuster's own proposed tiering permits auto-generated captions at Bronze, which sits awkwardly against the same comment's argument that automatic subtitles are unreliable — nobody in the thread picked this up."
+        "note": "Thin and asynchronous. Two issues (#463 and #525) have zero replies, and the substantive exchange in #23 ran in late 2023 with follow-up comments from mitchellevan a year later. On 2026-10-12 iadawn closed #325, noting the conformance model has changed and pointing to the three draft sign-language provisions plus follow-up PRs (#858, #859)."
       },
-      "summaryOf": "23@2026-09-11T16:16:34Z,325@2026-04-01T23:41:33Z,463@2026-03-29T22:40:41Z,525@2026-03-27T23:11:03Z",
+      "summaryOf": "23@2026-09-11T16:16:34Z,325@2026-10-12T09:46:02Z,463@2026-03-29T22:40:41Z,525@2026-03-27T23:11:03Z",
       "summarySource": "batch-2026-09-15.json"
     },
     "captions-centered-immersive": {
@@ -3394,11 +3747,11 @@
           "Whether WCAG 3 should tighten the definition of equivalent and add scaffolding, metrics and benchmarks — brett-oppegaard's core ask, which nobody in the thread endorsed or costed.",
           "What recourse exists against a false \"this website is WCAG compliant\" claim, and how many violations would invalidate it. brett-oppegaard asked directly; yatil answered only on the general enforcement landscape.",
           "Whether equivalence guidance should extend to specific content types — described people, maps, charts, data visualisations — beyond generic image alternatives.",
-          "JasonAment's proposed per-medium test procedures in #611. kfranqueiro noted the upcoming Working Draft has separate provisions for transcripts, audio descriptions and captions, and lauracarlson posted an Image and Media Subgroup draft response saying the layered transcript architecture now addresses much of the ambiguity; JasonAment has not replied to it."
+          "JasonAment's proposed per-medium test procedures in #611. kfranqueiro noted the Working Draft separates transcripts, audio descriptions and captions, and lauracarlson posted an Image and Media Subgroup draft response saying the layered transcript architecture addresses much of the ambiguity; #611 was closed on 2026-10-13 with no further reply."
         ],
-        "note": "Thin and lopsided. #370 is essentially brett-oppegaard against three respondents who all make the same rebuttal, and the exchange drifts from defining equivalence into enforcement and legal policy without returning. #611 is a concrete proposal that drew no debate; the only replies are kfranqueiro's pointer to the new separate provisions and the Image and Media Subgroup's draft response (posted by lauracarlson) saying the updated transcript framework addresses much of it."
+        "note": "Thin and lopsided. #370 is essentially brett-oppegaard against three respondents who all make the same rebuttal, and the exchange drifts from defining equivalence into enforcement and legal policy without returning. #611 drew no debate and was closed on 2026-10-13 after kfranqueiro pointed to the separate provisions and lauracarlson posted the Image and Media Subgroup response."
       },
-      "summaryOf": "370@2026-09-10T00:17:00Z,611@2026-10-03T11:25:36Z",
+      "summaryOf": "370@2026-09-10T00:17:00Z,611@2026-10-13T14:25:24Z",
       "summarySource": "batch-2026-09-15-part2.json"
     },
     "image-alternatives-style-guide": {
@@ -3588,6 +3941,11 @@
             "label": "The whole image-alternatives goal is the wrong frame",
             "who": "mbgower",
             "detail": "Pushes to revisit his \"Meaningful images have a text alternative\" proposal against the current draft's goal that users have equivalent alternatives for images (#272). Cites WebAIM's finding that nearly a third of images on popular home pages have missing, questionable or repetitive alternative text, and argues there is no agreement on what an \"equivalent\" even is — ask ten experts and get ten answers. Wants a more scalable, consistent approach that works without technology changes and adapts as technology shifts, and points to slides 11-17 of an earlier working-group presentation on inter-rater reliability."
+          },
+          {
+            "label": "Author obligation vs. user-agent and AT responsibility",
+            "who": "GreggVan, sidnc86, scottaohara",
+            "detail": "In a November 2026 exchange across #494 and #605, GreggVan questioned how an author can satisfy the provision when recognition is performed by user agents or assistive technologies, arguing objectivity would require an exhaustive list of detectable image mechanisms across web and non-web ICT. sidnc86 initially proposed merging the provision into Image alternatives available, then argued keeping detectability gives screen readers a fallback path (such as OCR) when authors omit alternatives, before concluding that this need sits primarily with user agents and AT rather than content authors. scottaohara countered that an intermediate requirement alongside hidden decorative images and equivalent alternatives risks abuse, while noting he had originally read it as requiring authors to expose non-text graphics such as ASCII art or icon fonts as images."
           }
         ],
         "agreed": [
@@ -3596,14 +3954,14 @@
           "The detectable/decorative collision in #357 was resolved by the drafting changes in PR 414 and the issue is closed."
         ],
         "open": [
-          "Whether the requirement is defined or deleted — WilcoFiers wants it dropped, JasonAment wants a normative definition, and no one has replied to either.",
+          "Whether the requirement is defined, narrowed to exposing non-standard graphics (such as ASCII art or font icons), moved to UA/AT guidance, or deleted — WilcoFiers wants it dropped, JasonAment wants a normative definition, and the November 2026 exchange among GreggVan, sidnc86 and scottaohara left its author-side scope unresolved.",
           "Whether \"non-decorative images\" should be restated as \"images that convey meaning\", as MakotoUeki proposes in #467.",
           "Whether the test is split into code-inspection and non-code-inspection branches, and whether an accessibility API check sits between code and screen reader as mraccess77 suggests (#606).",
           "mbgower's request in #272 for the group to revisit his alternative proposal drew no response in the thread."
         ],
-        "note": "Six threads but only six comments across all of them: most of these are single unanswered review filings rather than exchanges. #357 is the one thread that ran to a conclusion, and it closed as resolved by drafting rather than by argument."
+        "note": "Six threads; #357 closed in April 2026 as resolved by drafting, while #494 and #605 drew twelve new comments in mid-November 2026 sharpening the split between author-side markup obligations and user-agent/AT detection responsibilities."
       },
-      "summaryOf": "272@2026-04-02T22:58:14Z,357@2026-04-01T23:27:16Z,467@2026-03-29T22:37:50Z,494@2026-03-29T22:29:15Z,605@2026-03-27T18:54:41Z,606@2026-03-27T18:54:20Z",
+      "summaryOf": "272@2026-04-02T22:58:14Z,357@2026-04-01T23:27:16Z,467@2026-03-29T22:37:50Z,494@2026-11-17T04:33:32Z,605@2026-11-16T18:09:45Z,606@2026-03-27T18:54:20Z",
       "summarySource": "batch-2026-09-15-part2.json"
     },
     "non-text-content-not-relied-on": {
@@ -3690,9 +4048,9 @@
           "Whether the scope extends from multimedia to website text at all, as md84419 proposes. InfoGapBuster's revised framework after md84419's intervention (sign language alternatives for text not required at Bronze, recommended at Silver, and provided for key information such as policy documents, educational materials and terms of service at Gold) drew no response.",
           "Where this belongs in the document — md84419 notes in November 2025 that the issue is filed under Image and Media Alternatives but is really about text alternatives, and probably needs a new section under Text and Wording."
         ],
-        "note": "A single thread (#325) with six comments, and effectively a conversation between two people who agree, with one procedural caution from GreggVan. There is no opposing camp on record here — the proposal has not been rejected, it has not been taken up either."
+        "note": "A single thread (#325) that ran mainly between InfoGapBuster and md84419 with a procedural caution from GreggVan. On 2026-10-12 iadawn closed #325, explaining that the conformance model has changed since it was filed, noting that the three sign-language provisions in the working draft are supplemental requirements or assertions (not required for conformance), and listing active follow-up work including PR #858 and PR #859."
       },
-      "summaryOf": "325@2026-04-01T23:41:33Z",
+      "summaryOf": "325@2026-10-12T09:46:02Z",
       "summarySource": "batch-2026-09-15-part2.json"
     },
     "sign-language-controllable": {
@@ -3783,9 +4141,9 @@
           "Whether live sign language interpretation becomes a required criterion rather than a policy statement, which is InfoGapBuster's underlying ask in #325.",
           "md84419's observation that #325 is filed under Image and Media Alternatives but is really about text alternatives, and probably needs a new section under Text and Wording."
         ],
-        "note": "#471 was closed in June 2026 with zero comments, so no reasoning for the assertion-versus-supplemental question that is most specific to this provision appears on the record. Everything else here comes from #325, a multi-provision proposal in which live interpretation is only one part."
+        "note": "#471 was closed in June 2026 with zero comments, so no reasoning for the assertion-versus-supplemental question appears on the record. On 2026-10-12 iadawn also closed #325, noting that the conformance model has changed, that the three draft sign-language provisions are supplemental requirements or assertions not required for conformance, and pointing to follow-up PRs (#858, #859)."
       },
-      "summaryOf": "325@2026-04-01T23:41:33Z,471@2026-06-25T07:58:48Z",
+      "summaryOf": "325@2026-10-12T09:46:02Z,471@2026-06-25T07:58:48Z",
       "summarySource": "batch-2026-09-15-part2.json"
     },
     "graphical-object-contrast-sufficient": {
@@ -4602,7 +4960,36 @@
             "Path: Input and focus⹁ interactive components"
           ]
         }
-      ]
+      ],
+      "summary": {
+        "headline": "Whether bidirectional keyboard navigation should require strict symmetry when reversing direction, or simply allow users to move backward reliably.",
+        "positions": [
+          {
+            "label": "Do not mandate strict symmetry; menus and collapsibles break it",
+            "who": "patrickhlauke, detlevhfischer, sydneycolemanfromgoogle",
+            "detail": "In #505 and #539, reviewers warned that requiring exact forward-and-backward symmetry creates hard-to-implement edge cases for auto-opening dropdown panels and collapsible sections, where reverse-tabbing back through every submenu item would be awkward and would force long exception lists."
+          },
+          {
+            "label": "Clarify that reversible navigation does not require identical reverse paths",
+            "who": "GreggVan, fstrr",
+            "detail": "GreggVan clarified the intent is simply that users who navigate forward without activating anything can navigate backward to return where they were, not that collapsed menus must reopen in reverse. After patrickhlauke noted that the word symmetrical implies exact reversal, the Inputs subgroup (fstrr) added a clarifying note and example stating bidirectional navigation does not have to be strictly symmetrical."
+          },
+          {
+            "label": "Check wording for two-dimensional grids",
+            "who": "JAWS-test, GreggVan",
+            "detail": "JAWS-test asked in May 2026 whether forward-and-back wording fits two-dimensional widgets like grids navigated with all four arrow keys; GreggVan replied that moving forward down or across a grid should be reversible in both directions."
+          }
+        ],
+        "agreed": [
+          "Strict path symmetry should not be mandated, because dropdowns and collapsibles legitimately differ when navigated in reverse — reflected in the Inputs subgroup's January 2026 note."
+        ],
+        "open": [
+          "Whether the updated wording and note adequately cover two-dimensional arrow-key navigation in grids (#505, #539)."
+        ],
+        "note": "#267 was a requirements tracking stub closed in July 2026; #505 and #539 remain open after the Inputs subgroup added the non-symmetry note."
+      },
+      "summaryOf": "267@2026-07-06T12:14:11Z,505@2026-10-18T23:51:31Z,539@2026-10-18T23:50:57Z",
+      "summarySource": "batch-2026-12-01.json"
     },
     "custom-keys-documented": {
       "slug": "custom-keys-documented",
@@ -4738,7 +5125,31 @@
             "Requirement tracking"
           ]
         }
-      ]
+      ],
+      "summary": {
+        "headline": "An inherited WCAG 2.x ambiguity revisited for WCAG 3: when a control works with a plain keyboard but breaks once a screen reader is running.",
+        "positions": [
+          {
+            "label": "Screen-reader event interception creates real failures between 2.1.1 and 4.1.2",
+            "who": "JAWS-test, detlevhfischer, mraccess77, patrickhlauke",
+            "detail": "In #186, JAWS-test documented a frequent audit failure where custom controls bind only key handlers (or place click handlers on a different element), working with a bare keyboard but failing when a screen reader converts Enter/Space into synthetic click events. mraccess77 failed such controls under 4.1.2, detlevhfischer leaned toward 2.1.1 while noting robustness overlap, and patrickhlauke observed that neither 2.1.1 nor 4.1.2 stated activation clearly enough to close the loophole cleanly."
+          },
+          {
+            "label": "Address AT compatibility via accessibility supported and screen-reader guidance",
+            "who": "adampage, patrickhlauke",
+            "detail": "Reviving #186 in September 2026, adampage pointed to WCAG 3's working definition of accessibility supported (working in the user agents and assistive technologies in the accessibility support set). patrickhlauke cross-referenced recent WCAG 2.1.4 Understanding work documenting how screen readers intercept and remap keyboard events differently across platforms."
+          }
+        ],
+        "agreed": [
+          "Controls that work with a raw keyboard but fail under a screen reader's virtual cursor or browse mode are a common real-world failure, not a theoretical edge case (JAWS-test supplied a live CodePen reproduction)."
+        ],
+        "open": [
+          "Whether WCAG 3 closes this gap through Keyboard operable itself or relies on the conformance-level accessibility supported requirement (#186)."
+        ],
+        "note": "#186 started in September 2019 and was revived in September 2026 to test how WCAG 3's accessibility-supported model handles keyboard-plus-AT failures; #267 was a tracking stub closed in July 2026."
+      },
+      "summaryOf": "186@2026-10-18T19:58:53Z,267@2026-07-06T12:14:11Z",
+      "summarySource": "batch-2026-12-01.json"
     },
     "no-keyboard-conflicts": {
       "slug": "no-keyboard-conflicts",
@@ -5112,8 +5523,8 @@
           },
           {
             "label": "Contrast yes, mandated icons no",
-            "who": "patrickhlauke",
-            "detail": "He would far rather see some form of minimum contrast apply, to solve readability, than require an icon — WCAG cannot start demanding icons everywhere without dictating visual design. His preferred shape is a more general intent of indicating that something is disabled, and he flags a crossover with how user agents themselves render disabled state."
+            "who": "patrickhlauke, GreggVan",
+            "detail": "He would far rather see some form of minimum contrast apply, to solve readability, than require an icon — WCAG cannot start demanding icons everywhere without dictating visual design. His preferred shape is a more general intent of indicating that something is disabled, and he flags a crossover with how user agents themselves render disabled state. GreggVan seconded this on 2026-10-26, calling a disabled icon a great idea that should be offered as a good practice rather than required."
           },
           {
             "label": "The definitions exclude the elements in question",
@@ -5140,9 +5551,9 @@
           "Whether the contrast outcomes get restructured along Myndex's luminance/hue/spatial-frequency split. Nobody has responded to #207.",
           "Whether the requirement is discharged by author styles or by user-agent defaults for interactive items with a background or border — alastc lists it in #270 as a supplemental item without resolving it."
         ],
-        "note": "This provision is assembled from four threads with very little live discussion. The substantive exchange in #193 is from 2019 and the exchange in #197 from 2019 and 2020, with adampage's 2026 comment the only recent analysis; #207 and #270 are both long structural proposals that have drawn no comments at all, so nothing in them has been tested by rebuttal."
+        "note": "This provision is assembled from four threads with very little live discussion. The substantive exchanges in #193 and #197 date from 2019–2020, with adampage's May 2026 analysis and GreggVan's October 2026 note (favouring a good-practice recommendation over a mandated disabled icon) as the only recent comments; #207 and #270 have drawn no comments at all."
       },
-      "summaryOf": "193@2026-05-02T15:30:26Z,197@2026-05-02T16:19:45Z,207@2026-05-01T23:23:27Z,270@2026-04-02T23:03:09Z",
+      "summaryOf": "193@2026-05-02T15:30:26Z,197@2026-10-26T13:51:12Z,207@2026-05-01T23:23:27Z,270@2026-04-02T23:03:09Z",
       "summarySource": "batch-2026-09-15-part2.json"
     },
     "interactive-element-importance-indicated": {
@@ -5239,8 +5650,8 @@
         "positions": [
           {
             "label": "Iterate until the gap is measurable",
-            "who": "detlevhfischer",
-            "detail": "Proposed \"Label gaps\" in #194: when one element acts as a label of another, the gap between them is no larger than twice the smaller of the labelled element's width or height, measurable with a browser ruler or a script comparing absolute positions. When textareas broke that formula he reworked it to four times the smaller dimension of the label itself, so an icon or short text label sets the budget rather than a large field. He cites repeated findings in his own user testing with low vision users — drop-down menus on accessuse.eu and the incobs tablet tests — while conceding the label-to-control pair catches only a subset of the proximity problem, and that the exception list may grow until the requirement is lost, as happened with target size."
+            "who": "detlevhfischer, GreggVan",
+            "detail": "Proposed \"Label gaps\" in #194: when one element acts as a label of another, the gap between them is no larger than twice the smaller of the labelled element's width or height, measurable with a browser ruler or a script comparing absolute positions. When textareas broke that formula he reworked it to four times the smaller dimension of the label itself, so an icon or short text label sets the budget rather than a large field. He cites repeated findings in his own user testing with low vision users — drop-down menus on accessuse.eu and the incobs tablet tests — while conceding the label-to-control pair catches only a subset of the proximity problem, and that the exception list may grow until the requirement is lost, as happened with target size. On 2026-10-26 GreggVan added that for magnifier users or people with unsteady head or eyes, double-justified layouts with left-aligned labels and right-aligned controls create an accessibility barrier whenever the horizontal gap exceeds roughly twice the vertical spacing between control lines."
           },
           {
             "label": "Any arbitrary line will be gamed and cannot be justified",
@@ -5288,9 +5699,9 @@
           "Whether this belongs in WCAG as a normative requirement at all, or in COGA design guidance or a separate best-practice document — raised by patrickhlauke and echoed by alastc.",
           "mcking65's #890: whether the visual label and the programmatic name should be separate requirements, with the programmatic part moved into Roles, values, states, properties available. GreggVan disputed the proposed wording and asked for user outcomes to be listed first; no further discussion yet."
         ],
-        "note": "The activity is lopsided. 33 of the 34 comments sit on #194, and 30 of them were written in a two-week burst in March and April 2019; anevins12's 2022 question went unanswered and the thread was then dormant for four years until adampage revived it in May 2026. Of the issues that actually concern accessible names, tallneil's #93 and mraccess77's #184, itself a deferral from 2016, have never received a single reply, and mcking65's #890 from October 2026 has one, from GreggVan."
+        "note": "The activity is lopsided. 34 of the 35 comments sit on #194, mostly from March–April 2019, revived by adampage in May 2026 and echoed by GreggVan in October 2026 on horizontal-versus-vertical label spacing. Of the issues specifically about accessible names, #93 and #184 still have no replies, and #890 has one reply from GreggVan."
       },
-      "summaryOf": "93@2026-04-16T01:59:03Z,184@2026-05-02T15:07:00Z,194@2026-05-02T16:31:49Z,890@2026-10-03T21:58:55Z",
+      "summaryOf": "93@2026-04-16T01:59:03Z,184@2026-05-02T15:07:00Z,194@2026-10-26T12:06:19Z,890@2026-10-03T21:58:55Z",
       "summarySource": "batch-2026-09-15.json"
     },
     "interactive-elements-distinguishable": {
@@ -5333,7 +5744,7 @@
         }
       ],
       "summary": {
-        "headline": "No discussion of this provision on its own terms — the single labelled thread is a 2019 issue about disabled controls, which reaches this provision only through adampage's closing comment that the definition of interactive element excludes disabled elements.",
+        "headline": "Sparse discussion across two threads: a 2019 disabled-controls issue questioning whether the definition of interactive element excludes disabled controls, and an October 2026 COGA Task Force endorsement urging the exploratory provision forward.",
         "positions": [
           {
             "label": "The definition of interactive element leaves disabled controls out",
@@ -5342,8 +5753,13 @@
           },
           {
             "label": "Underlying ask in #197: mark disabled controls perceivably",
-            "who": "DavidMacDonald, bkimmel, patrickhlauke",
-            "detail": "DavidMacDonald opened #197 in 2019 proposing that disabled UI elements meet 3:1 contrast or carry a disabled icon, since WCAG 2 exempts them from 1.4.3 and that hurts low-vision users. bkimmel seconded the problem — disabled states used to advertise future interaction create a large safe harbour — while doubting an icon is the answer. patrickhlauke preferred a minimum contrast plus a general intent of indicating disabled state, arguing WCAG cannot start demanding icons everywhere, and noted a possible crossover with user agents' own disabled styling."
+            "who": "DavidMacDonald, bkimmel, patrickhlauke, GreggVan",
+            "detail": "DavidMacDonald opened #197 in 2019 proposing that disabled UI elements meet 3:1 contrast or carry a disabled icon, since WCAG 2 exempts them from 1.4.3 and that hurts low-vision users. bkimmel seconded the problem — disabled states used to advertise future interaction create a large safe harbour — while doubting an icon is the answer. patrickhlauke preferred a minimum contrast plus a general intent of indicating disabled state, arguing WCAG cannot start demanding icons everywhere, and noted a possible crossover with user agents' own disabled styling. On 2026-10-26 GreggVan agreed a disabled icon is a great idea, but recommended adding it as a good practice rather than a requirement."
+          },
+          {
+            "label": "COGA Task Force backs advancing this exploratory provision",
+            "who": "lseeman (COGA Task Force)",
+            "detail": "In #933 (2026-10-22), the COGA Task Force explicitly endorsed moving this exploratory provision forward as important for cognitive accessibility, offering member lived-experience input, subject-matter expertise, or a literature review for any open research questions."
           }
         ],
         "agreed": [
@@ -5353,9 +5769,9 @@
           "Whether the definition of interactive element should be broadened, or a new term introduced, to cover conditionally disabled and read-only controls — adampage's question, unanswered since May 2026.",
           "alastc took #197 off the WCAG 2.2 slate in 2020 as needing more research, and it has not been picked back up in substance."
         ],
-        "note": "This provision is exploratory and shares its only thread with \"Disabled controls explained\" and \"Interactive element contrast sufficient\"; it has attracted no issue of its own."
+        "note": "This provision is exploratory. For months it shared only #197 with Disabled controls explained and Interactive element contrast sufficient; in October 2026 the COGA Task Force opened #933 specifically to back advancing it and offer research support."
       },
-      "summaryOf": "197@2026-05-02T16:19:45Z",
+      "summaryOf": "197@2026-10-26T13:51:12Z,933@2026-10-22T14:48:16Z",
       "summarySource": "batch-2026-09-15-part2.json"
     },
     "label-included-in-programmatic-name": {
@@ -5692,7 +6108,36 @@
             "Path: Input and focus⹁ interactive components"
           ]
         }
-      ]
+      ],
+      "summary": {
+        "headline": "A 2021 WCAG 2.x thread carried into WCAG 3: whether unexpected context changes triggered on blur belong under Focus Order, On Focus, or a separate rule.",
+        "positions": [
+          {
+            "label": "Context changes on blur are an uncovered gap, or overlap Focus Order",
+            "who": "erikkroes, patrickhlauke",
+            "detail": "erikkroes opened #172 pointing out that opening a window when a control receives focus fails WCAG 2.1 SC 3.2.1 at Level A, whereas triggering the same change when focus leaves (on blur) does not explicitly trigger 3.2.1. patrickhlauke suggested many focus-stealing cases already fail 2.4.3 Focus Order and floated deprecating 3.2.1 post-2.2 by expanding Focus Order, while offering a negative on-blur example where invalid fields forcibly pull focus back and create a temporary focus trap."
+          },
+          {
+            "label": "Keep context changes distinct from focus order",
+            "who": "JAWS-test",
+            "detail": "Argued 3.2.1 should not be folded into 2.4.3 because context changes (such as viewport changes) do not always involve moving focus, and contended that onBlur is already covered under a technology-neutral reading of 3.2.1 because one element loses focus as another receives it."
+          },
+          {
+            "label": "Evaluate positive and negative on-blur patterns before banning them",
+            "who": "mraccess77, alastc",
+            "detail": "mraccess77 noted that updating page content on blur after selecting a radio option has historically been treated as acceptable and is less disruptive than on-focus changes. alastc said progressing the issue requires gathering concrete examples of both harmful and benign on-blur patterns."
+          }
+        ],
+        "agreed": [
+          "Forcibly pulling focus back to an invalid field on blur is harmful and acts like a temporary focus trap."
+        ],
+        "open": [
+          "Whether WCAG 3 should explicitly restrict unexpected context changes triggered on blur, and what evidence separates harmful from acceptable on-blur updates (#172)."
+        ],
+        "note": "All 15 comments in #172 date from May 2021 (transferred from WCAG 2.x) with no newer replies since the thread was relabelled onto WCAG 3 in October 2026."
+      },
+      "summaryOf": "172@2026-10-18T19:50:54Z",
+      "summarySource": "batch-2026-12-01.json"
     },
     "focus-relevant": {
       "slug": "focus-relevant",
@@ -6409,8 +6854,8 @@
           },
           {
             "label": "Measure the label gap",
-            "who": "detlevhfischer, mraccess77",
-            "detail": "detlevhfischer's #194 proposal caps the gap between a label and the element it labels at twice the smaller of the labelled element's width or height, illustrated with a 16 px-tall field passing at a 32 px gap and failing at 33 px. He later revised it to four times the smaller dimension of the label itself, to escape the problem that the original formula breaks for textarea. mraccess77 defends the need against demands for evidence, pointing out that the SC 3.3.2 Understanding document said in 2008 that labels close to their field help screen-magnifier users, that G162 already exists, and citing Nielsen Norman Group material on proximity and form white space; to the argument that proximity gaps are a common pattern he answers that \"because something is a common pattern doesn't mean it's a correct pattern.\""
+            "who": "detlevhfischer, mraccess77, GreggVan",
+            "detail": "detlevhfischer's #194 proposal caps the gap between a label and the element it labels at twice the smaller of the labelled element's width or height, illustrated with a 16 px-tall field passing at a 32 px gap and failing at 33 px. He later revised it to four times the smaller dimension of the label itself, to escape the problem that the original formula breaks for textarea. mraccess77 defends the need against demands for evidence, pointing out that the SC 3.3.2 Understanding document said in 2008 that labels close to their field help screen-magnifier users, that G162 already exists, and citing Nielsen Norman Group material on proximity and form white space; to the argument that proximity gaps are a common pattern he answers that \"because something is a common pattern doesn't mean it's a correct pattern.\" On 2026-10-26 GreggVan added that double-justified layouts pairing left-justified labels with right-justified controls become hard or impossible to associate under magnification or unsteady eye/head movement when the horizontal gap exceeds roughly twice the vertical spacing between lines."
           },
           {
             "label": "The gap metric breaks real designs and lacks evidence",
@@ -6436,9 +6881,9 @@
           "Whether any testable proximity metric is achievable at all. jake-abma and patrickhlauke floated a reflow-style alternative — label and input both at least partly visible in a 320 CSS px viewport — and jake-abma noted it leaves desktop zoom-tool users, where the label is simply too far right, unaddressed.",
           "Whether a programmatic relationship should serve as an escape hatch from a visual proximity requirement. alastc proposed it; patrickhlauke called it a cop-out that shifts the burden to user agents and makes the provision redundant, since programmatic association is already required by 1.3.1 and in most cases 4.1.2."
         ],
-        "note": "Both substantive threads are inherited and largely dormant. #194 was opened in 2019 as a WCAG 2.2 proposal, had its real debate over two weeks in March and April 2019, drew one comment in 2022 from anevins12 that went unanswered, then sat untouched until adampage reopened the question in May 2026 against the WCAG 3 draft text. #166 dates from 2022 and its last exchange is bruce-usab and GreggVan on retconning, with cstrobbe's promised rewording never posted. #271 is alastc's requirement-tracking stub listing five requirements and a Google doc link, with no discussion at all."
+        "note": "Both substantive threads are inherited and largely dormant. #194 ran mostly in March–April 2019 before adampage reopened it in May 2026 and GreggVan added a magnifier-spacing comment in October 2026. #166 dates from 2022 with cstrobbe's promised rewording never posted, and #271 is a tracking stub with no discussion."
       },
-      "summaryOf": "166@2026-05-01T23:36:57Z,194@2026-05-02T16:31:49Z,271@2026-04-02T23:01:19Z,451@2026-03-29T22:44:02Z",
+      "summaryOf": "166@2026-05-01T23:36:57Z,194@2026-10-26T12:06:19Z,271@2026-04-02T23:01:19Z,451@2026-03-29T22:44:02Z",
       "summarySource": "batch-2026-09-15.json"
     },
     "sections-labeled": {
@@ -6651,7 +7096,39 @@
             "Path: User orientation⹁ layout and structure"
           ]
         }
-      ]
+      ],
+      "summary": {
+        "headline": "Multi-step process requirements are being refactored in PR #701 from one core provision into narrower step-identification requirements plus an assertion for complete step lists.",
+        "positions": [
+          {
+            "label": "Split multi-step orientation into focused provisions and clarify scope",
+            "who": "giacomo-petri, mraccess77",
+            "detail": "Following the October 2026 subgroup survey, giacomo-petri opened five follow-up issues (#957, #959, #961, #962, #963) tracking revisions in PR #701. The subgroup moved complete step lists into an assertion rather than a single core requirement, removed the unknown-step-count exception after mraccess77 noted the revised wording focuses on letting users know they are in a process, and updated PR #701 to give authors flexibility over whether completion pages count as steps (addressing murata2makoto's feedback on Japanese multi-step forms)."
+          },
+          {
+            "label": "Tighten wording and remove redundant programmatic clauses",
+            "who": "GreggVan, mcking65",
+            "detail": "In #892, mcking65 argued this provision should not duplicate programmatic availability already covered by structure provisions; GreggVan agreed. In survey feedback tracked under #957, #959 and #961, GreggVan also flagged that pages or content (rather than steps themselves) convey structure, and asked for objective definitions of structure, position and complete."
+          },
+          {
+            "label": "Consider merging Current step indicated and Current step position indicated",
+            "who": "Finnberrys, andrewhick",
+            "detail": "In #962, both reviewers supported multi-step orientation provisions but suggested combining Current step indicated and Current step position indicated because they are commonly implemented by the same component. giacomo-petri responded that naming the current step and conveying its position serve distinct user needs; andrewhick accepted leaving them separate to see how they work alongside informative material."
+          }
+        ],
+        "agreed": [
+          "The unknown-step-count exception is no longer needed once step identification focuses on orienting users within a process (#957).",
+          "Completion pages presented as a distinct stage (common in Japanese forms) should not conflict with the definition of step (#963, addressed in PR #701)."
+        ],
+        "open": [
+          "Whether authors are expected to list sub-steps as well as top-level steps (#446).",
+          "Whether programmatic availability wording should be removed as redundant with structure provisions (#892).",
+          "Final working-group review and merge of PR #701, which implements the November 2026 revisions."
+        ],
+        "note": "Five survey issues (#957, #959, #961, #962, #963) were opened and closed in November 2026 as PR #701 was updated; #446 and #892 remain open."
+      },
+      "summaryOf": "446@2026-03-29T22:46:22Z,892@2026-10-04T03:43:57Z,957@2026-11-23T15:03:21Z,959@2026-11-23T15:05:26Z,961@2026-11-23T15:05:54Z,962@2026-11-23T15:14:26Z,963@2026-11-23T15:21:26Z",
+      "summarySource": "batch-2026-12-01.json"
     },
     "current-step-indicated": {
       "slug": "current-step-indicated",
@@ -7686,7 +8163,38 @@
             "Other: Definitions & Terminology"
           ]
         }
-      ]
+      ],
+      "summary": {
+        "headline": "Broadening the requirement from Hebrew and Arabic diacritics to phonetic annotations across more scripts, alongside a wider debate on human language versus script terminology.",
+        "positions": [
+          {
+            "label": "Rewrite diacritic scope for real-world usage and reader preferences",
+            "who": "lseeman, julierawe",
+            "detail": "In #151, lseeman noted authors often omit non-disambiguating diacritics or substitute letters, while some sight readers prefer text without marks, so the requirement needs careful scoping. In #490, julierawe asked whether the provision applies only to Hebrew and Arabic, how testers identify which diacritics are required for pronunciation, and requested a formal definition."
+          },
+          {
+            "label": "Expand to phonetic annotations for broader international coverage",
+            "who": "lbeaze",
+            "detail": "Closing #490 on 2026-10-16, lbeaze reported that the group expanded the provision toward phonetic annotations to better support Japanese and Devanagari alongside Hebrew and Arabic, with a formal definition in progress for Q4 2026 review."
+          },
+          {
+            "label": "Keep human language to separate natural languages from code, and clarify scripts",
+            "who": "sydneycolemanfromgoogle, patrickhlauke, mraccess77, LJWatson, hidde, murata2makoto",
+            "detail": "In #533, sydneycolemanfromgoogle questioned saying human languages throughout WCAG; patrickhlauke, mraccess77, LJWatson and hidde converged on keeping human language to disambiguate from programming languages and align with W3C i18n discussions. In October 2026, murata2makoto added that WCAG 3 also needs to distinguish languages from scripts (for example, Devanagari versus Hindi)."
+          }
+        ],
+        "agreed": [
+          "The provision needs broader internationalization than Hebrew and Arabic alone, reflected in the move toward phonetic annotations (#490).",
+          "Participants in #533 converged on keeping human language rather than plain language to exclude programming languages."
+        ],
+        "open": [
+          "Final normative wording and definition for phonetic annotations, and how optional reader preferences are handled (#151).",
+          "Clarifying the relationship between languages and writing scripts in WCAG 3 terminology (#533)."
+        ],
+        "note": "#490 closed in October 2026 with the shift to phonetic annotations; #151 and #533 remain open."
+      },
+      "summaryOf": "151@2026-04-02T23:29:55Z,490@2026-10-16T15:17:55Z,533@2026-10-21T13:18:34Z",
+      "summarySource": "batch-2026-12-01.json"
     },
     "no-nested-clauses": {
       "slug": "no-nested-clauses",
@@ -8304,15 +8812,15 @@
           "Whether a separate enhanced level should exist at all. No participant argues against it; Myndex's #207 keeps 1.4.6 Contrast (Enhanced) as a row with font-weight and text-use-case sub-items, and has sat since February 2023 with no comment from anyone.",
           "What the enhanced threshold actually is. No participant in any of the three threads proposes or defends a numeric value for it. sdw32's Lc 30, 45, 60 and 75 are study conditions rather than proposals, and APC-RC's gold level is named but never given a value.",
           "alastc's requirement list in #266 opens with \"Maximum text contrast: The rendered text against its background meets a maximum ‘contrast ratio test’ for its text appearance.\" and no one in the thread's twenty-plus comments addressed the maximum. Myndex's argument against uniform maximum contrast bears on it but never names it.",
-          "Whether an enhanced threshold stated in CSS colour values survives rendering at the sizes where it matters. nakano0949-web's measurements in #590 show anti-aliasing impact climbing sharply below 14px and dominating at 12px and below; only patrickhlauke and Myndex replied.",
+          "Whether an enhanced threshold stated in CSS colour values survives rendering at the sizes where it matters. nakano0949-web's measurements in #590 showed anti-aliasing impact climbing sharply below 14px; only patrickhlauke and Myndex replied before #590 was closed on 2026-11-10.",
           "Whether the protan compensator and SACAM change the enhanced-level answer once released. Both were described as forthcoming in April 2026 and the thread records no release.",
           "sdw32's pixel-density method for quantifying font weight was put to the group with three explicit questions — is everyone happy with the approach, does a public-domain algorithm exist, and will anyone reimplement it outside VBA to check his numbers. He asked on 20 January 2026 and re-asked on 10 February tagging Myndex and GreggVan by name. Neither answered.",
           "Whether any of this transfers beyond Latin scripts. tsmd's closing comment in #266 is that x-height does not directly apply to Japanese, Chinese or Korean; Myndex's own note that Japanese mixes thin-stroked logographic Kanji with thicker syllabic Kana on the same line means a single spatial threshold is already strained within one writing system.",
           "How far text zoom must go. Myndex says 200% only reaches accommodation for 20/40 and body text should be able to reach 400%, 16px to 64px and 48px headlines to 96px-128px, with diminishing returns beyond about 2 degrees; sdw32 reasons from the 500% browser maximum, and GreggVan relies on AT magnification as much as is needed. No one engaged Myndex's figures directly."
         ],
-        "note": "There is no discussion specific to the enhanced level. All three threads carry both the minimum and enhanced provision labels, and every substantive exchange in them is about the floor — whether a minimum exists, what unit it uses, how weight is quantified. #207, the only thread that engages the enhanced level structurally, was opened by Myndex in February 2023 as a survey item, was last updated in May 2026, carries six provision labels including graphical object, interactive element, focus indicator and pointer contrast, and has never received a single comment."
+        "note": "There is no discussion specific to the enhanced level. All three threads carry both the minimum and enhanced provision labels, and every substantive exchange in them is about the floor. #207 (opened February 2023) has never received a comment, and #590 (rendering-aware contrast model) was closed on 2026-11-10."
       },
-      "summaryOf": "207@2026-05-01T23:23:27Z,266@2026-09-02T01:31:20Z,590@2026-04-11T03:30:20Z",
+      "summaryOf": "207@2026-05-01T23:23:27Z,266@2026-09-02T01:31:20Z,590@2026-11-10T06:53:38Z",
       "summarySource": "batch-2026-09-15.json"
     },
     "text-contrast-sufficient-minimum": {
@@ -8435,15 +8943,15 @@
         ],
         "open": [
           "Whether the minimum test stays a ratio. sdw32 raised it in #266; GreggVan's reply defended the simplicity of the current measure in general but nobody from the group addressed the ratio-versus-difference argument itself.",
-          "Whether WCAG 3 adopts a rendering-aware contrast measurement, which nakano0949-web says can be automated, or stays with nominal CSS colour values. nakano0949-web proposed it in #590 and only patrickhlauke and Myndex replied.",
+          "Whether WCAG 3 adopts a rendering-aware contrast measurement or stays with nominal CSS colour values. nakano0949-web proposed it in #590, only patrickhlauke and Myndex replied, and #590 was closed on 2026-11-10.",
           "Whether APC-RC serves colour vision deficient and low vision users, which nakano0949-web put to Myndex directly. Myndex answered that APCA already improves on WCAG 2 for protans, that a protan compensator extension and the SACAM adjustable colour model are in progress, and that the silver and gold contrasts target a Pelli-Robson score down to 1, but those extensions are unreleased.",
           "GreggVan's offer to have a text visibility tool built is conditional on someone supplying the research and the interaction data to define it. Myndex replied by pointing to the APC-RC reference-font matching method and a tool his group is developing, and sdw32 asked for comment on his pixel-density proposal; GreggVan has not responded to either.",
           "Whether there is any minimum requirement on the default presentation of text at all, contrast included. sdw32 argues 200% or 500% zoom is worthless if the base rendering is already inadequate; GreggVan says no. The size half of that exchange is covered under text-style-readable-minimum.",
           "Whether the definition of text being revised in #744, tied to human language, would let code shown to users, such as an HTML snippet, escape this contrast requirement. adampage raised it and no one has replied."
         ],
-        "note": "Issue #29 is a standing evidence dossier rather than a discussion: opened in October 2023, reorganised in March 2025, last touched April 2026, and carrying no comments at all. sdw32's March 2026 objection in #266 tagged nine working group members by name (rachaelbradley, alastc, iadawn, giacomo-petri, julierawe, fstrr, MakotoUeki, hidde, GreggVan) and drew no reply in the thread; the only later comment is tsmd's note that x-height does not transfer to Japanese, Chinese or Korean."
+        "note": "Issue #29 is a standing evidence dossier with no comments. sdw32's March 2026 objection in #266 drew no reply beyond tsmd's note on non-Latin scripts. #590 (rendering-aware contrast) was closed on 2026-11-10, and #744 (definition of text) was cross-labelled with text-detectable in October 2026."
       },
-      "summaryOf": "29@2026-04-16T12:21:27Z,207@2026-05-01T23:23:27Z,266@2026-09-02T01:31:20Z,590@2026-04-11T03:30:20Z,744@2026-09-22T02:13:49Z",
+      "summaryOf": "29@2026-04-16T12:21:27Z,207@2026-05-01T23:23:27Z,266@2026-09-02T01:31:20Z,590@2026-11-10T06:53:38Z,744@2026-10-23T20:28:28Z",
       "summarySource": "batch-2026-09-15.json"
     },
     "text-customizations-retained": {
@@ -8897,9 +9405,9 @@
           "Whether APCA replaces the 4.5:1 contrast ratio. sydneycolemanfromgoogle challenged the disruption to tooling, design systems and existing UIs and asked for research showing the benefit outweighs it. Myndex replied that the WCAG 2 ratio produces false passes and fails, that tooling changes are small, and that the working group has not committed to any specific replacement.",
           "Whether accessible typeface guidance belongs in WCAG 3 at all, given there is no CSS-queryable way to assess a font and font choice is effectively unbounded (issue #245)."
         ],
-        "note": "Issue #642 became contentious enough that the chair stepped in to clarify that GitHub threads are individual discussion, not a formal working-group response channel. alastc, as a chair, later drafted a response for the AG group proposing to close #642 without change, noting WCAG 3 does not use px or rem values for text-sizing; graphic-designer objected and the draft awaits group consensus."
+        "note": "Issue #642 became contentious enough that the chair stepped in to clarify that GitHub threads are individual discussion, not a formal working-group response channel. alastc, as a chair, later drafted a response for the AG group proposing to close #642 without change, noting WCAG 3 does not use px or rem values for text-sizing; graphic-designer objected and on 2026-11-24 the issue was tagged Management: Response only and unlabelled from the two reflow provisions while awaiting group consensus."
       },
-      "summaryOf": "99@2026-04-16T01:45:47Z,190@2026-05-02T15:25:02Z,245@2026-05-02T12:45:14Z,266@2026-09-02T01:31:20Z,407@2026-05-29T14:19:07Z,475@2026-03-29T22:35:08Z,536@2026-04-12T03:12:34Z,641@2026-04-15T00:45:28Z,642@2026-06-19T09:35:52Z",
+      "summaryOf": "99@2026-04-16T01:45:47Z,190@2026-05-02T15:25:02Z,245@2026-05-02T12:45:14Z,266@2026-09-02T01:31:20Z,407@2026-05-29T14:19:07Z,475@2026-03-29T22:35:08Z,536@2026-04-12T03:12:34Z,641@2026-04-15T00:45:28Z,642@2026-11-24T16:29:52Z",
       "summarySource": "batch-2026-09-14.json"
     },
     "human-language-detectable": {
@@ -9088,6 +9596,11 @@
             "label": "Programmatic determinability is not enough",
             "who": "sydneycolemanfromgoogle",
             "detail": "In #537, calls the provision a step in the right direction that stops short: text that is programmatically determinable but cannot be selected breaks select-to-speak. Also flags possible redundancy with the copying-supported part of \"Avoid exclusionary cognitive tasks\" and suggests the two may be better combined or regrouped. Unanswered."
+          },
+          {
+            "label": "Does defining text via human language exclude code?",
+            "who": "adampage",
+            "detail": "Issue #744 (Update the definition of text), cross-labelled onto this provision in October 2026, raises whether tying the definition of text to human language could inadvertently exclude code snippets or non-natural-language strings presented to users."
           }
         ],
         "agreed": [
@@ -9098,11 +9611,12 @@
           "Whether SVG text passes on a strict normative reading or fails on intent. goodwitch asked AGWG for a ruling in 2020 and none is recorded in the thread.",
           "Whether High Contrast Mode counts as a form of setting colour and background — JAWS-test raised it and expected most of the group to say no.",
           "shawnthompson's proposal in #202 to relocate Detectable text under Text-to-speech, and the naming question behind it.",
-          "sydneycolemanfromgoogle's point in #537 that selectability, not just programmatic determinability, is what select-to-speak needs."
+          "sydneycolemanfromgoogle's point in #537 that selectability, not just programmatic determinability, is what select-to-speak needs.",
+          "Whether the revised definition of text in #744 excludes code snippets or technical strings from text-detectability and contrast requirements."
         ],
-        "note": "Issue #190 is a WCAG 2.x-era discussion from 2019-2020 that has drawn no comment since, now carried forward under this provision's label. The two WCAG 3-era issues, #202 and #537, are both single unanswered comments."
+        "note": "Issue #190 is a WCAG 2.x-era discussion from 2019–2020 carried forward under this label. The WCAG 3-era issues (#202 and #537) remain single unanswered comments, and #744 (definition of text) was cross-labelled here in October 2026."
       },
-      "summaryOf": "190@2026-05-02T15:25:02Z,202@2026-05-02T16:38:19Z,537@2026-03-27T22:56:58Z",
+      "summaryOf": "190@2026-05-02T15:25:02Z,202@2026-05-02T16:38:19Z,537@2026-03-27T22:56:58Z,744@2026-10-23T20:28:28Z",
       "summarySource": "batch-2026-09-15-part2.json"
     },
     "layout-reflow-supported": {
@@ -9178,7 +9692,7 @@
           {
             "label": "Authors cannot be held to device density",
             "who": "patrickhlauke, alastc",
-            "detail": "PAFaieta opened #156 asking that the standard name a baseline native viewport resolution and DPI, or a baseline minimum magnification such as 200% as a satisfactory technique, on the grounds that vague language invites compliance arguments. patrickhlauke answered that CSS px is already density-independent and that authors cannot predict or test the physical resolution and dimensions users run — a person on a physically small monitor at very high resolution has chosen that, and adapting the device is their call, not the author's. alastc added that WCAG 3 deliberately avoids technology-specific language at the provision level and expects metrics to live in technology-specific methods, and asked for concrete ground-level examples of the \"liberties\" being taken; PAFaieta left the thread without supplying them."
+            "detail": "PAFaieta opened #156 asking that the standard name a baseline native viewport resolution and DPI, or a baseline minimum magnification such as 200% as a satisfactory technique, on the grounds that vague language invites compliance arguments. patrickhlauke answered that CSS px is already density-independent and that authors cannot predict or test the physical resolution and dimensions users run — a person on a physically small monitor at very high resolution has chosen that, and adapting the device is their call, not the author's. alastc added that WCAG 3 deliberately avoids technology-specific language at the provision level and expects metrics to live in technology-specific methods, and asked for concrete ground-level examples of the \"liberties\" being taken; PAFaieta left the thread without supplying them. On 2026-11-24 alastc posted a draft working-group response formally declining to adopt native viewport resolutions, DPI, or a baseline minimum magnification rule because CSS pixels remain the most consistent cross-device unit, while offering informative clarification that CSS pixels are not hardware pixels."
           },
           {
             "label": "Layouts set in px are the root cause",
@@ -9207,11 +9721,11 @@
           "Whether #198 belongs in WCAG 3 at all. scottaohara asked whether it should have been transferred rather than cloned, since his reflow understanding-doc PR would likely have addressed it in WCAG 2; cwadamsoforacle said the chairs made a blanket decision to move wcag.next issues into WCAG 3 and would review it with alastc. No further word in the thread.",
           "Whether the 400% / 320 CSS px reflow target itself harms desktop users who do not want a mobile layout (#664), which has drawn no response.",
           "chaals's proposed workable range of 4px to 72px is explicitly a guess; he asks for systematic research across more scripts, screen sizes, font sizes and content types, noting he covered only a handful of Chinese and Russian pages and nothing in Japanese or Arabic.",
-          "Whether #156's request for a native-resolution, DPI or baseline-magnification reference needs any provision. patrickhlauke argued CSS px is density-independent and alastc that metrics belong in technology-specific methods; PAFaieta disputed the first point and then left the thread, so neither view was tested further."
+          "Whether #156's request for a native-resolution, DPI or baseline-magnification reference needs any change: alastc posted a draft working-group response on 2026-11-24 declining to change the standard while offering informative clarification on CSS pixels, awaiting group review."
         ],
-        "note": "#198 dates from 2018 (transferred from wcag21#846) and is still open with no normative outcome. #642 turned procedural: rachaelbradley intervened as chair to say GitHub discussion is between individuals, that a formal response on units may take months, and to ask for polite professionalism — after graphic-designer filed a DMCA counter-notification over the Google Drive copy of his full proposal, published mirrored \"audit log\" copies, and reported the thread to Open Web Advocacy and Open Digital Design over other participants deleting their own comments. alastc has drafted a response closing #642 without changing any provision, but it has not been through the AG group. #664 arrived by email and has no comments at all."
+        "note": "#198 dates from 2018 (transferred from wcag21#846) and remains open with no normative outcome. #642 (px versus rem) was unlabelled from both reflow provisions on 2026-11-24 and now sits under text-style-readable-minimum. On the same day, alastc posted a draft working-group response on #156 declining DPI/native-resolution changes, awaiting group review. #664 arrived by email and has no comments."
       },
-      "summaryOf": "156@2026-04-02T23:27:48Z,198@2026-05-02T16:34:31Z,642@2026-06-19T09:35:52Z,664@2026-05-01T01:23:24Z",
+      "summaryOf": "156@2026-11-24T16:43:10Z,198@2026-05-02T16:34:31Z,664@2026-05-01T01:23:24Z",
       "summarySource": "batch-2026-09-15.json"
     },
     "orientation-supported-enhanced": {
@@ -9290,8 +9804,8 @@
           },
           {
             "label": "Density is the user's call, not the author's",
-            "who": "patrickhlauke",
-            "detail": "On the related question of high-DPI viewports, raised in #156 by PAFaieta, who suggested a baseline native resolution and DPI or a baseline minimum magnification such as 200%, patrickhlauke replies that authors cannot predict or test the physical resolution a user runs, so a guideline cannot introduce that variability. A user running a small monitor at very high resolution has made that choice and can adapt their device."
+            "who": "patrickhlauke, alastc",
+            "detail": "On the related question of high-DPI viewports, raised in #156 by PAFaieta, who suggested a baseline native resolution and DPI or a baseline minimum magnification such as 200%, patrickhlauke replies that authors cannot predict or test the physical resolution a user runs, so a guideline cannot introduce that variability. A user running a small monitor at very high resolution has made that choice and can adapt their device. On 2026-11-24 alastc posted a draft working-group response declining to adopt native viewport resolutions, DPI, or a baseline minimum magnification rule because CSS pixels remain the most consistent measurement across devices, while offering to clarify in informative content that CSS pixels are not hardware pixels."
           }
         ],
         "agreed": [
@@ -9303,10 +9817,11 @@
           "Whether the spec should state a reasonable, commonly legible default text size.",
           "Whether px-based layouts breaking under user font scaling is an author obligation or a user-agent gap.",
           "Whether provisions should be written as regulation-ready requirements or as guidance grounded in common practice — GreggVan says outcomes are shalls that regulators must be able to use, while chaals says the group's only formal authority is to develop guidance.",
-          "alastc's draft response has not been through the group, so the issue is not resolved."
-        ]
+          "alastc posted draft working-group responses on both #156 (2026-11-24) and #642, neither of which has been finalised by the group; #642 was unlabelled from this provision on 2026-11-24 and now sits under text-style-readable-minimum."
+        ],
+        "note": "On 2026-11-24 #642 (px versus rem) was unlabelled from both reflow provisions, leaving #156 as the sole thread directly labelled here, with alastc's draft response awaiting working-group review."
       },
-      "summaryOf": "156@2026-04-02T23:27:48Z,642@2026-06-19T09:35:52Z",
+      "summaryOf": "156@2026-11-24T16:43:10Z",
       "summarySource": "batch-2026-09-14.json"
     },
     "assistive-technology-supported": {
@@ -9471,9 +9986,9 @@
       "type": "foundational",
       "threadCount": 2,
       "noRecordedDiscussion": false,
-      "commentCount": 10,
+      "commentCount": 11,
       "openCount": 2,
-      "fingerprint": "421@2026-11-30T14:44:01Z,430@2026-11-30T14:56:57Z",
+      "fingerprint": "421@2026-11-30T14:44:01Z,430@2026-12-01T21:15:44Z",
       "threads": [
         {
           "number": 421,
@@ -9493,13 +10008,44 @@
           "state": "open",
           "url": "https://github.com/w3c/wcag3/issues/430",
           "created": "2025-12-17",
-          "updated": "2026-11-30",
-          "comments": 5,
+          "updated": "2026-12-01",
+          "comments": 6,
           "labels": [
             "Path: User control and prevent harm"
           ]
         }
-      ]
+      ],
+      "summary": {
+        "headline": "How WCAG 3 should handle transient toast notifications and status messages that dismiss on scroll, focus change, or short timers without breaking low-vision layouts.",
+        "positions": [
+          {
+            "label": "Address toasts and tooltips that dismiss on scroll or focus change",
+            "who": "goodwitch, detlevhfischer, scurker, jducrot",
+            "detail": "In #430, goodwitch flagged that WCAG 2.x leaves a gap for toast notifications that vanish when users scroll or move focus, blocking low-vision, keyboard and screen-reader users. detlevhfischer noted focus-triggered dismissal might fit 3.2.1 but scroll-triggered dismissal falls outside WCAG 2.x; scurker added that tooltips dismissing on scroll create the same barrier."
+          },
+          {
+            "label": "Balance persistence against screen real estate for low-vision users",
+            "who": "md84419, DaleenRabe, mraccess77",
+            "detail": "In #421, md84419 proposed strengthening status-message coverage beyond WCAG 2.2 SC 4.1.3 for transient UI. DaleenRabe welcomed moving away from disappearing notifications while urging flexible design constraints, and mraccess77 cautioned that messages locked open can obstruct limited screen real estate for low-vision users, favouring visible in-field change cues over overly prescriptive persistence rules."
+          },
+          {
+            "label": "Route transient-notification timing to Adequate Time / Errors & Help",
+            "who": "adampage, alastc, hidde",
+            "detail": "adampage initially linked #430 to Content changes; on 2026-11-30 alastc reported that the User Control subgroup reviewed Change of content notified issues and proposed handling scroll/focus-dismissed toasts under the Adequate time guideline instead. On 2026-12-01 hidde replied that the Errors, Task Completion & Help subgroup is already generalizing status notifications and may fold this in."
+          }
+        ],
+        "agreed": [
+          "Toast notifications and tooltips that disappear on scroll or focus movement represent a real accessibility gap not cleanly covered by WCAG 2.x (#430).",
+          "#421 (broader status messages) and #430 (scroll/focus-dismissed toasts) are related but not duplicates (adampage removed the duplicate tag in April 2026)."
+        ],
+        "open": [
+          "Which subgroup and guideline owns transient toast/status persistence — User Control (Content changes), Adequate time, or Errors, Task Completion & Help (#430, #421).",
+          "How to require dismissible/readable status notifications without obstructing small or magnified viewports (#421)."
+        ],
+        "note": "Active right now: alastc (2026-11-30) and hidde (2026-12-01) coordinated subgroup handoff on #430 to integrate transient toast behaviour with broader status-notification work."
+      },
+      "summaryOf": "421@2026-11-30T14:44:01Z,430@2026-12-01T21:15:44Z",
+      "summarySource": "batch-2026-12-01.json"
     },
     "change-of-focus-notified": {
       "slug": "change-of-focus-notified",

@@ -77,7 +77,7 @@
     "category": "Architecture & Compliance",
     "debateSummary": "WCAG 2.2 accepts a conforming alternate version (one that provides all the same information and functionality and is reachable accessibly) as a fallback when a page itself does not conform. The WCAG 3 draft does not yet say anything about alternate versions.",
     "whyItIsHeated": "Members disagree on whether WCAG 2's fallback should carry over unchanged, how 'primary' and 'alternative' apply when desktop and mobile versions are both primary, whether equivalents belong in each provision or in one global exception, and whether the CAV term is too confusing for regulators.",
-    "currentWorkingGroupTrajectory": "Exploring one universal mechanism covering both conforming alternate versions and per-provision equivalents exceptions (AG meeting 17 March 2026). No proposal has been adopted into the draft.",
+    "currentWorkingGroupTrajectory": "Exploring one universal mechanism covering both conforming alternate versions and per-provision equivalents exceptions (AG meeting 17 March 2026; active follow-up comments in Discussion #623 through December 2026 on low-literacy and specialized alternate versions). No proposal has been adopted into the draft.",
     "w3cStatus": "Open: discussion #623, issue #682",
     "links": [
       {

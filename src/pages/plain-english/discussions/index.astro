@@ -46,16 +46,33 @@ interface Provision {
   summarySource?: string;
 }
 
+interface ForumDiscussion {
+  number: number;
+  title: string;
+  url: string;
+  category: string;
+  author: string;
+  created: string;
+  updated: string;
+  comments: number;
+  upvotes: number;
+  answered: boolean;
+  latestResponder?: string | null;
+  latestCommentDate?: string | null;
+}
+
 const dataPath = path.join(process.cwd(), "public", "data", "wcag3-discussions.json");
 let generatedAt = "";
 let totals: Record<string, number> = {};
 let provisions: Provision[] = [];
+let forumDiscussions: ForumDiscussion[] = [];
 
 if (fs.existsSync(dataPath)) {
   const raw = JSON.parse(fs.readFileSync(dataPath, "utf8"));
   generatedAt = raw.generatedAt || "";
   totals = raw.totals || {};
   provisions = Object.values(raw.provisions || {});
+  forumDiscussions = Array.isArray(raw.forumDiscussions) ? raw.forumDiscussions : [];
 }
 
 const base = import.meta.env.BASE_URL.replace(/\/$/, "");
@@ -70,11 +87,10 @@ const isStale = (p: Provision) =>
 
 const staleCount = summarized.filter(isStale).length;
 
-// Recorded discussion, no comments yet — the issue exists but nobody has
-// replied, so there's nothing to summarize. Listed compactly, not as cards.
-const recordedNoComments = provisions
+// Provisions with recorded issues that haven't been distilled into a debate summary yet.
+const awaitingSummary = provisions
   .filter((p) => p.threadCount > 0 && !p.summary)
-  .sort((a, b) => b.threadCount - a.threadCount);
+  .sort((a, b) => b.commentCount - a.commentCount || b.threadCount - a.threadCount);
 
 const noDiscussionCount = provisions.filter((p) => p.noRecordedDiscussion).length;
 
@@ -104,12 +120,16 @@ const formattedDate = generatedAt
           <span class="stat-label">Summarized Debates</span>
         </div>
         <div class="stat-card">
+          <span class="stat-value">{totals.forumDiscussionsTotal ?? forumDiscussions.length}</span>
+          <span class="stat-label">GitHub Forum Threads</span>
+        </div>
+        <div class="stat-card">
           <span class="stat-value">{totals.provisionsWithDiscussion ?? 0}</span>
           <span class="stat-label">Provisions With Discussion</span>
         </div>
         <div class="stat-card stat-zero">
           <span class="stat-value highlight-shift">{noDiscussionCount}</span>
-          <span class="stat-label">Provisions With No Recorded Discussion</span>
+          <span class="stat-label">No Recorded Discussion</span>
         </div>
       </div>
     </div>
@@ -134,6 +154,42 @@ const formattedDate = generatedAt
       <div class="alert-body">
         <h3>{staleCount} {staleCount === 1 ? "summary is" : "summaries are"} stale</h3>
         <p>The thread has moved on since the summary below was written — new comments landed after the summary's fingerprint was taken. Flagged on the card.</p>
+      </div>
+    </section>
+  )}
+
+  <!-- W3C GitHub Discussions Forum -->
+  {forumDiscussions.length > 0 && (
+    <section class="forum-section" aria-labelledby="forum-heading">
+      <div class="debates-header">
+        <h2 id="forum-heading">🗣️ W3C GitHub Discussions Forum</h2>
+        <p>
+          Most recently active threads from the
+          <a href="https://github.com/w3c/wcag3/discussions" target="_blank" rel="noopener noreferrer">w3c/wcag3 GitHub Discussions forum</a>
+          (showing {forumDiscussions.length} of {totals.forumDiscussionsTotal ?? forumDiscussions.length} total forum threads),
+          where the working group debates architecture, conformance models, and terminology before filing provision-level issues.
+        </p>
+      </div>
+      <div class="forum-grid">
+        {forumDiscussions.map((fd) => (
+          <a href={fd.url} target="_blank" rel="noopener noreferrer" class="forum-card">
+            <div class="forum-card-top">
+              <span class="debate-category">{fd.category}</span>
+              <span class="forum-num">#{fd.number}</span>
+              <span class="forum-updated">Updated {fd.updated}</span>
+            </div>
+            <h3 class="forum-title">
+              {fd.title} <span class="ext-sm" aria-hidden="true">&nearr;</span>
+            </h3>
+            <div class="forum-meta">
+              <span>{fd.comments} comment{fd.comments === 1 ? "" : "s"}</span>
+              <span>· Started by {fd.author}</span>
+              {fd.latestResponder && (
+                <span>· Latest: {fd.latestResponder} ({fd.latestCommentDate})</span>
+              )}
+            </div>
+          </a>
+        ))}
       </div>
     </section>
   )}
@@ -225,20 +281,22 @@ const formattedDate = generatedAt
   </section>
 
   <!-- Recorded but not yet summarized -->
-  {recordedNoComments.length > 0 && (
+  {awaitingSummary.length > 0 && (
     <section class="awaiting-section">
       <div class="debates-header">
-        <h2>🕐 Recorded, Awaiting Discussion</h2>
+        <h2>🕐 Recorded Issues Awaiting Summary</h2>
         <p>
-          These {recordedNoComments.length} provisions have an open GitHub issue, but nobody has
-          replied yet — there's no debate here to summarize, just a filed thread worth watching.
+          These {awaitingSummary.length} provisions have one or more labelled GitHub issues that have
+          not yet been distilled into a full debate card above, sorted by comment count.
         </p>
       </div>
       <div class="awaiting-grid">
-        {recordedNoComments.map((p) => (
+        {awaitingSummary.map((p) => (
           <a href={link(`/plain-english/provision/${p.slug}/`)} class="awaiting-card">
             <span class="awaiting-title">{p.title}</span>
-            <span class="awaiting-meta">{p.threadCount} thread{p.threadCount === 1 ? "" : "s"} · 0 comments</span>
+            <span class="awaiting-meta">
+              {p.threadCount} thread{p.threadCount === 1 ? "" : "s"} · {p.commentCount} comment{p.commentCount === 1 ? "" : "s"}
+            </span>
           </a>
         ))}
       </div>
@@ -650,6 +708,71 @@ const formattedDate = generatedAt
     font-size: 0.76rem;
   }
 
+  .forum-section {
+    margin-bottom: 40px;
+  }
+
+  .forum-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(320px, 1fr));
+    gap: 14px;
+  }
+
+  .forum-card {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+    background: var(--bg-surface);
+    border: 1px solid var(--border-default);
+    border-radius: var(--radius-md);
+    padding: 16px 18px;
+    text-decoration: none;
+    transition: border-color 0.15s ease, transform 0.15s ease;
+  }
+
+  .forum-card:hover {
+    border-color: var(--accent-blue);
+    transform: translateY(-1px);
+  }
+
+  .forum-card-top {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    flex-wrap: wrap;
+    font-size: 0.75rem;
+  }
+
+  .forum-num {
+    font-family: var(--font-mono);
+    font-weight: 700;
+    color: var(--text-muted);
+  }
+
+  .forum-updated {
+    margin-left: auto;
+    color: var(--text-muted);
+    font-family: var(--font-mono);
+    font-size: 0.72rem;
+  }
+
+  .forum-title {
+    margin: 0;
+    font-size: 0.96rem;
+    font-weight: 700;
+    line-height: 1.4;
+    color: var(--text-pure);
+  }
+
+  .forum-meta {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 4px 6px;
+    font-size: 0.78rem;
+    color: var(--text-muted);
+    margin-top: auto;
+  }
+
   /* ==========================================================================
      Light Theme Overrides
      ========================================================================== */
@@ -686,9 +809,16 @@ const formattedDate = generatedAt
     color: #0369a1;
   }
   :global(html[data-theme="light"]) .debate-item-card,
-  :global(html[data-theme="light"]) .awaiting-card {
+  :global(html[data-theme="light"]) .awaiting-card,
+  :global(html[data-theme="light"]) .forum-card {
     background: #f8fafc;
     border-color: #cbd5e1;
+  }
+  :global(html[data-theme="light"]) .forum-title {
+    color: #0f172a;
+  }
+  :global(html[data-theme="light"]) .forum-card:hover .forum-title {
+    color: #0369a1;
   }
   :global(html[data-theme="light"]) .debate-category {
     background: #e0f2fe;

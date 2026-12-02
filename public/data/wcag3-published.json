@@ -12,9 +12,9 @@
     ]
   },
   "sinceThen": {
-    "checkedAgainst": "18c12bf",
-    "checkedOn": "2026-10-08",
-    "summary": "No change to provisions or the conformance section since publication. Later upstream commits are editorial (Explainer definitions), status resets and site tooling."
+    "checkedAgainst": "2f611d4",
+    "checkedOn": "2026-12-01",
+    "summary": "No normative change to provisions or the conformance section since the 10 September 2026 Working Draft. Later upstream commits are editorial (Explainer definitions, glossary cleanup in PR #974), ACT rule maturity status levels (PR #978), status resets, and site tooling."
   },
   "history": [
     {

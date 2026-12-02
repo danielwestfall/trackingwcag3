@@ -186,8 +186,8 @@
       },
       {
         "label": "Contrast yes, mandated icons no",
-        "who": "patrickhlauke",
-        "detail": "He would far rather see some form of minimum contrast apply, to solve readability, than require an icon — WCAG cannot start demanding icons everywhere without dictating visual design. His preferred shape is a more general intent of indicating that something is disabled, and he flags a crossover with how user agents themselves render disabled state."
+        "who": "patrickhlauke, GreggVan",
+        "detail": "He would far rather see some form of minimum contrast apply, to solve readability, than require an icon — WCAG cannot start demanding icons everywhere without dictating visual design. His preferred shape is a more general intent of indicating that something is disabled, and he flags a crossover with how user agents themselves render disabled state. GreggVan seconded this on 2026-10-26, calling a disabled icon a great idea that should be offered as a good practice rather than required."
       },
       {
         "label": "The definitions exclude the elements in question",
@@ -214,7 +214,7 @@
       "Whether the contrast outcomes get restructured along Myndex's luminance/hue/spatial-frequency split. Nobody has responded to #207.",
       "Whether the requirement is discharged by author styles or by user-agent defaults for interactive items with a background or border — alastc lists it in #270 as a supplemental item without resolving it."
     ],
-    "note": "This provision is assembled from four threads with very little live discussion. The substantive exchange in #193 is from 2019 and the exchange in #197 from 2019 and 2020, with adampage's 2026 comment the only recent analysis; #207 and #270 are both long structural proposals that have drawn no comments at all, so nothing in them has been tested by rebuttal."
+    "note": "This provision is assembled from four threads with very little live discussion. The substantive exchanges in #193 and #197 date from 2019–2020, with adampage's May 2026 analysis and GreggVan's October 2026 note (favouring a good-practice recommendation over a mandated disabled icon) as the only recent comments; #207 and #270 have drawn no comments at all."
   },
   "sections-labeled": {
     "headline": "Whether a requirement that headings describe topic or purpose can survive content that has no topic — fiction, irony, chapter numbers — and whether the fix is new normative wording or an Understanding note, given that any loosening also loosens the requirement on form labels.",
@@ -420,9 +420,9 @@
       "Whether WCAG 3 should tighten the definition of equivalent and add scaffolding, metrics and benchmarks — brett-oppegaard's core ask, which nobody in the thread endorsed or costed.",
       "What recourse exists against a false \"this website is WCAG compliant\" claim, and how many violations would invalidate it. brett-oppegaard asked directly; yatil answered only on the general enforcement landscape.",
       "Whether equivalence guidance should extend to specific content types — described people, maps, charts, data visualisations — beyond generic image alternatives.",
-      "JasonAment's proposed per-medium test procedures in #611. kfranqueiro noted the upcoming Working Draft has separate provisions for transcripts, audio descriptions and captions, and lauracarlson posted an Image and Media Subgroup draft response saying the layered transcript architecture now addresses much of the ambiguity; JasonAment has not replied to it."
+      "JasonAment's proposed per-medium test procedures in #611. kfranqueiro noted the Working Draft separates transcripts, audio descriptions and captions, and lauracarlson posted an Image and Media Subgroup draft response saying the layered transcript architecture addresses much of the ambiguity; #611 was closed on 2026-10-13 with no further reply."
     ],
-    "note": "Thin and lopsided. #370 is essentially brett-oppegaard against three respondents who all make the same rebuttal, and the exchange drifts from defining equivalence into enforcement and legal policy without returning. #611 is a concrete proposal that drew no debate; the only replies are kfranqueiro's pointer to the new separate provisions and the Image and Media Subgroup's draft response (posted by lauracarlson) saying the updated transcript framework addresses much of it."
+    "note": "Thin and lopsided. #370 is essentially brett-oppegaard against three respondents who all make the same rebuttal, and the exchange drifts from defining equivalence into enforcement and legal policy without returning. #611 drew no debate and was closed on 2026-10-13 after kfranqueiro pointed to the separate provisions and lauracarlson posted the Image and Media Subgroup response."
   },
   "text-style-adjustable": {
     "headline": "Whether user-selectable font family belongs in the standard at all, and whether \"accessible typeface\" can ever be stated as a requirement rather than advice.",
@@ -560,7 +560,7 @@
       "Whether the live captions requirement absorbs the separate live-video caption requirements, as MakotoUeki proposes in #461.",
       "md84419 argues in #325 that the discussion is really about text alternatives and belongs in a new section under Text and Wording rather than Image and Media Alternatives, which would move it out of this provision's scope entirely."
     ],
-    "note": "Low volume and largely one-directional: #189 and #461 have no comments at all, and the only threaded exchange (#325) is a multi-provision sign language proposal that touches captions mainly as the thing sign language is being contrasted against."
+    "note": "Low volume and largely one-directional: #189 and #461 have no comments at all. On 2026-10-12 iadawn closed #325, noting that the conformance model has changed since the issue was raised and pointing to the three sign-language provisions in the working draft plus follow-up PRs (#858, #859)."
   },
   "images-detectable": {
     "headline": "Nobody can say what \"detectable\" means — the disagreement is whether it needs a normative definition or whether the requirement should be dropped as redundant.",
@@ -594,6 +594,11 @@
         "label": "The whole image-alternatives goal is the wrong frame",
         "who": "mbgower",
         "detail": "Pushes to revisit his \"Meaningful images have a text alternative\" proposal against the current draft's goal that users have equivalent alternatives for images (#272). Cites WebAIM's finding that nearly a third of images on popular home pages have missing, questionable or repetitive alternative text, and argues there is no agreement on what an \"equivalent\" even is — ask ten experts and get ten answers. Wants a more scalable, consistent approach that works without technology changes and adapts as technology shifts, and points to slides 11-17 of an earlier working-group presentation on inter-rater reliability."
+      },
+      {
+        "label": "Author obligation vs. user-agent and AT responsibility",
+        "who": "GreggVan, sidnc86, scottaohara",
+        "detail": "In a November 2026 exchange across #494 and #605, GreggVan questioned how an author can satisfy the provision when recognition is performed by user agents or assistive technologies, arguing objectivity would require an exhaustive list of detectable image mechanisms across web and non-web ICT. sidnc86 initially proposed merging the provision into Image alternatives available, then argued keeping detectability gives screen readers a fallback path (such as OCR) when authors omit alternatives, before concluding that this need sits primarily with user agents and AT rather than content authors. scottaohara countered that an intermediate requirement alongside hidden decorative images and equivalent alternatives risks abuse, while noting he had originally read it as requiring authors to expose non-text graphics such as ASCII art or icon fonts as images."
       }
     ],
     "agreed": [
@@ -602,12 +607,12 @@
       "The detectable/decorative collision in #357 was resolved by the drafting changes in PR 414 and the issue is closed."
     ],
     "open": [
-      "Whether the requirement is defined or deleted — WilcoFiers wants it dropped, JasonAment wants a normative definition, and no one has replied to either.",
+      "Whether the requirement is defined, narrowed to exposing non-standard graphics (such as ASCII art or font icons), moved to UA/AT guidance, or deleted — WilcoFiers wants it dropped, JasonAment wants a normative definition, and the November 2026 exchange among GreggVan, sidnc86 and scottaohara left its author-side scope unresolved.",
       "Whether \"non-decorative images\" should be restated as \"images that convey meaning\", as MakotoUeki proposes in #467.",
       "Whether the test is split into code-inspection and non-code-inspection branches, and whether an accessibility API check sits between code and screen reader as mraccess77 suggests (#606).",
       "mbgower's request in #272 for the group to revisit his alternative proposal drew no response in the thread."
     ],
-    "note": "Six threads but only six comments across all of them: most of these are single unanswered review filings rather than exchanges. #357 is the one thread that ran to a conclusion, and it closed as resolved by drafting rather than by argument."
+    "note": "Six threads; #357 closed in April 2026 as resolved by drafting, while #494 and #605 drew twelve new comments in mid-November 2026 sharpening the split between author-side markup obligations and user-agent/AT detection responsibilities."
   },
   "sign-language-available-prerecorded": {
     "headline": "Not a debate so much as one proposal being sharpened: whether prepared sign language translation for prerecorded media should be a named requirement rather than an aspiration, and how far beyond video it should reach.",
@@ -637,7 +642,7 @@
       "Whether the scope extends from multimedia to website text at all, as md84419 proposes. InfoGapBuster's revised framework after md84419's intervention (sign language alternatives for text not required at Bronze, recommended at Silver, and provided for key information such as policy documents, educational materials and terms of service at Gold) drew no response.",
       "Where this belongs in the document — md84419 notes in November 2025 that the issue is filed under Image and Media Alternatives but is really about text alternatives, and probably needs a new section under Text and Wording."
     ],
-    "note": "A single thread (#325) with six comments, and effectively a conversation between two people who agree, with one procedural caution from GreggVan. There is no opposing camp on record here — the proposal has not been rejected, it has not been taken up either."
+    "note": "A single thread (#325) that ran mainly between InfoGapBuster and md84419 with a procedural caution from GreggVan. On 2026-10-12 iadawn closed #325, explaining that the conformance model has changed since it was filed, noting that the three sign-language provisions in the working draft are supplemental requirements or assertions (not required for conformance), and listing active follow-up work including PR #858 and PR #859."
   },
   "sign-language-policy-live": {
     "headline": "Whether live sign language interpretation belongs in WCAG 3 as an organisational assertion at all, or should be a supplemental requirement — asked once, answered by nobody, and closed.",
@@ -673,7 +678,7 @@
       "Whether live sign language interpretation becomes a required criterion rather than a policy statement, which is InfoGapBuster's underlying ask in #325.",
       "md84419's observation that #325 is filed under Image and Media Alternatives but is really about text alternatives, and probably needs a new section under Text and Wording."
     ],
-    "note": "#471 was closed in June 2026 with zero comments, so no reasoning for the assertion-versus-supplemental question that is most specific to this provision appears on the record. Everything else here comes from #325, a multi-provision proposal in which live interpretation is only one part."
+    "note": "#471 was closed in June 2026 with zero comments, so no reasoning for the assertion-versus-supplemental question appears on the record. On 2026-10-12 iadawn also closed #325, noting that the conformance model has changed, that the three draft sign-language provisions are supplemental requirements or assertions not required for conformance, and pointing to follow-up PRs (#858, #859)."
   },
   "text-detectable": {
     "headline": "Three loosely connected threads, none of them a live argument: a long-dormant 2019-2020 debate about whether SVG text counts as an image of text, plus two unanswered proposals about where detectable text belongs and how far it goes.",
@@ -702,6 +707,11 @@
         "label": "Programmatic determinability is not enough",
         "who": "sydneycolemanfromgoogle",
         "detail": "In #537, calls the provision a step in the right direction that stops short: text that is programmatically determinable but cannot be selected breaks select-to-speak. Also flags possible redundancy with the copying-supported part of \"Avoid exclusionary cognitive tasks\" and suggests the two may be better combined or regrouped. Unanswered."
+      },
+      {
+        "label": "Does defining text via human language exclude code?",
+        "who": "adampage",
+        "detail": "Issue #744 (Update the definition of text), cross-labelled onto this provision in October 2026, raises whether tying the definition of text to human language could inadvertently exclude code snippets or non-natural-language strings presented to users."
       }
     ],
     "agreed": [
@@ -712,9 +722,10 @@
       "Whether SVG text passes on a strict normative reading or fails on intent. goodwitch asked AGWG for a ruling in 2020 and none is recorded in the thread.",
       "Whether High Contrast Mode counts as a form of setting colour and background — JAWS-test raised it and expected most of the group to say no.",
       "shawnthompson's proposal in #202 to relocate Detectable text under Text-to-speech, and the naming question behind it.",
-      "sydneycolemanfromgoogle's point in #537 that selectability, not just programmatic determinability, is what select-to-speak needs."
+      "sydneycolemanfromgoogle's point in #537 that selectability, not just programmatic determinability, is what select-to-speak needs.",
+      "Whether the revised definition of text in #744 excludes code snippets or technical strings from text-detectability and contrast requirements."
     ],
-    "note": "Issue #190 is a WCAG 2.x-era discussion from 2019-2020 that has drawn no comment since, now carried forward under this provision's label. The two WCAG 3-era issues, #202 and #537, are both single unanswered comments."
+    "note": "Issue #190 is a WCAG 2.x-era discussion from 2019–2020 carried forward under this label. The WCAG 3-era issues (#202 and #537) remain single unanswered comments, and #744 (definition of text) was cross-labelled here in October 2026."
   },
   "disabled-controls-explained": {
     "headline": "Light discussion across two issues: a 2019-2020 exchange over whether disabled controls need a mandated icon or just adequate contrast, and a separate COGA request that explanations be persistent rather than transient.",
@@ -726,8 +737,8 @@
       },
       {
         "label": "Contrast yes, mandated icons no",
-        "who": "patrickhlauke",
-        "detail": "Would rather see some minimum contrast applied to solve readability than have WCAG start demanding icons everywhere, which impinges on visual design decisions. Suggests a more general intent of \"indicating that something is disabled\" as the flexible form. Also notes a likely crossover with how user agents themselves indicate disabled state."
+        "who": "patrickhlauke, GreggVan",
+        "detail": "Would rather see some minimum contrast applied to solve readability than have WCAG start demanding icons everywhere, which impinges on visual design decisions. Suggests a more general intent of \"indicating that something is disabled\" as the flexible form. Also notes a likely crossover with how user agents themselves indicate disabled state. GreggVan echoed that view on 2026-10-26, calling a disabled icon a great idea that should be added as a good practice rather than a requirement."
       },
       {
         "label": "The definitions do not cover disabled elements",
@@ -749,10 +760,10 @@
       "Whether the definitions of interactive and non-interactive element should be revised to account for disabled and read-only states, raised by adampage.",
       "julierawe's persistence and co-location requirement, filed in August 2026 with no replies."
     ],
-    "note": "#197 predates WCAG 3 and sat untouched from 2020 until adampage revived it in May 2026. #783 has drawn no response at all."
+    "note": "#197 predates WCAG 3 and sat untouched from 2020 until adampage revived it in May 2026 and GreggVan commented in October 2026 favouring a good-practice recommendation over a mandatory icon. #783 has drawn no response at all."
   },
   "interactive-elements-distinguishable": {
-    "headline": "No discussion of this provision on its own terms — the single labelled thread is a 2019 issue about disabled controls, which reaches this provision only through adampage's closing comment that the definition of interactive element excludes disabled elements.",
+    "headline": "Sparse discussion across two threads: a 2019 disabled-controls issue questioning whether the definition of interactive element excludes disabled controls, and an October 2026 COGA Task Force endorsement urging the exploratory provision forward.",
     "positions": [
       {
         "label": "The definition of interactive element leaves disabled controls out",
@@ -761,8 +772,13 @@
       },
       {
         "label": "Underlying ask in #197: mark disabled controls perceivably",
-        "who": "DavidMacDonald, bkimmel, patrickhlauke",
-        "detail": "DavidMacDonald opened #197 in 2019 proposing that disabled UI elements meet 3:1 contrast or carry a disabled icon, since WCAG 2 exempts them from 1.4.3 and that hurts low-vision users. bkimmel seconded the problem — disabled states used to advertise future interaction create a large safe harbour — while doubting an icon is the answer. patrickhlauke preferred a minimum contrast plus a general intent of indicating disabled state, arguing WCAG cannot start demanding icons everywhere, and noted a possible crossover with user agents' own disabled styling."
+        "who": "DavidMacDonald, bkimmel, patrickhlauke, GreggVan",
+        "detail": "DavidMacDonald opened #197 in 2019 proposing that disabled UI elements meet 3:1 contrast or carry a disabled icon, since WCAG 2 exempts them from 1.4.3 and that hurts low-vision users. bkimmel seconded the problem — disabled states used to advertise future interaction create a large safe harbour — while doubting an icon is the answer. patrickhlauke preferred a minimum contrast plus a general intent of indicating disabled state, arguing WCAG cannot start demanding icons everywhere, and noted a possible crossover with user agents' own disabled styling. On 2026-10-26 GreggVan agreed a disabled icon is a great idea, but recommended adding it as a good practice rather than a requirement."
+      },
+      {
+        "label": "COGA Task Force backs advancing this exploratory provision",
+        "who": "lseeman (COGA Task Force)",
+        "detail": "In #933 (2026-10-22), the COGA Task Force explicitly endorsed moving this exploratory provision forward as important for cognitive accessibility, offering member lived-experience input, subject-matter expertise, or a literature review for any open research questions."
       }
     ],
     "agreed": [
@@ -772,7 +788,7 @@
       "Whether the definition of interactive element should be broadened, or a new term introduced, to cover conditionally disabled and read-only controls — adampage's question, unanswered since May 2026.",
       "alastc took #197 off the WCAG 2.2 slate in 2020 as needing more research, and it has not been picked back up in substance."
     ],
-    "note": "This provision is exploratory and shares its only thread with \"Disabled controls explained\" and \"Interactive element contrast sufficient\"; it has attracted no issue of its own."
+    "note": "This provision is exploratory. For months it shared only #197 with Disabled controls explained and Interactive element contrast sufficient; in October 2026 the COGA Task Force opened #933 specifically to back advancing it and offer research support."
   },
   "page-view-audio-adjustable": {
     "headline": "A short 2020 exchange about why WCAG 2 allows autoplaying audio 3 seconds but auto-updating content 5, ending with bruce-usab preferring not to touch it in the 2.x series and an unpursued suggestion that WCAG 3 regroup audio with motion.",

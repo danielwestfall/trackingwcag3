@@ -285,6 +285,80 @@ async function fetchComments(issue) {
   return out;
 }
 
+/**
+ * Fetches the most recently active threads from the w3c/wcag3 GitHub Discussions
+ * forum via GraphQL. Requires a GitHub token; returns null when unauthenticated
+ * or if GraphQL is unavailable so callers can preserve any cached copy.
+ */
+async function fetchForumDiscussions(limit = 25) {
+  if (!TOKEN) return null;
+  const [owner, name] = REPO.split('/');
+  const query = `
+    query($owner: String!, $name: String!, $limit: Int!) {
+      repository(owner: $owner, name: $name) {
+        discussions(first: $limit, orderBy: { field: UPDATED_AT, direction: DESC }) {
+          totalCount
+          nodes {
+            number
+            title
+            url
+            createdAt
+            updatedAt
+            upvoteCount
+            isAnswered
+            author { login }
+            category { name }
+            comments(last: 1) {
+              totalCount
+              nodes {
+                author { login }
+                createdAt
+              }
+            }
+          }
+        }
+      }
+    }
+  `;
+  try {
+    const r = await fetch('https://api.github.com/graphql', {
+      method: 'POST',
+      headers: {
+        Authorization: `Bearer ${TOKEN}`,
+        'Content-Type': 'application/json',
+        'User-Agent': 'wcag3-tracker',
+      },
+      body: JSON.stringify({ query, variables: { owner, name, limit } }),
+    });
+    if (!r.ok) return null;
+    const j = await r.json();
+    const d = j.data?.repository?.discussions;
+    if (!d) return null;
+    return {
+      totalCount: d.totalCount,
+      threads: d.nodes.map((n) => {
+        const last = n.comments?.nodes?.[0] || null;
+        return {
+          number: n.number,
+          title: n.title,
+          url: n.url,
+          category: n.category?.name || 'General',
+          author: n.author?.login || 'ghost',
+          created: n.createdAt.slice(0, 10),
+          updated: n.updatedAt.slice(0, 10),
+          comments: n.comments?.totalCount ?? 0,
+          upvotes: n.upvoteCount ?? 0,
+          answered: !!n.isAnswered,
+          latestResponder: last?.author?.login || null,
+          latestCommentDate: last?.createdAt ? last.createdAt.slice(0, 10) : null,
+        };
+      }),
+    };
+  } catch {
+    return null;
+  }
+}
+
 // ------------------------------------------------------- weekly activity
 const isSpam = (i) => /^\s*\[spam\]/i.test(i.title) || i.labels.some((l) => /spam|invalid/i.test(l));
 
@@ -514,14 +588,24 @@ async function main() {
     if (!placed) general.push(issue);
   }
 
-  // ---- preserve any summaries already written into the public file
+  // ---- preserve any summaries (and cached forum discussions) already in the public file
   let existingSummaries = {};
+  let existingForum = { totalCount: 0, threads: [] };
   if (fs.existsSync(PUBLIC_FILE)) {
     const prev = JSON.parse(fs.readFileSync(PUBLIC_FILE, 'utf8'));
     for (const [slug, entry] of Object.entries(prev.provisions || {})) {
       if (entry.summary) existingSummaries[slug] = { summary: entry.summary, summaryOf: entry.summaryOf };
     }
+    if (Array.isArray(prev.forumDiscussions)) {
+      existingForum = {
+        totalCount: prev.totals?.forumDiscussionsTotal ?? prev.forumDiscussions.length,
+        threads: prev.forumDiscussions,
+      };
+    }
   }
+
+  const freshForum = await fetchForumDiscussions(25);
+  const forum = freshForum || existingForum;
 
   const out = {
     generatedAt: cache.fetchedAt,
@@ -534,7 +618,9 @@ async function main() {
       ).length,
       provisionsWithDiscussion: [...byProvision.values()].filter((v) => v.length).length,
       generalIssues: general.length,
+      forumDiscussionsTotal: forum.totalCount,
     },
+    forumDiscussions: forum.threads,
     provisions: {},
     unmatchedLabels: Object.fromEntries(unmatchedLabels),
   };

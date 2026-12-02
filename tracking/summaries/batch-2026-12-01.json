@@ -1,0 +1,166 @@
+{
+  "all-steps-listed": {
+    "headline": "Multi-step process requirements are being refactored in PR #701 from one core provision into narrower step-identification requirements plus an assertion for complete step lists.",
+    "positions": [
+      {
+        "label": "Split multi-step orientation into focused provisions and clarify scope",
+        "who": "giacomo-petri, mraccess77",
+        "detail": "Following the October 2026 subgroup survey, giacomo-petri opened five follow-up issues (#957, #959, #961, #962, #963) tracking revisions in PR #701. The subgroup moved complete step lists into an assertion rather than a single core requirement, removed the unknown-step-count exception after mraccess77 noted the revised wording focuses on letting users know they are in a process, and updated PR #701 to give authors flexibility over whether completion pages count as steps (addressing murata2makoto's feedback on Japanese multi-step forms)."
+      },
+      {
+        "label": "Tighten wording and remove redundant programmatic clauses",
+        "who": "GreggVan, mcking65",
+        "detail": "In #892, mcking65 argued this provision should not duplicate programmatic availability already covered by structure provisions; GreggVan agreed. In survey feedback tracked under #957, #959 and #961, GreggVan also flagged that pages or content (rather than steps themselves) convey structure, and asked for objective definitions of structure, position and complete."
+      },
+      {
+        "label": "Consider merging Current step indicated and Current step position indicated",
+        "who": "Finnberrys, andrewhick",
+        "detail": "In #962, both reviewers supported multi-step orientation provisions but suggested combining Current step indicated and Current step position indicated because they are commonly implemented by the same component. giacomo-petri responded that naming the current step and conveying its position serve distinct user needs; andrewhick accepted leaving them separate to see how they work alongside informative material."
+      }
+    ],
+    "agreed": [
+      "The unknown-step-count exception is no longer needed once step identification focuses on orienting users within a process (#957).",
+      "Completion pages presented as a distinct stage (common in Japanese forms) should not conflict with the definition of step (#963, addressed in PR #701)."
+    ],
+    "open": [
+      "Whether authors are expected to list sub-steps as well as top-level steps (#446).",
+      "Whether programmatic availability wording should be removed as redundant with structure provisions (#892).",
+      "Final working-group review and merge of PR #701, which implements the November 2026 revisions."
+    ],
+    "note": "Five survey issues (#957, #959, #961, #962, #963) were opened and closed in November 2026 as PR #701 was updated; #446 and #892 remain open."
+  },
+  "focus-order-meaningful": {
+    "headline": "A 2021 WCAG 2.x thread carried into WCAG 3: whether unexpected context changes triggered on blur belong under Focus Order, On Focus, or a separate rule.",
+    "positions": [
+      {
+        "label": "Context changes on blur are an uncovered gap, or overlap Focus Order",
+        "who": "erikkroes, patrickhlauke",
+        "detail": "erikkroes opened #172 pointing out that opening a window when a control receives focus fails WCAG 2.1 SC 3.2.1 at Level A, whereas triggering the same change when focus leaves (on blur) does not explicitly trigger 3.2.1. patrickhlauke suggested many focus-stealing cases already fail 2.4.3 Focus Order and floated deprecating 3.2.1 post-2.2 by expanding Focus Order, while offering a negative on-blur example where invalid fields forcibly pull focus back and create a temporary focus trap."
+      },
+      {
+        "label": "Keep context changes distinct from focus order",
+        "who": "JAWS-test",
+        "detail": "Argued 3.2.1 should not be folded into 2.4.3 because context changes (such as viewport changes) do not always involve moving focus, and contended that onBlur is already covered under a technology-neutral reading of 3.2.1 because one element loses focus as another receives it."
+      },
+      {
+        "label": "Evaluate positive and negative on-blur patterns before banning them",
+        "who": "mraccess77, alastc",
+        "detail": "mraccess77 noted that updating page content on blur after selecting a radio option has historically been treated as acceptable and is less disruptive than on-focus changes. alastc said progressing the issue requires gathering concrete examples of both harmful and benign on-blur patterns."
+      }
+    ],
+    "agreed": [
+      "Forcibly pulling focus back to an invalid field on blur is harmful and acts like a temporary focus trap."
+    ],
+    "open": [
+      "Whether WCAG 3 should explicitly restrict unexpected context changes triggered on blur, and what evidence separates harmful from acceptable on-blur updates (#172)."
+    ],
+    "note": "All 15 comments in #172 date from May 2021 (transferred from WCAG 2.x) with no newer replies since the thread was relabelled onto WCAG 3 in October 2026."
+  },
+  "bidirectional-navigation": {
+    "headline": "Whether bidirectional keyboard navigation should require strict symmetry when reversing direction, or simply allow users to move backward reliably.",
+    "positions": [
+      {
+        "label": "Do not mandate strict symmetry; menus and collapsibles break it",
+        "who": "patrickhlauke, detlevhfischer, sydneycolemanfromgoogle",
+        "detail": "In #505 and #539, reviewers warned that requiring exact forward-and-backward symmetry creates hard-to-implement edge cases for auto-opening dropdown panels and collapsible sections, where reverse-tabbing back through every submenu item would be awkward and would force long exception lists."
+      },
+      {
+        "label": "Clarify that reversible navigation does not require identical reverse paths",
+        "who": "GreggVan, fstrr",
+        "detail": "GreggVan clarified the intent is simply that users who navigate forward without activating anything can navigate backward to return where they were, not that collapsed menus must reopen in reverse. After patrickhlauke noted that the word symmetrical implies exact reversal, the Inputs subgroup (fstrr) added a clarifying note and example stating bidirectional navigation does not have to be strictly symmetrical."
+      },
+      {
+        "label": "Check wording for two-dimensional grids",
+        "who": "JAWS-test, GreggVan",
+        "detail": "JAWS-test asked in May 2026 whether forward-and-back wording fits two-dimensional widgets like grids navigated with all four arrow keys; GreggVan replied that moving forward down or across a grid should be reversible in both directions."
+      }
+    ],
+    "agreed": [
+      "Strict path symmetry should not be mandated, because dropdowns and collapsibles legitimately differ when navigated in reverse — reflected in the Inputs subgroup's January 2026 note."
+    ],
+    "open": [
+      "Whether the updated wording and note adequately cover two-dimensional arrow-key navigation in grids (#505, #539)."
+    ],
+    "note": "#267 was a requirements tracking stub closed in July 2026; #505 and #539 remain open after the Inputs subgroup added the non-symmetry note."
+  },
+  "keyboard-operable": {
+    "headline": "An inherited WCAG 2.x ambiguity revisited for WCAG 3: when a control works with a plain keyboard but breaks once a screen reader is running.",
+    "positions": [
+      {
+        "label": "Screen-reader event interception creates real failures between 2.1.1 and 4.1.2",
+        "who": "JAWS-test, detlevhfischer, mraccess77, patrickhlauke",
+        "detail": "In #186, JAWS-test documented a frequent audit failure where custom controls bind only key handlers (or place click handlers on a different element), working with a bare keyboard but failing when a screen reader converts Enter/Space into synthetic click events. mraccess77 failed such controls under 4.1.2, detlevhfischer leaned toward 2.1.1 while noting robustness overlap, and patrickhlauke observed that neither 2.1.1 nor 4.1.2 stated activation clearly enough to close the loophole cleanly."
+      },
+      {
+        "label": "Address AT compatibility via accessibility supported and screen-reader guidance",
+        "who": "adampage, patrickhlauke",
+        "detail": "Reviving #186 in September 2026, adampage pointed to WCAG 3's working definition of accessibility supported (working in the user agents and assistive technologies in the accessibility support set). patrickhlauke cross-referenced recent WCAG 2.1.4 Understanding work documenting how screen readers intercept and remap keyboard events differently across platforms."
+      }
+    ],
+    "agreed": [
+      "Controls that work with a raw keyboard but fail under a screen reader's virtual cursor or browse mode are a common real-world failure, not a theoretical edge case (JAWS-test supplied a live CodePen reproduction)."
+    ],
+    "open": [
+      "Whether WCAG 3 closes this gap through Keyboard operable itself or relies on the conformance-level accessibility supported requirement (#186)."
+    ],
+    "note": "#186 started in September 2019 and was revived in September 2026 to test how WCAG 3's accessibility-supported model handles keyboard-plus-AT failures; #267 was a tracking stub closed in July 2026."
+  },
+  "diacritics-available": {
+    "headline": "Broadening the requirement from Hebrew and Arabic diacritics to phonetic annotations across more scripts, alongside a wider debate on human language versus script terminology.",
+    "positions": [
+      {
+        "label": "Rewrite diacritic scope for real-world usage and reader preferences",
+        "who": "lseeman, julierawe",
+        "detail": "In #151, lseeman noted authors often omit non-disambiguating diacritics or substitute letters, while some sight readers prefer text without marks, so the requirement needs careful scoping. In #490, julierawe asked whether the provision applies only to Hebrew and Arabic, how testers identify which diacritics are required for pronunciation, and requested a formal definition."
+      },
+      {
+        "label": "Expand to phonetic annotations for broader international coverage",
+        "who": "lbeaze",
+        "detail": "Closing #490 on 2026-10-16, lbeaze reported that the group expanded the provision toward phonetic annotations to better support Japanese and Devanagari alongside Hebrew and Arabic, with a formal definition in progress for Q4 2026 review."
+      },
+      {
+        "label": "Keep human language to separate natural languages from code, and clarify scripts",
+        "who": "sydneycolemanfromgoogle, patrickhlauke, mraccess77, LJWatson, hidde, murata2makoto",
+        "detail": "In #533, sydneycolemanfromgoogle questioned saying human languages throughout WCAG; patrickhlauke, mraccess77, LJWatson and hidde converged on keeping human language to disambiguate from programming languages and align with W3C i18n discussions. In October 2026, murata2makoto added that WCAG 3 also needs to distinguish languages from scripts (for example, Devanagari versus Hindi)."
+      }
+    ],
+    "agreed": [
+      "The provision needs broader internationalization than Hebrew and Arabic alone, reflected in the move toward phonetic annotations (#490).",
+      "Participants in #533 converged on keeping human language rather than plain language to exclude programming languages."
+    ],
+    "open": [
+      "Final normative wording and definition for phonetic annotations, and how optional reader preferences are handled (#151).",
+      "Clarifying the relationship between languages and writing scripts in WCAG 3 terminology (#533)."
+    ],
+    "note": "#490 closed in October 2026 with the shift to phonetic annotations; #151 and #533 remain open."
+  },
+  "change-of-content-notified": {
+    "headline": "How WCAG 3 should handle transient toast notifications and status messages that dismiss on scroll, focus change, or short timers without breaking low-vision layouts.",
+    "positions": [
+      {
+        "label": "Address toasts and tooltips that dismiss on scroll or focus change",
+        "who": "goodwitch, detlevhfischer, scurker, jducrot",
+        "detail": "In #430, goodwitch flagged that WCAG 2.x leaves a gap for toast notifications that vanish when users scroll or move focus, blocking low-vision, keyboard and screen-reader users. detlevhfischer noted focus-triggered dismissal might fit 3.2.1 but scroll-triggered dismissal falls outside WCAG 2.x; scurker added that tooltips dismissing on scroll create the same barrier."
+      },
+      {
+        "label": "Balance persistence against screen real estate for low-vision users",
+        "who": "md84419, DaleenRabe, mraccess77",
+        "detail": "In #421, md84419 proposed strengthening status-message coverage beyond WCAG 2.2 SC 4.1.3 for transient UI. DaleenRabe welcomed moving away from disappearing notifications while urging flexible design constraints, and mraccess77 cautioned that messages locked open can obstruct limited screen real estate for low-vision users, favouring visible in-field change cues over overly prescriptive persistence rules."
+      },
+      {
+        "label": "Route transient-notification timing to Adequate Time / Errors & Help",
+        "who": "adampage, alastc, hidde",
+        "detail": "adampage initially linked #430 to Content changes; on 2026-11-30 alastc reported that the User Control subgroup reviewed Change of content notified issues and proposed handling scroll/focus-dismissed toasts under the Adequate time guideline instead. On 2026-12-01 hidde replied that the Errors, Task Completion & Help subgroup is already generalizing status notifications and may fold this in."
+      }
+    ],
+    "agreed": [
+      "Toast notifications and tooltips that disappear on scroll or focus movement represent a real accessibility gap not cleanly covered by WCAG 2.x (#430).",
+      "#421 (broader status messages) and #430 (scroll/focus-dismissed toasts) are related but not duplicates (adampage removed the duplicate tag in April 2026)."
+    ],
+    "open": [
+      "Which subgroup and guideline owns transient toast/status persistence — User Control (Content changes), Adequate time, or Errors, Task Completion & Help (#430, #421).",
+      "How to require dismissible/readable status notifications without obstructing small or magnified viewports (#421)."
+    ],
+    "note": "Active right now: alastc (2026-11-30) and hidde (2026-12-01) coordinated subgroup handoff on #430 to integrate transient toast behaviour with broader status-notification work."
+  }
+}
