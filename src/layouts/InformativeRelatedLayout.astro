@@ -28,7 +28,7 @@ const singularTitle = pluralize.singular(informativeRelatedType.title);
 <InformativeLayout
   breadcrumbSegments={[
     informativeRelatedType,
-    { slug: entry.id.slice(entry.id.lastIndexOf("/")), title: entry.data.title },
+    { slug: entry.id, title: entry.data.title },
   ]}
   entry={entry}
   title={entry.data.title}

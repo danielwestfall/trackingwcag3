@@ -214,7 +214,7 @@ export const informativeRelatedTypes = {
     title: "ACT Rules",
   },
   recommendedPractices: {
-    slug: "recommended-practices",
+    slug: "best-practices",
     title: "Recommended Practices",
   },
   methods: {

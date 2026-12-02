@@ -82,9 +82,11 @@ function found(quote, haystack) {
 }
 
 // Quoted spans inside a string: "..." or “...”, 4+ words.
+// Match all pairs (including short values like tabindex="0" or tabindex="-1")
+// so short HTML attribute values don't leave stray quotes that mis-pair across prose.
 function quotesIn(text) {
   const out = [];
-  for (const re of [/"([^"]{3,}?)"/g, /“([^”]{3,}?)”/g]) {
+  for (const re of [/"([^"]*)"/g, /“([^”]*)”/g]) {
     for (const m of text.matchAll(re)) if (m[1].trim().split(/\s+/).length >= 4) out.push(m[1].trim());
   }
   return out;
@@ -130,7 +132,7 @@ if (BUILT) {
     // stray quotation mark can't pair across paragraphs. <pre> is skipped: the
     // provision pages use it to show W3C's raw source on purpose.
     const $ = cheerio.load(fs.readFileSync(f, 'utf8'));
-    $('script, style, template, noscript, pre, code').remove();
+    $('script, style, template, noscript, pre, code, samp').remove();
     const BLOCK = /^(p|li|dd|dt|h[1-6]|td|th|div|section|article|blockquote|summary|details|ul|ol|dl|table|tr|br|header|footer|nav|main|aside|label|button|figcaption|option)$/i;
     const chunks = [];
     let cur = '';

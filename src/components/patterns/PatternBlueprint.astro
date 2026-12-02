@@ -44,7 +44,7 @@ const { pattern } = Astro.props;
         <h4>Screen Reader (AT) Announcement:</h4>
         <div class="at-speech-bubble">
           <span class="bubble-speaker">🗣️ Screen Reader:</span>
-          <p>{pattern.ariaKeyboardAndAt.screenReader}</p>
+          <p><samp>{pattern.ariaKeyboardAndAt.screenReader}</samp></p>
         </div>
       </div>
     </div>
@@ -81,7 +81,7 @@ const { pattern } = Astro.props;
         <h4>Screen Reader (AT) Announcement:</h4>
         <div class="at-speech-bubble bubble-semantic">
           <span class="bubble-speaker">🗣️ Screen Reader:</span>
-          <p>{pattern.semanticKeyboardAndAt.screenReader}</p>
+          <p><samp>{pattern.semanticKeyboardAndAt.screenReader}</samp></p>
         </div>
       </div>
     </div>
@@ -229,6 +229,9 @@ const { pattern } = Astro.props;
     padding: 10px 14px;
     font-size: 0.82rem;
     color: var(--text-primary);
+  }
+  .at-speech-bubble samp {
+    font-family: inherit;
   }
   .bubble-semantic {
     border-left-color: var(--accent-emerald);

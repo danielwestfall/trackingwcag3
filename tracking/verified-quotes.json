@@ -120,6 +120,30 @@
       "kind": "example",
       "source": "WCAG 2.2 Reference index: example framing for Tier 3.",
       "checked": "2026-10-06"
+    },
+    {
+      "text": "If you can use a native HTML element or attribute with the semantics and behavior you require already built in, instead of re-purposing an element and adding an ARIA role, state or property to make it accessible, then do so.",
+      "kind": "external",
+      "source": "W3C Using ARIA §2.1 First Rule of ARIA Use, https://www.w3.org/TR/using-aria/#rule1 (omitting inline [HTML] citation bracket).",
+      "checked": "2026-12-01"
+    },
+    {
+      "text": "No ARIA is better than bad ARIA",
+      "kind": "external",
+      "source": "W3C ARIA Authoring Practices Guide (APG), Read Me First, https://www.w3.org/WAI/ARIA/apg/practices/read-me-first/#noariaisbetterthanbadaria",
+      "checked": "2026-12-01"
+    },
+    {
+      "text": "Open in new tab",
+      "kind": "example",
+      "source": "Illustrative browser context menu label (Patterns Explorer: Link pattern); not a quotation.",
+      "checked": "2026-12-01"
+    },
+    {
+      "text": "Open link in new tab",
+      "kind": "example",
+      "source": "Illustrative browser context menu label (Patterns Explorer: Link pattern); not a quotation.",
+      "checked": "2026-12-01"
     }
   ]
 }

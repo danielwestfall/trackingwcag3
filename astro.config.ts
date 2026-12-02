@@ -50,7 +50,10 @@ export default defineConfig({
   },
   integrations: [
     sitemap({
-      filter: (page) => !page.includes("/dev/"),
+      filter: (page) =>
+        !page.includes("/dev/") &&
+        !page.includes("/informative/recommended-practices/") &&
+        !/\/informative\/(act-rules|best-practices|methods)\/(documents|mobile|web)\/$/.test(page),
     }),
     {
       /** Checks sync of children array vs. subdirectory contents and normative vs. informative */
