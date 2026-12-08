@@ -1,0 +1,567 @@
+{
+  "wcag22Impact": {
+    "brokenMappings": [],
+    "coarseMappings": [],
+    "newToUs": [
+      "current-step-position-indicated",
+      "multi-step-process-review",
+      "steps-indicated"
+    ],
+    "goneFromUpstream": [
+      "all-steps-listed",
+      "virtual-cursor-supported"
+    ],
+    "upstreamProvisionCount": 246
+  },
+  "draftShape": {
+    "taggedCount": 0,
+    "needsResearchCount": 13,
+    "statusTally": {
+      "developing": 217,
+      "exploratory": 29
+    },
+    "typeTally": {
+      "foundational": 114,
+      "supplemental": 86,
+      "assertion": 37,
+      "none": 8,
+      "recommended practice": 1
+    }
+  },
+  "generatedAt": "2026-12-08T02:45:18.279Z",
+  "range": {
+    "from": "2f611d4",
+    "fromDate": "2026-11-20",
+    "to": "0fa4031",
+    "toDate": "2026-12-07"
+  },
+  "upstream": "https://github.com/w3c/wcag3",
+  "commitCount": 2,
+  "commits": [
+    {
+      "hash": "7d06c8a",
+      "date": "2026-12-07",
+      "subject": "Removing provision - Virtual cursor supported (#969)"
+    },
+    {
+      "hash": "0fa4031",
+      "date": "2026-12-07",
+      "subject": "Multi-step process provisions (#701)"
+    }
+  ],
+  "summary": {
+    "guideline": {
+      "added": 0,
+      "removed": 0,
+      "renamed": 0,
+      "modified": 2
+    },
+    "provision": {
+      "added": 3,
+      "removed": 2,
+      "renamed": 0,
+      "modified": 1
+    },
+    "term": {
+      "added": 2,
+      "removed": 0,
+      "renamed": 0,
+      "modified": 0
+    },
+    "act-rule": {
+      "added": 6,
+      "removed": 0,
+      "renamed": 0,
+      "modified": 0
+    },
+    "informative-doc": {
+      "added": 2,
+      "removed": 1,
+      "renamed": 1,
+      "modified": 1
+    }
+  },
+  "changes": [
+    {
+      "op": "modified",
+      "kind": "guideline",
+      "oldPath": "guidelines/groups/layout/user-orientation.md",
+      "newPath": "guidelines/groups/layout/user-orientation.md",
+      "group": "layout",
+      "guideline": "user-orientation",
+      "commits": [
+        {
+          "hash": "0fa4031",
+          "date": "2026-12-07",
+          "subject": "Multi-step process provisions (#701)",
+          "pr": "[#701](https://github.com/w3c/wcag3/pull/701)"
+        }
+      ],
+      "beforeText": "Users can determine their location in :term[content] both visually and using assistive technologies.",
+      "afterText": "Users can determine their location in :term[content] both visually and using assistive technologies.",
+      "substantive": false
+    },
+    {
+      "op": "removed",
+      "kind": "provision",
+      "oldPath": "guidelines/groups/layout/user-orientation/all-steps-listed.md",
+      "newPath": null,
+      "group": "layout",
+      "guideline": "user-orientation",
+      "slug": "all-steps-listed",
+      "commits": [
+        {
+          "hash": "0fa4031",
+          "date": "2026-12-07",
+          "subject": "Multi-step process provisions (#701)",
+          "pr": "[#701](https://github.com/w3c/wcag3/pull/701)"
+        }
+      ],
+      "before": {
+        "status": "developing",
+        "type": "foundational",
+        "tags": null,
+        "needsAdditionalResearch": null,
+        "normative": "A list of all steps in a multi-step :term[process] is visually and :term[programmatically] available at each step.",
+        "blocks": {
+          "except-when": "- The total number of steps is unknown, or the sequence of steps depends on user actions."
+        }
+      },
+      "after": null,
+      "statusChanged": null,
+      "typeChanged": null,
+      "normativeChanged": null,
+      "meaningChanged": false,
+      "editorialOnly": false,
+      "blocksChanged": [
+        "except-when"
+      ],
+      "substantive": true,
+      "criteria": []
+    },
+    {
+      "op": "modified",
+      "kind": "provision",
+      "oldPath": "guidelines/groups/layout/user-orientation/current-step-indicated.md",
+      "newPath": "guidelines/groups/layout/user-orientation/current-step-indicated.md",
+      "group": "layout",
+      "guideline": "user-orientation",
+      "slug": "current-step-indicated",
+      "commits": [
+        {
+          "hash": "0fa4031",
+          "date": "2026-12-07",
+          "subject": "Multi-step process provisions (#701)",
+          "pr": "[#701](https://github.com/w3c/wcag3/pull/701)"
+        }
+      ],
+      "before": {
+        "status": "developing",
+        "type": "foundational",
+        "tags": null,
+        "needsAdditionalResearch": null,
+        "normative": "The current step within a multi-step :term[process] is visually and :term[programmatically] indicated.",
+        "blocks": {}
+      },
+      "after": {
+        "status": "developing",
+        "type": "foundational",
+        "tags": null,
+        "needsAdditionalResearch": null,
+        "normative": "Within a :term[multi-step process], there is a visual and :term[programmatic] indication of which :term[step] is current.",
+        "blocks": {}
+      },
+      "statusChanged": false,
+      "typeChanged": false,
+      "normativeChanged": true,
+      "meaningChanged": true,
+      "editorialOnly": false,
+      "diff": {
+        "removed": [
+          "The current step within a multi-step :term[process] is visually and :term[programmatically] indicated."
+        ],
+        "added": [
+          "Within a :term[multi-step process], there is a visual and :term[programmatic] indication of which :term[step] is current."
+        ]
+      },
+      "blocksChanged": [],
+      "substantive": true,
+      "criteria": []
+    },
+    {
+      "op": "added",
+      "kind": "provision",
+      "oldPath": null,
+      "newPath": "guidelines/groups/layout/user-orientation/current-step-position-indicated.md",
+      "group": "layout",
+      "guideline": "user-orientation",
+      "slug": "current-step-position-indicated",
+      "commits": [
+        {
+          "hash": "0fa4031",
+          "date": "2026-12-07",
+          "subject": "Multi-step process provisions (#701)",
+          "pr": "[#701](https://github.com/w3c/wcag3/pull/701)"
+        }
+      ],
+      "before": null,
+      "after": {
+        "status": "developing",
+        "type": "foundational",
+        "tags": null,
+        "needsAdditionalResearch": null,
+        "normative": "The position of the current :term[step] within the :term[multi-step process] is visually and :term[programmatically] available.",
+        "blocks": {
+          "except-when": "- The total number of steps is unknown or the sequence of steps depends on user input."
+        }
+      },
+      "statusChanged": null,
+      "typeChanged": null,
+      "normativeChanged": null,
+      "meaningChanged": false,
+      "editorialOnly": false,
+      "blocksChanged": [
+        "except-when"
+      ],
+      "substantive": true,
+      "criteria": []
+    },
+    {
+      "op": "added",
+      "kind": "provision",
+      "oldPath": null,
+      "newPath": "guidelines/groups/layout/user-orientation/multi-step-process-review.md",
+      "group": "layout",
+      "guideline": "user-orientation",
+      "slug": "multi-step-process-review",
+      "commits": [
+        {
+          "hash": "0fa4031",
+          "date": "2026-12-07",
+          "subject": "Multi-step process provisions (#701)",
+          "pr": "[#701](https://github.com/w3c/wcag3/pull/701)"
+        }
+      ],
+      "before": null,
+      "after": {
+        "status": "developing",
+        "type": "assertion",
+        "tags": null,
+        "needsAdditionalResearch": null,
+        "normative": "[Title, role, or organization] asserts that:\n* A complete list of :term[steps] in a :term[multi-step process], or another representation that provides equivalent understanding of the process structure, is provided when appropriate to support user understanding and orientation within the process.\n\n::assertion-required\n* Title, role, or organization making the assertion\n* Date of assertion\n* Date(s) of evaluation of the multi-step process representation\n\n::assertion-recommended\n* Criteria used to determine when a full step list is appropriate or not\n* Description of how the full set of steps is represented (e.g., list, progress bar)\n* Mapping of UI representation to actual process steps\n* Rationale for cases where a full list is not provided\n* Usability considerations related to cognitive load and process complexity\n* Evidence of alternative representations used when full listing is not applied",
+        "blocks": {}
+      },
+      "statusChanged": null,
+      "typeChanged": null,
+      "normativeChanged": null,
+      "meaningChanged": false,
+      "editorialOnly": false,
+      "blocksChanged": [],
+      "substantive": true,
+      "criteria": []
+    },
+    {
+      "op": "added",
+      "kind": "provision",
+      "oldPath": null,
+      "newPath": "guidelines/groups/layout/user-orientation/steps-indicated.md",
+      "group": "layout",
+      "guideline": "user-orientation",
+      "slug": "steps-indicated",
+      "commits": [
+        {
+          "hash": "0fa4031",
+          "date": "2026-12-07",
+          "subject": "Multi-step process provisions (#701)",
+          "pr": "[#701](https://github.com/w3c/wcag3/pull/701)"
+        }
+      ],
+      "before": null,
+      "after": {
+        "status": "developing",
+        "type": "foundational",
+        "tags": null,
+        "needsAdditionalResearch": null,
+        "normative": "Each :term[step] in a :term[multi-step process] is identified as part of that process.",
+        "blocks": {}
+      },
+      "statusChanged": null,
+      "typeChanged": null,
+      "normativeChanged": null,
+      "meaningChanged": false,
+      "editorialOnly": false,
+      "blocksChanged": [],
+      "substantive": true,
+      "criteria": []
+    },
+    {
+      "op": "modified",
+      "kind": "guideline",
+      "oldPath": "guidelines/groups/user-control/assistive-technology-control.md",
+      "newPath": "guidelines/groups/user-control/assistive-technology-control.md",
+      "group": "user-control",
+      "guideline": "assistive-technology-control",
+      "commits": [
+        {
+          "hash": "7d06c8a",
+          "date": "2026-12-07",
+          "subject": "Removing provision - Virtual cursor supported (#969)",
+          "pr": "[#969](https://github.com/w3c/wcag3/pull/969)"
+        }
+      ],
+      "beforeText": "Users can control :term[content] settings from their :term[user agents] including :term[assistive technology].",
+      "afterText": "Users can control :term[content] settings from their :term[user agents] including :term[assistive technology].",
+      "substantive": false
+    },
+    {
+      "op": "removed",
+      "kind": "provision",
+      "oldPath": "guidelines/groups/user-control/assistive-technology-control/virtual-cursor-supported.md",
+      "newPath": null,
+      "group": "user-control",
+      "guideline": "assistive-technology-control",
+      "slug": "virtual-cursor-supported",
+      "commits": [
+        {
+          "hash": "7d06c8a",
+          "date": "2026-12-07",
+          "subject": "Removing provision - Virtual cursor supported (#969)",
+          "pr": "[#969](https://github.com/w3c/wcag3/pull/969)"
+        }
+      ],
+      "before": {
+        "status": "developing",
+        "type": "foundational",
+        "tags": null,
+        "needsAdditionalResearch": null,
+        "normative": ":term[Assistive technologies] can access :term[content] and interactions when using :term[mechanisms] that convey alternative :term[points of regard] or focus.",
+        "blocks": {
+          "example": "A virtual cursor is an example of a mechanism that conveys alternative points or regard or focus."
+        }
+      },
+      "after": null,
+      "statusChanged": null,
+      "typeChanged": null,
+      "normativeChanged": null,
+      "meaningChanged": false,
+      "editorialOnly": false,
+      "blocksChanged": [
+        "example"
+      ],
+      "substantive": true,
+      "criteria": []
+    },
+    {
+      "op": "added",
+      "kind": "term",
+      "oldPath": null,
+      "newPath": "guidelines/terms/multi-step-process.md",
+      "slug": "multi-step-process",
+      "commits": [
+        {
+          "hash": "0fa4031",
+          "date": "2026-12-07",
+          "subject": "Multi-step process provisions (#701)",
+          "pr": "[#701](https://github.com/w3c/wcag3/pull/701)"
+        }
+      ],
+      "beforeText": null,
+      "afterText": "pre-defined set of two or more :term[steps] designed to achieve an outcome\n\n:::note\nThe process may be presented within a single page, across multiple pages, screens, views, dialogs, or any combination thereof.\n:::\n\n:::note\nThe process may contain optional, conditional, or dynamically generated steps which may or may not include branching logic.\n:::\n\n:::note\nBranching logic which results in a varying number of steps is considered a multi-step process.\n:::\n\n:::note\nExamples include checkout, registration, account creation, financial filing, application submission, and booking workflows.\n:::",
+      "substantive": true
+    },
+    {
+      "op": "added",
+      "kind": "term",
+      "oldPath": null,
+      "newPath": "guidelines/terms/step.md",
+      "slug": "step",
+      "commits": [
+        {
+          "hash": "0fa4031",
+          "date": "2026-12-07",
+          "subject": "Multi-step process provisions (#701)",
+          "pr": "[#701](https://github.com/w3c/wcag3/pull/701)"
+        }
+      ],
+      "beforeText": null,
+      "afterText": "distinct part of a :term[process] that the user interface presents as a distinct stage in the user’s progress toward completing the process, rather than as an individual interaction within a stage.\n\n:::note\nA review stage is a step when it requires reviewing information as part of the process before confirmation or progression (for example, reviewing order details before placing an order). Passive reading or viewing of information is not a review step.\n:::\n\n:::note\nThe following are generally not considered steps:\n* success pages or messages presented after completion;\n* confirmation receipts;\n* thank-you pages or messages;\n* completion summaries presented after submission;\n* opening a tooltip;\n* expanding an accordion when the expanded content does not require action to continue the process;\n* displaying contextual help.\n\nHowever, stages such as success pages, confirmation receipts, thank-you pages, and completion summaries may be considered steps when the author explicitly identifies them as part of the multi-step process (e.g., a thank-you page identified as \"Step 3 of 3\"). In such cases, they are considered part of the process and must be treated consistently across the process.\n\nOther interactions, such as opening a tooltip, expanding an accordion, or displaying contextual help, are not considered steps unless they require a meaningful action to achieve the intended outcome of the process.\n:::",
+      "substantive": true
+    },
+    {
+      "op": "added",
+      "kind": "act-rule",
+      "oldPath": null,
+      "newPath": "informative/act-rules/web/current-step-has-explicit-text-label.md",
+      "id": "web/current-step-has-explicit-text-label.md",
+      "commits": [
+        {
+          "hash": "0fa4031",
+          "date": "2026-12-07",
+          "subject": "Multi-step process provisions (#701)",
+          "pr": "[#701](https://github.com/w3c/wcag3/pull/701)"
+        }
+      ],
+      "substantive": true
+    },
+    {
+      "op": "added",
+      "kind": "act-rule",
+      "oldPath": null,
+      "newPath": "informative/act-rules/web/current-step-has-visual-and-programmatic-indication.md",
+      "id": "web/current-step-has-visual-and-programmatic-indication.md",
+      "commits": [
+        {
+          "hash": "0fa4031",
+          "date": "2026-12-07",
+          "subject": "Multi-step process provisions (#701)",
+          "pr": "[#701](https://github.com/w3c/wcag3/pull/701)"
+        }
+      ],
+      "substantive": true
+    },
+    {
+      "op": "added",
+      "kind": "act-rule",
+      "oldPath": null,
+      "newPath": "informative/act-rules/web/current-step-is-identified-by-page-heading.md",
+      "id": "web/current-step-is-identified-by-page-heading.md",
+      "commits": [
+        {
+          "hash": "0fa4031",
+          "date": "2026-12-07",
+          "subject": "Multi-step process provisions (#701)",
+          "pr": "[#701](https://github.com/w3c/wcag3/pull/701)"
+        }
+      ],
+      "substantive": true
+    },
+    {
+      "op": "added",
+      "kind": "act-rule",
+      "oldPath": null,
+      "newPath": "informative/act-rules/web/current-step-position-is-indicated.md",
+      "id": "web/current-step-position-is-indicated.md",
+      "commits": [
+        {
+          "hash": "0fa4031",
+          "date": "2026-12-07",
+          "subject": "Multi-step process provisions (#701)",
+          "pr": "[#701](https://github.com/w3c/wcag3/pull/701)"
+        }
+      ],
+      "substantive": true
+    },
+    {
+      "op": "added",
+      "kind": "act-rule",
+      "oldPath": null,
+      "newPath": "informative/act-rules/web/multi-step-process-identification-conveys-structure-or-count.md",
+      "id": "web/multi-step-process-identification-conveys-structure-or-count.md",
+      "commits": [
+        {
+          "hash": "0fa4031",
+          "date": "2026-12-07",
+          "subject": "Multi-step process provisions (#701)",
+          "pr": "[#701](https://github.com/w3c/wcag3/pull/701)"
+        }
+      ],
+      "substantive": true
+    },
+    {
+      "op": "added",
+      "kind": "act-rule",
+      "oldPath": null,
+      "newPath": "informative/act-rules/web/multi-step-process-is-indicated.md",
+      "id": "web/multi-step-process-is-indicated.md",
+      "commits": [
+        {
+          "hash": "0fa4031",
+          "date": "2026-12-07",
+          "subject": "Multi-step process provisions (#701)",
+          "pr": "[#701](https://github.com/w3c/wcag3/pull/701)"
+        }
+      ],
+      "substantive": true
+    },
+    {
+      "op": "modified",
+      "kind": "informative-doc",
+      "oldPath": "informative/guidelines/layout/user-orientation/current-step-indicated.md",
+      "newPath": "informative/guidelines/layout/user-orientation/current-step-indicated.md",
+      "id": "layout/user-orientation/current-step-indicated.md",
+      "commits": [
+        {
+          "hash": "0fa4031",
+          "date": "2026-12-07",
+          "subject": "Multi-step process provisions (#701)",
+          "pr": "[#701](https://github.com/w3c/wcag3/pull/701)"
+        }
+      ],
+      "substantive": true
+    },
+    {
+      "op": "added",
+      "kind": "informative-doc",
+      "oldPath": null,
+      "newPath": "informative/guidelines/layout/user-orientation/current-step-position-indicated.md",
+      "id": "layout/user-orientation/current-step-position-indicated.md",
+      "commits": [
+        {
+          "hash": "0fa4031",
+          "date": "2026-12-07",
+          "subject": "Multi-step process provisions (#701)",
+          "pr": "[#701](https://github.com/w3c/wcag3/pull/701)"
+        }
+      ],
+      "substantive": true
+    },
+    {
+      "op": "renamed",
+      "kind": "informative-doc",
+      "oldPath": "informative/guidelines/layout/user-orientation/all-steps-listed.md",
+      "newPath": "informative/guidelines/layout/user-orientation/multi-step-process-review.md",
+      "id": "layout/user-orientation/multi-step-process-review.md",
+      "commits": [
+        {
+          "hash": "0fa4031",
+          "date": "2026-12-07",
+          "subject": "Multi-step process provisions (#701)",
+          "pr": "[#701](https://github.com/w3c/wcag3/pull/701)"
+        }
+      ],
+      "substantive": true
+    },
+    {
+      "op": "added",
+      "kind": "informative-doc",
+      "oldPath": null,
+      "newPath": "informative/guidelines/layout/user-orientation/steps-indicated.md",
+      "id": "layout/user-orientation/steps-indicated.md",
+      "commits": [
+        {
+          "hash": "0fa4031",
+          "date": "2026-12-07",
+          "subject": "Multi-step process provisions (#701)",
+          "pr": "[#701](https://github.com/w3c/wcag3/pull/701)"
+        }
+      ],
+      "substantive": true
+    },
+    {
+      "op": "removed",
+      "kind": "informative-doc",
+      "oldPath": "informative/guidelines/user-control/assistive-technology-control/virtual-cursor-supported.md",
+      "newPath": null,
+      "id": "user-control/assistive-technology-control/virtual-cursor-supported.md",
+      "commits": [
+        {
+          "hash": "7d06c8a",
+          "date": "2026-12-07",
+          "subject": "Removing provision - Virtual cursor supported (#969)",
+          "pr": "[#969](https://github.com/w3c/wcag3/pull/969)"
+        }
+      ],
+      "substantive": true
+    }
+  ]
+}

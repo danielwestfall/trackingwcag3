@@ -1,18 +1,18 @@
 {
   "draftState": {
-    "baselineCommit": "2f611d4",
-    "baselineDate": "2026-11-20",
-    "generatedAt": "2026-12-01",
-    "provisionCount": 245,
+    "baselineCommit": "0fa4031",
+    "baselineDate": "2026-12-07",
+    "generatedAt": "2026-12-08",
+    "provisionCount": 246,
     "byType": {
       "foundational": 114,
       "supplemental": 86,
-      "assertion": 36,
+      "assertion": 37,
       "recommended practice": 1,
       "untyped": 8
     },
     "byStatus": {
-      "developing": 216,
+      "developing": 217,
       "exploratory": 29,
       "refining": 0,
       "mature": 0

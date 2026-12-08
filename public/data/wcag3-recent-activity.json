@@ -1,44 +1,88 @@
 {
-  "generatedAt": "2026-12-02T03:56:31.362Z",
+  "generatedAt": "2026-12-08T02:45:26.976Z",
   "window": {
-    "from": "2026-11-25",
-    "to": "2026-12-02",
+    "from": "2026-12-01",
+    "to": "2026-12-08",
     "days": 7
   },
   "repo": "https://github.com/w3c/wcag3",
   "note": "Pull requests are proposals until merged into the editor’s draft; merged changes still need working-group consensus and a published Working Draft before they are official.",
   "counts": {
-    "adopted": 0,
-    "proposals": 9,
-    "newProposals": 3,
+    "adopted": 2,
+    "proposals": 12,
+    "newProposals": 7,
     "declined": 0,
-    "newIssues": 5,
-    "closedIssues": 0,
-    "activeThreads": 5
+    "newIssues": 3,
+    "closedIssues": 3,
+    "activeThreads": 6
   },
   "topics": {
-    "other": 12,
-    "provision": 6,
-    "conformance": 1
+    "other": 13,
+    "definitions": 2,
+    "provision": 8
   },
   "provisionsInFocus": [
     {
-      "slug": "change-of-content-notified",
-      "title": "Change Of Content Notified",
-      "items": 2
-    },
-    {
-      "slug": "time-limits-conveyed",
-      "title": "Time Limits Conveyed",
+      "slug": "errors-associated",
+      "title": "Errors Associated",
       "items": 1
     },
     {
-      "slug": "change-of-focus-notified",
-      "title": "Change Of Focus Notified",
+      "slug": "location-within-product-review",
+      "title": "Location Within Product Review",
+      "items": 1
+    },
+    {
+      "slug": "no-redundant-entry",
+      "title": "No Redundant Entry",
+      "items": 1
+    },
+    {
+      "slug": "change-of-content-notified",
+      "title": "Change Of Content Notified",
+      "items": 1
+    },
+    {
+      "slug": "non-verbal-cues-identified-in-captions",
+      "title": "Non Verbal Cues Identified In Captions",
+      "items": 1
+    },
+    {
+      "slug": "summaries-available",
+      "title": "Summaries Available",
       "items": 1
     }
   ],
-  "adopted": [],
+  "adopted": [
+    {
+      "number": 701,
+      "title": "Multi-step process provisions",
+      "url": "https://github.com/w3c/wcag3/pull/701",
+      "state": "closed",
+      "created": "2026-06-09",
+      "updated": "2026-12-07",
+      "comments": 2,
+      "weekComments": 0,
+      "labels": [],
+      "provisions": [],
+      "mergedAt": "2026-12-07",
+      "topic": "other"
+    },
+    {
+      "number": 969,
+      "title": "Removing provision - Virtual cursor supported",
+      "url": "https://github.com/w3c/wcag3/pull/969",
+      "state": "closed",
+      "created": "2026-11-09",
+      "updated": "2026-12-07",
+      "comments": 1,
+      "weekComments": 0,
+      "labels": [],
+      "provisions": [],
+      "mergedAt": "2026-12-07",
+      "topic": "provision"
+    }
+  ],
   "proposals": [
     {
       "number": 991,
@@ -46,8 +90,52 @@
       "url": "https://github.com/w3c/wcag3/pull/991",
       "state": "open",
       "created": "2026-11-30",
-      "updated": "2026-12-01",
-      "comments": 3,
+      "updated": "2026-12-07",
+      "comments": 5,
+      "weekComments": 0,
+      "labels": [],
+      "provisions": [],
+      "isNew": false,
+      "topic": "other"
+    },
+    {
+      "number": 875,
+      "title": "include variations",
+      "url": "https://github.com/w3c/wcag3/pull/875",
+      "state": "open",
+      "created": "2026-09-24",
+      "updated": "2026-12-07",
+      "comments": 2,
+      "weekComments": 0,
+      "labels": [
+        "Management: Approved for Merge"
+      ],
+      "provisions": [],
+      "isNew": false,
+      "topic": "other"
+    },
+    {
+      "number": 1002,
+      "title": "Expand post-process definition checks",
+      "url": "https://github.com/w3c/wcag3/pull/1002",
+      "state": "open",
+      "created": "2026-12-07",
+      "updated": "2026-12-07",
+      "comments": 1,
+      "weekComments": 0,
+      "labels": [],
+      "provisions": [],
+      "isNew": true,
+      "topic": "definitions"
+    },
+    {
+      "number": 1001,
+      "title": "Consistently sort \"related\" collections when queried (again)",
+      "url": "https://github.com/w3c/wcag3/pull/1001",
+      "state": "open",
+      "created": "2026-12-07",
+      "updated": "2026-12-07",
+      "comments": 1,
       "weekComments": 0,
       "labels": [],
       "provisions": [],
@@ -55,32 +143,41 @@
       "topic": "other"
     },
     {
-      "number": 896,
-      "title": "Revise provision \"Change of content notified\" to reference term \"programmatically detectable\" instead of the term \"programmatically\"",
-      "url": "https://github.com/w3c/wcag3/pull/896",
+      "number": 1000,
+      "title": "Move “No memorization” to developing, add exception",
+      "url": "https://github.com/w3c/wcag3/pull/1000",
       "state": "open",
-      "created": "2026-10-05",
-      "updated": "2026-11-30",
-      "comments": 2,
+      "created": "2026-12-07",
+      "updated": "2026-12-07",
+      "comments": 1,
       "weekComments": 0,
       "labels": [],
-      "provisions": [
-        {
-          "slug": "change-of-content-notified",
-          "title": "Change Of Content Notified"
-        }
-      ],
-      "isNew": false,
-      "topic": "provision"
+      "provisions": [],
+      "isNew": true,
+      "topic": "other"
     },
     {
-      "number": 988,
-      "title": "Fix editorial errors in two informative ACT rule pages",
-      "url": "https://github.com/w3c/wcag3/pull/988",
+      "number": 999,
+      "title": "Make “No redundant entry” a Core requirement (was: Supplemental)",
+      "url": "https://github.com/w3c/wcag3/pull/999",
       "state": "open",
-      "created": "2026-11-27",
-      "updated": "2026-11-27",
-      "comments": 2,
+      "created": "2026-12-07",
+      "updated": "2026-12-07",
+      "comments": 1,
+      "weekComments": 0,
+      "labels": [],
+      "provisions": [],
+      "isNew": true,
+      "topic": "other"
+    },
+    {
+      "number": 998,
+      "title": "Build: Upgrade dependencies found in npm audit",
+      "url": "https://github.com/w3c/wcag3/pull/998",
+      "state": "open",
+      "created": "2026-12-07",
+      "updated": "2026-12-07",
+      "comments": 1,
       "weekComments": 0,
       "labels": [],
       "provisions": [],
@@ -93,13 +190,48 @@
       "url": "https://github.com/w3c/wcag3/pull/993",
       "state": "open",
       "created": "2026-12-01",
-      "updated": "2026-12-01",
+      "updated": "2026-12-07",
       "comments": 1,
       "weekComments": 0,
       "labels": [],
       "provisions": [],
       "isNew": true,
       "topic": "other"
+    },
+    {
+      "number": 983,
+      "title": "Suggested edits criteria",
+      "url": "https://github.com/w3c/wcag3/pull/983",
+      "state": "open",
+      "created": "2026-11-23",
+      "updated": "2026-12-07",
+      "comments": 1,
+      "weekComments": 0,
+      "labels": [],
+      "provisions": [],
+      "isNew": false,
+      "topic": "other"
+    },
+    {
+      "number": 888,
+      "title": "Revise provision \"errors associated\" to use programmatically determinable instead of programmatically associated",
+      "url": "https://github.com/w3c/wcag3/pull/888",
+      "state": "open",
+      "created": "2026-10-03",
+      "updated": "2026-12-07",
+      "comments": 1,
+      "weekComments": 0,
+      "labels": [
+        "Path: Errors⹁ task completion and help"
+      ],
+      "provisions": [
+        {
+          "slug": "errors-associated",
+          "title": "Errors Associated"
+        }
+      ],
+      "isNew": false,
+      "topic": "provision"
     },
     {
       "number": 980,
@@ -107,7 +239,7 @@
       "url": "https://github.com/w3c/wcag3/pull/980",
       "state": "open",
       "created": "2026-11-17",
-      "updated": "2026-12-01",
+      "updated": "2026-12-03",
       "comments": 1,
       "weekComments": 0,
       "labels": [],
@@ -116,82 +248,49 @@
       "topic": "other"
     },
     {
-      "number": 969,
-      "title": "Removing provision - Virtual cursor supported",
-      "url": "https://github.com/w3c/wcag3/pull/969",
+      "number": 995,
+      "title": "Introduce supplemental requirement for Current location in hierarchical navigation",
+      "url": "https://github.com/w3c/wcag3/pull/995",
       "state": "open",
-      "created": "2026-11-09",
-      "updated": "2026-11-30",
+      "created": "2026-12-02",
+      "updated": "2026-12-02",
       "comments": 1,
       "weekComments": 0,
       "labels": [
-        "Management: Approved for Merge"
+        "Path: User orientation⹁ layout and structure"
       ],
-      "provisions": [],
-      "isNew": false,
+      "provisions": [
+        {
+          "slug": "location-within-product-review",
+          "title": "Location Within Product Review"
+        }
+      ],
+      "isNew": true,
       "topic": "provision"
-    },
-    {
-      "number": 907,
-      "title": "Add three exploratory sign language provisions",
-      "url": "https://github.com/w3c/wcag3/pull/907",
-      "state": "open",
-      "created": "2026-10-14",
-      "updated": "2026-11-27",
-      "comments": 1,
-      "weekComments": 0,
-      "labels": [],
-      "provisions": [],
-      "isNew": false,
-      "topic": "other"
-    },
-    {
-      "number": 858,
-      "title": "Add sign language equivalent requirement",
-      "url": "https://github.com/w3c/wcag3/pull/858",
-      "state": "open",
-      "created": "2026-09-10",
-      "updated": "2026-11-27",
-      "comments": 1,
-      "weekComments": 0,
-      "labels": [],
-      "provisions": [],
-      "isNew": false,
-      "topic": "other"
-    },
-    {
-      "number": 939,
-      "title": "Update reporting tier definitions and structure",
-      "url": "https://github.com/w3c/wcag3/pull/939",
-      "state": "open",
-      "created": "2026-10-22",
-      "updated": "2026-11-26",
-      "comments": 1,
-      "weekComments": 0,
-      "labels": [],
-      "provisions": [],
-      "isNew": false,
-      "topic": "conformance"
     }
   ],
   "declined": [],
   "newIssues": [
     {
-      "number": 987,
-      "title": "default readable text style characteristics",
-      "url": "https://github.com/w3c/wcag3/issues/987",
+      "number": 997,
+      "title": "Reclassify no redundant entry from a Supplemental requirement to a Core requirement",
+      "url": "https://github.com/w3c/wcag3/issues/997",
       "state": "open",
-      "created": "2026-11-25",
-      "updated": "2026-12-01",
-      "comments": 5,
+      "created": "2026-12-07",
+      "updated": "2026-12-07",
+      "comments": 1,
       "weekComments": 0,
       "labels": [
-        "i18n",
-        "Path: Text and wording"
+        "Path: Errors⹁ task completion and help"
       ],
-      "provisions": [],
+      "provisions": [
+        {
+          "slug": "no-redundant-entry",
+          "title": "No Redundant Entry"
+        }
+      ],
       "isNew": true,
-      "topic": "other"
+      "topic": "provision"
     },
     {
       "number": 994,
@@ -208,57 +307,102 @@
       "topic": "provision"
     },
     {
-      "number": 992,
-      "title": "Requesting standardize accessible QR code patterns in WCAG: Require programmatic/non-camera alternatives (e.g., send link via email/SMS, direct URL) for desktop QR flows",
-      "url": "https://github.com/w3c/wcag3/issues/992",
+      "number": 996,
+      "title": "Review the entire WCAG 3 glossary for consistency with the W3C Internationalization Glossary",
+      "url": "https://github.com/w3c/wcag3/issues/996",
       "state": "open",
-      "created": "2026-11-30",
-      "updated": "2026-11-30",
-      "comments": 0,
-      "weekComments": 0,
-      "labels": [],
-      "provisions": [],
-      "isNew": true,
-      "topic": "other"
-    },
-    {
-      "number": 990,
-      "title": "Changing time limits conveyed from supplemental to assertion",
-      "url": "https://github.com/w3c/wcag3/issues/990",
-      "state": "open",
-      "created": "2026-11-30",
-      "updated": "2026-11-30",
+      "created": "2026-12-06",
+      "updated": "2026-12-06",
       "comments": 0,
       "weekComments": 0,
       "labels": [
-        "Path: Errors⹁ task completion and help"
+        "i18n-tracker"
       ],
+      "provisions": [],
+      "isNew": true,
+      "topic": "definitions"
+    }
+  ],
+  "closedIssues": [
+    {
+      "number": 892,
+      "title": "Provision \"All steps listed\" should not include redundant programmatic availability requirements",
+      "url": "https://github.com/w3c/wcag3/issues/892",
+      "state": "closed",
+      "created": "2026-10-04",
+      "updated": "2026-12-02",
+      "comments": 2,
+      "weekComments": 0,
+      "labels": [],
       "provisions": [
         {
-          "slug": "time-limits-conveyed",
-          "title": "Time Limits Conveyed"
+          "slug": "all-steps-listed",
+          "title": "All Steps Listed"
         }
       ],
-      "isNew": true,
+      "closedAt": "2026-12-02",
       "topic": "provision"
     },
     {
-      "number": 989,
-      "title": "[Captions equivalent (prerecorded)] Example: a caption changes a task-critical instruction",
-      "url": "https://github.com/w3c/wcag3/issues/989",
-      "state": "open",
-      "created": "2026-11-28",
-      "updated": "2026-11-28",
-      "comments": 0,
+      "number": 446,
+      "title": "Multi-step navigation - Clarifications",
+      "url": "https://github.com/w3c/wcag3/issues/446",
+      "state": "closed",
+      "created": "2025-12-24",
+      "updated": "2026-12-02",
+      "comments": 3,
       "weekComments": 0,
-      "labels": [],
-      "provisions": [],
-      "isNew": true,
-      "topic": "other"
+      "labels": [
+        "Path: User orientation⹁ layout and structure"
+      ],
+      "provisions": [
+        {
+          "slug": "all-steps-listed",
+          "title": "All Steps Listed"
+        }
+      ],
+      "closedAt": "2026-12-02",
+      "topic": "provision"
+    },
+    {
+      "number": 445,
+      "title": "Location in multi-step process - Reconsider type/level",
+      "url": "https://github.com/w3c/wcag3/issues/445",
+      "state": "closed",
+      "created": "2025-12-24",
+      "updated": "2026-12-02",
+      "comments": 2,
+      "weekComments": 0,
+      "labels": [
+        "Path: User orientation⹁ layout and structure"
+      ],
+      "provisions": [
+        {
+          "slug": "current-step-indicated",
+          "title": "Current Step Indicated"
+        }
+      ],
+      "closedAt": "2026-12-02",
+      "topic": "provision"
     }
   ],
-  "closedIssues": [],
   "active": [
+    {
+      "number": 987,
+      "title": "default readable text style characteristics",
+      "url": "https://github.com/w3c/wcag3/issues/987",
+      "state": "open",
+      "created": "2026-11-25",
+      "updated": "2026-12-08",
+      "comments": 10,
+      "weekComments": 6,
+      "labels": [
+        "i18n",
+        "Path: Text and wording"
+      ],
+      "provisions": [],
+      "topic": "other"
+    },
     {
       "number": 430,
       "title": "Gap in WCAG: Toast Notifications That Dismiss on Scroll or Focus Change",
@@ -267,7 +411,7 @@
       "created": "2025-12-17",
       "updated": "2026-12-01",
       "comments": 6,
-      "weekComments": 2,
+      "weekComments": 1,
       "labels": [
         "Path: User control and prevent harm"
       ],
@@ -280,26 +424,13 @@
       "topic": "provision"
     },
     {
-      "number": 941,
-      "title": "WCAG 3 WD (Sept 2026) - experience report: rendering the draft's outcomes over real WCAG 2.2 findings",
-      "url": "https://github.com/w3c/wcag3/issues/941",
-      "state": "open",
-      "created": "2026-10-25",
-      "updated": "2026-11-28",
-      "comments": 2,
-      "weekComments": 2,
-      "labels": [],
-      "provisions": [],
-      "topic": "other"
-    },
-    {
       "number": 985,
       "title": "Focus relevant: Rationale for excluding static/read-only content from the focus order",
       "url": "https://github.com/w3c/wcag3/issues/985",
       "state": "open",
       "created": "2026-11-23",
-      "updated": "2026-11-30",
-      "comments": 3,
+      "updated": "2026-12-03",
+      "comments": 4,
       "weekComments": 1,
       "labels": [],
       "provisions": [],
@@ -311,27 +442,50 @@
       "url": "https://github.com/w3c/wcag3/issues/984",
       "state": "open",
       "created": "2026-11-23",
-      "updated": "2026-11-27",
-      "comments": 2,
+      "updated": "2026-12-03",
+      "comments": 3,
       "weekComments": 1,
       "labels": [],
       "provisions": [],
       "topic": "other"
     },
     {
-      "number": 897,
-      "title": "The intent of using term \"programmatically\" in provision \"Change of focus notified\" is not clear",
-      "url": "https://github.com/w3c/wcag3/issues/897",
+      "number": 928,
+      "title": "COGA support for non-verbal cues identified in captions",
+      "url": "https://github.com/w3c/wcag3/issues/928",
       "state": "open",
-      "created": "2026-10-05",
-      "updated": "2026-11-30",
+      "created": "2026-10-22",
+      "updated": "2026-12-05",
       "comments": 1,
       "weekComments": 1,
-      "labels": [],
+      "labels": [
+        "coga"
+      ],
       "provisions": [
         {
-          "slug": "change-of-focus-notified",
-          "title": "Change Of Focus Notified"
+          "slug": "non-verbal-cues-identified-in-captions",
+          "title": "Non Verbal Cues Identified In Captions"
+        }
+      ],
+      "topic": "provision"
+    },
+    {
+      "number": 964,
+      "title": "Summaries available exception approach",
+      "url": "https://github.com/w3c/wcag3/issues/964",
+      "state": "open",
+      "created": "2026-11-06",
+      "updated": "2026-12-07",
+      "comments": 1,
+      "weekComments": 1,
+      "labels": [
+        "Type: editorial",
+        "Path: Text and wording"
+      ],
+      "provisions": [
+        {
+          "slug": "summaries-available",
+          "title": "Summaries Available"
         }
       ],
       "topic": "provision"
